@@ -29,7 +29,7 @@ For example:
 
 	https://github.com/opengeospatial/ets-wcs10
 
-## Versioning if revisions
+## Versioning of revisions
 
 The revision number uses a single number that is augmented by one when a new revision comes available. Itfollows this convention:
 
@@ -54,7 +54,7 @@ The version matches the milestone in the tracker.
 
 ## Issues Management
 
-
+Issues are capture for each test in their own repository. Once they are closed they are assigned a milestone. Issues are prioritize in weekly meeting with developers and OGC staff.
 
 
 ## Code Conventions
