@@ -31,23 +31,37 @@ For example:
 
 ## Versioning of revisions
 
-The revision number uses a single number that is augmented by one when a new revision comes available. Itfollows this convention:
+Every time there is a new release of the test, the code should be tagged following the convention explained in this section.
 
-		 [Number]
+The revision number uses a double digit number, where m and n are non negative numbers:
 
-For Example:
-		
-		15
+        m.n
+
+The version depends on the state of the test:
+
+- In development: 0.n (e.g. 0.2)
+- Submitted for OGC voting approval m.0RC (e.g. 2.0RC) 
+- Approved m.n (e.g. 2.0)
+
+n increments whenever:
+
+- bug fix
+- minor enhancement of the test
+
+m increments whenever:
+
+- new conformance class is added
+
 
 The master branch contains the latest code, not stable and not always fully tested. The version in master is:
 		
-		[Number]-SNAPSHOT
+		m.n-SNAPSHOT
 	
 For Example:
 		
-		15-SNAPSHOT
+		1.0-SNAPSHOT
 
-Every time there is a new release of the test, the test is tagged following the [Number] convention.
+
 
 The version matches the milestone in the tracker.
 
