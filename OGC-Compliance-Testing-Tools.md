@@ -21,7 +21,7 @@ For example:
 - **Major Number**: Is the Major version number of the main specification. For example for GML 3.2.1 is 3 and for WFS 2.0 is 2
 - **Minor Number**: Is the Minor version number of the main specification. For example for GML 3.2.1 is 2 and for WFS 2.0 is 0
 
-Test suites in GitHub can be found by following this URL:
+A test suite should apply to any m.n implementation. Test suites in GitHub can be found by following this URL:
 
 	https://github.com/opengeospatial/[name]
 
