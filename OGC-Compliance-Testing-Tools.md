@@ -54,7 +54,7 @@ n is incremented whenever:
 
 m is incremented whenever:
 
-- new tests are added (to existing conformance classes or in new ones)
+- new tests are added (either to existing conformance classes or in new ones)
 
 The master branch contains the latest code; it must _always_ build and should be stable enough that the test suite is runnable (even if not all tests have been fully verified). The version in master is:
 		
