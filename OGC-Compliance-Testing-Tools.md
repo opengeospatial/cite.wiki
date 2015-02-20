@@ -1,12 +1,9 @@
 This wiki provides guidance on developing OGC Compliance tools.
 
-## Projects:
-Within the OGC Compliance Program conformance tests are developed to test that implementations properly comply with OGC standards. Each test suite has its own repository in github. See [here]() for more details.
+## Repositories for OGC Test suites
+Within the [OGC Compliance Program](http://www.opengeospatial.org/compliance) conformance tests are developed to test that implementations properly comply with OGC standards. Each test suite has its own repository in github. See [here](OGC-Test-Suite-Repositories) for more details.
 
-## Management of Releases
-Every test suite for an OGC standard has its own repository. 
-
-## Naming
+## Naming a repository
 
 Tests Suites names follow this convention: 
 
