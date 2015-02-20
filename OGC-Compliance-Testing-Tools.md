@@ -1,7 +1,7 @@
 This wiki provides guidance on developing OGC Compliance tools.
 
 ## Projects:
-Various [projects](projects) are part of the OGC Compliance Program. These projects are composed of a test harness (TEAM Engine) and test scripts (in CTL and TestNG) and utility tools.
+Within the OGC Compliance Program conformance tests are developed to test that implementations properly comply with OGC standards. Each test suite has its own repository in github. See [here]() for more details.
 
 ## Management of Releases
 Every test suite for an OGC standard has its own repository. 
