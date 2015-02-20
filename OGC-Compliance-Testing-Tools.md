@@ -65,6 +65,3 @@ The version matches the milestone in the tracker.
 ## Issues Management
 
 Issues are capture for each test in their own repository. Once they are closed they are assigned a milestone. Issues are prioritize in weekly meeting with developers and OGC staff.
-
-
-## Code Conventions
