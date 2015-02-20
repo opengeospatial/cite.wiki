@@ -40,12 +40,7 @@ The revision number uses a double digit number, where m and n are non-negative i
 The version depends on the state of the test:
 
 - In development: 0.n (e.g. 0.2,0.3,..)
-- Submitted for OGC voting approval: m.0-rc (e.g. 1.0-rc) 
 - Approved (for compliance certification): m.n (e.g. 1.0)
-
-```
-Question: Are new conformance classes added after a test suite is initially approved also subject to approval?
-```
 
 n is incremented whenever:
 
@@ -54,7 +49,7 @@ n is incremented whenever:
 
 m is incremented whenever:
 
-- new tests are added (either to existing conformance classes or in new ones)
+- new tests are added (either to existing conformance classes or in new ones). New conformance classes can be added after a test suite is initially approved
 
 The master branch contains the latest code; it must _always_ build and should be stable enough that the test suite is runnable (even if not all tests have been fully verified). The version in master is:
 		
