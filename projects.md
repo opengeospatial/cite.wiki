@@ -1,1 +1,0 @@
-To search all the current Executable Test Suites (ETS) available for OGC Standards click [here](https://github.com/opengeospatial?query=ets).
