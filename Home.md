@@ -1,1 +1,1 @@
-Welcome to the cite wiki!
+This wiki provides guidance for OGC staff managing TEAM Engine and test, as well as developers involved in leading the development of a test.
