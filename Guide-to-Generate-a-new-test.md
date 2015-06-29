@@ -1,4 +1,4 @@
-Guide to generate a New Test
+Guide to Generate a New Test
 ==============================
 
 Prerequisites
