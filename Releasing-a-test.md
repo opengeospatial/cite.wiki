@@ -1,6 +1,4 @@
 ## Releasing a test
-The lead developer of the test is responsible for releasing a test.
-
 The process to release a test has two processes. One process is done by the test lead while the next process is done by OGC staff.
 
 ### The test lead should do the following:
