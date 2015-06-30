@@ -3,7 +3,7 @@ The lead developer of the test is responsible for releasing a test.
 
 The process to release a test has two processes. One process is done by the test lead while the next process is done by OGC staff.
 
-The test lead should do the following:
+### The test lead should do the following:
 
 - Master should contain the latests "stable" version. Make sure to run `git pull origin master` to make sure local master has the latest.
 - Make sure it builds properly running `mvn clean install`
@@ -21,7 +21,7 @@ The test lead should do the following:
 - Create an issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). Title should contain: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in production
 	
 
-OGC Staff should do the following:
+### OGC Staff should do the following:
 
 - In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
 - Update the release file csv
