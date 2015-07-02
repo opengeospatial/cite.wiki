@@ -1,5 +1,5 @@
 ## Releasing a test
-The process to release a test has two processes. One process is done by the test lead while the next process is done by OGC staff.
+Releasing a test has two processes. One process is done by the test lead while the next process is done by OGC staff.
 
 ### The test lead should do the following:
 
