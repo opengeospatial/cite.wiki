@@ -16,7 +16,7 @@ Releasing a test has two processes. One process is done by the test lead while t
 	- Add any other highlights
 - Commit to master.
 - Do release. Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh) to release and create the GitHub pages.
-- Create an issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). Title should contain: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in Beta
+- Create an issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). Title should contain: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in Beta.
 	
 
 ### OGC Staff should do the following:
