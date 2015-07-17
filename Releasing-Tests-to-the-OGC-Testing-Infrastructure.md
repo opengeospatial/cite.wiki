@@ -1,12 +1,21 @@
-## Releasing a test
-Releasing a test has two processes. One process is done by the test lead while the next process is done by OGC staff.
+## Summary of test releases in the OGC testing infrastructure
 
-### The test lead should do the following:
+Releases of new revision of tests and TEAM Engine follow a time boxed model. There is one release with new revision of tests in beta and one release in production every month. They should happen in the last week of the month. If there are any changes on a test, the test lead should have the test ready by the first 3 weeks, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed.  
+
+The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example the following test and revision was released in beta in 2015-06
+- issue: WMS 1.1 revision 1.10 in beta 
+- milestone: 2015-06 beta
+
+[See link to 2015-06 beta release](https://github.com/opengeospatial/te-releases/issues?q=milestone%3A%222015-06+beta%22)
+
+## The test lead should do the following:
+
+The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule).
 
 - The master branch should contain the latests "stable" version. Make sure to run `git pull origin master` to make sure local master has the latest.
 - Make sure it builds properly running `mvn clean install`
 - Test locally the master branch with reference implementation (if there is one) or an available server (e.g. link reported in CITE Forum or issue tracker).
-- If it is OK, continue, if not create or update the issue. 
+- If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
 - Review closed issues to be included in the release. 
 	- Update title if appropriate
 	- Tag, if they are not tagged with the milestone number
@@ -15,25 +24,28 @@ Releasing a test has two processes. One process is done by the test lead while t
 	- Copy the issues to be included in the release, link and title
 	- Add any other highlights
 - Commit to master.
-- Do release. Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh) to release and create the GitHub pages.
-- Create an issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). Title should contain: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in Beta.
+- Do a release. Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh) to release and create the GitHub pages.
+- Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). 
+- Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in Beta.
 	
 
-### OGC Staff should do the following:
+## OGC Staff should do the following:
+
+### Beta
 
 - In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
 - Update the release file csv
 - Create a new issue in the tracker for releasing in production the revision stated in the issue. For example if the original issue is **WMS 1.3 revision 1.15 in Beta**, then the new issue is **WMS 1.3 revision 1.15 in Production**
+- announce to CITE forum and CITE SC lists the new release
 
-### When will OGC release the test in the OGC testing infrastructure?
+### Production
 
-There is one release in beta and one release in production every month. They should happen in the last week of the month. If there are any changes on a test the test lead should have the test ready by the first 3 weeks.
+- Review which tests were in beta and can be moved to production. If no issue were reported in the forum then the test can go to production
 
-If there is an issue (representing a release) in the OGC release tracker for a test, then it will be released in the month indicated by the milestone. For example the following test and revision was released in beta in 2015-06
-- issue: WMS 1.1 revision 1.10 in beta 
-- milestone: 2015-06 beta
+### TEAM ENGINE
 
-[See link to 2015-06 beta release](https://github.com/opengeospatial/te-releases/issues?q=milestone%3A%222015-06+beta%22)
+- A new revision of TEAM Engine should be make available first in beta for one month and then move to production, similar to how the tests are treated.
+
 
 
 	
