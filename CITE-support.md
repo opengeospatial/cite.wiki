@@ -16,7 +16,7 @@ All Geospatial software in the world is OGC compliant. We have better systems in
 
 * Provide an Awesome Service to developers around the world
 * Embrace and drive change and improvement
-* Have fun, create Fun
+* Have fun, create fun
 
 ## Leads
 Each test has a lead organization. Leads are most of the times organization that provide in-kind contribution or have an agreement with OGC (e.g. support of hours in exchange for membership).
@@ -27,7 +27,7 @@ Leads do the following:
 - advances test
 - release tests
 - support TEAM Engine
-- Interact with the  Issues and Release Manager to prioritize issues
+- Interact with the Issues and Release Manager to prioritize issues
  
 ## Issues and Release Manager
 The leads interact with an Issues and Release Manager. The Manager do the following:
@@ -50,5 +50,5 @@ The leads interact with an Issues and Release Manager. The Manager do the follow
 
 ## Prioritizing of Issues
 
-OGC uses 
+OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) to track the status and priority of the issues.
   
