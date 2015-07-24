@@ -2,17 +2,17 @@
 
 This document summarizes the goal, principles and process shared by all the test suites leaders supporting the OGC Compliance Program (CITE).
 
-## Vision
+## Vision shared by CITE developers
 
 All Geospatial software in the world is OGC compliant. We have better systems interoperability and we help to save lives and make this world better and safer. Integration of geospatial data is not a problem, when software is OGC Compliant.
 
-## Goals
+## Goals shared by CITE developers
 
 * Provide the best support to developers of OGC implementations around the world, towards passing OGC Tests.
 * Engaged leaders in the geospatial community and software environment to help and lead and develop the  tests
 * Create a virtual place where the geospatial community can help each other improving their own software and becoming compliant
 
-## Principles
+## Principles shared by CITE developers
 
 * Provide an Awesome Service to developers around the world
 * Embrace and drive change and improvement
