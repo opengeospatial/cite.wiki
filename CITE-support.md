@@ -51,4 +51,8 @@ The leads interact with an Issues and Release Manager. The Manager do the follow
 ## Prioritizing of Issues
 
 OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) to track the status and priority of the issues.
+
+
+
+
   
