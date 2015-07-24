@@ -24,10 +24,10 @@ Each test is managed by a lead organization. Leads are most of the times organiz
 Leads do the following:
 
 - support the forum
-- advances test
+- advance test
 - release tests
 - support TEAM Engine
-- [Interact with the CITE Manager]((Communications-Manager-and-Test-Leads)) to prioritize issues
+- [Interact with the CITE Manager](Communications-Manager-and-Test-Leads) to prioritize issues
  
 ## CITE Manager
 The leads interact with the CITE Manager (See [Communications-Manager-and-Test-Leads](Communications-Manager-and-Test-Leads)). The Manager do the following:
