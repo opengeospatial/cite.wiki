@@ -19,19 +19,36 @@ All Geospatial software in the world is OGC compliant. We have better systems in
 * Have fun, create Fun
 
 ## Leads
-Each test has a lead organization. Leads are most of the times in-kind contributions are via agreements with OGC.
+Each test has a lead organization. Leads are most of the times organization that provide in-kind contribution or have an agreement with OGC (e.g. support of hours in exchange for membership).
+
 Leads do the following:
 
 - support the forum
 - advances test
 - release tests
 - support TEAM Engine
+- Interact with OGC staff to prioritize issues
  
+## Issues and Release Manager
+The leads interact with an Issues and Release Manager. The Manager do the following:
+- Monitor the CITE forum to make sure the questions, issues and suggestions are being responded and captured in the appropriate GitHub repository
+- Coordinate with the leads to prioritize issues
+- Do releases of the tests in TEAM Engine beta and production
+- Do releases of TEAM Engine
+- Maintain documentation about the process, support and management of CITE tools
 
 ## Process to Support the Forum
 
 * Test Lead monitors the CITE Forum: http://cite.opengeospatial.org/forum
-* Test Lead acts if a message to the forum is submitted`
-  * If it seems like a bug (for TEAM Engine or Tests), the Test Lead 
-     - creates an issue in GitHub project
-     - responds to the Forum`
+* If a message is submitted related to a test that a test Leads owns, then the Test Lead should respond in less than 24 hours. The Issues and Release Manager can also respond.
+* Test Lead (or Issues and Release Manager) does the following:
+  * If it is a fast response (< 5 min) - the Test Lead responds directly to the forum 
+  * If it seems like a bug or good question to capture (for TEAM Engine or Tests), the Test Lead: 
+     1. creates an issue in the resepctive GitHub project and assigns the issue to him/herself
+     2. responds to the Forum. pointing to the issue in GitHub, inviting those interested to continue the conversation in GitHub
+     3. Test Leads works on the issue. 
+
+## Prioritizing of Issues
+
+OGC uses 
+  
