@@ -66,5 +66,8 @@ The board has 4 columns
 The board can be filtered by project, assigned, milestones and labels.
 For example if the Test Lead has the following github account: robert-smith-the-lead, the link to the all the issues assigned to this github user is  https://waffle.io/opengeospatial/cite?assigned=robert-smith-the-lead
 
+## Releasing Tests and TEAM Engine
+
+The process for releasing tests and TEAM Engine is documented [here](Releasing-Tests-to-the-OGC-Testing-Infrastructure)
 
   
