@@ -27,7 +27,7 @@ Leads do the following:
 - advances test
 - release tests
 - support TEAM Engine
-- Interact with OGC staff to prioritize issues
+- Interact with the  Issues and Release Manager to prioritize issues
  
 ## Issues and Release Manager
 The leads interact with an Issues and Release Manager. The Manager do the following:
