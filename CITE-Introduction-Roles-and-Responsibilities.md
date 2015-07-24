@@ -19,7 +19,7 @@ All Geospatial software in the world is OGC compliant. We have better systems in
 * Have fun, create fun
 
 ## Leads
-Each test has a lead organization. Leads are most of the times organization that provide in-kind contribution or have an agreement with OGC (e.g. support of hours in exchange for membership).
+Each test is managed by a lead organization. Leads are most of the times organization that provide in-kind contribution or have an agreement with OGC (e.g. support of hours in exchange for membership).
 
 Leads do the following:
 
@@ -27,10 +27,10 @@ Leads do the following:
 - advances test
 - release tests
 - support TEAM Engine
-- Interact with the CITE Manager to prioritize issues
+- [Interact with the CITE Manager]((Communications-Manager-and-Test-Leads)) to prioritize issues
  
 ## CITE Manager
-The leads interact with an CITE Manager. The Manager do the following:
+The leads interact with the CITE Manager (See [Communications-Manager-and-Test-Leads](Communications-Manager-and-Test-Leads)). The Manager do the following:
 - Monitor the CITE forum to make sure the questions, issues and suggestions are being responded and captured in the appropriate GitHub repository
 - Coordinate with the leads to prioritize issues
 - Do releases of the tests in TEAM Engine beta and production
@@ -68,6 +68,8 @@ For example if the Test Lead has the following github account: robert-smith-the-
 
 ## Releasing Tests and TEAM Engine
 
-The process for releasing tests and TEAM Engine is documented [here](Releasing-Tests-to-the-OGC-Testing-Infrastructure)
+The process for releasing tests and TEAM Engine is documented [here](Releasing-Tests-to-the-OGC-Testing-Infrastructure).
+
+
 
   
