@@ -27,10 +27,10 @@ Leads do the following:
 - advances test
 - release tests
 - support TEAM Engine
-- Interact with the Issues and Release Manager to prioritize issues
+- Interact with the CITE Manager to prioritize issues
  
-## Issues and Release Manager
-The leads interact with an Issues and Release Manager. The Manager do the following:
+## CITE Manager
+The leads interact with an CITE Manager. The Manager do the following:
 - Monitor the CITE forum to make sure the questions, issues and suggestions are being responded and captured in the appropriate GitHub repository
 - Coordinate with the leads to prioritize issues
 - Do releases of the tests in TEAM Engine beta and production
@@ -40,8 +40,8 @@ The leads interact with an Issues and Release Manager. The Manager do the follow
 ## Process to Support the Forum
 
 * Test Lead monitors the CITE Forum: http://cite.opengeospatial.org/forum
-* If a message is submitted related to a test that a test Leads owns, then the Test Lead should respond in less than 24 hours. The Issues and Release Manager can also respond.
-* Test Lead (or Issues and Release Manager) does the following:
+* If a message is submitted related to a test that a test Leads owns, then the Test Lead should respond in less than 24 hours. The CITE Manager can also respond.
+* Test Lead (or CITE Manager) does the following:
   * If it is a fast response (< 5 min) - the Test Lead responds directly to the forum 
   * If it seems like a bug or good question to capture (for TEAM Engine or Tests), the Test Lead: 
      1. creates an issue in the resepctive GitHub project and assigns the issue to him/herself
@@ -59,7 +59,7 @@ OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban boa
 
 The board has 4 columns
 1. Backlog - new issues
-2. In-investigation - This column contains issues that are prioritize by the Test Lead and the Issues and Release Manager. The issue on the top has highest priority that the issue on the bottom
+2. In-investigation - This column contains issues that are prioritize by the Test Lead and the CITE Manager. The issue on the top has highest priority that the issue on the bottom
 3. Waiting - Issues in this column are waiting for an external resolution.
 4. Closed - issues are closed
 
