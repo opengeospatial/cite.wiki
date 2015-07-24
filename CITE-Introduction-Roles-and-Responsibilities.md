@@ -1,6 +1,6 @@
 ## Introduction
 
-This document summarizes the goal, principles and process shared by all the test suites leaders supporting the OGC compliance program (CITE).
+This document summarizes the goal, principles and process shared by all the test suites leaders supporting the OGC Compliance Program (CITE).
 
 ## Vision
 
