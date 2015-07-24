@@ -50,9 +50,21 @@ The leads interact with an Issues and Release Manager. The Manager do the follow
 
 ## Prioritizing of Issues
 
-OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban board](https://en.wikipedia.org/wiki/Kanban_board) to track the status and priority of the issues.
+OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban board]
+(https://en.wikipedia.org/wiki/Kanban_board) to track the status and priority of the issues.
+
+**Kanban Board for CITE**
+![kanban board cite](https://github.com/opengeospatial/cite/blob/master/images/process-waffle.png)
 
 
+The board has 4 columns
+1. Backlog - new issues
+2. In-investigation - This column contains issues that are prioritize by the Test Lead and the Issues and Release Manager. The issue on the top has highest priority that the issue on the bottom
+3. Waiting - Issues in this column are waiting for an external resolution.
+4. Closed - issues are closed
+
+The board can be filtered by project, assigned, milestones and labels.
+For example if the Test Lead has the following github account: robert-smith-the-lead, the link to the all the issues assigned to this github user is  https://waffle.io/opengeospatial/cite?assigned=robert-smith-the-lead
 
 
   
