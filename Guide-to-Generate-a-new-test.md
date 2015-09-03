@@ -34,3 +34,5 @@ Steps
          -Dversion=2.0.1-r1-SNAPSHOT \
          -Dpackage=org.opengis.cite.waterml20 \
          -Dets-title="WaterML 2.0 Executable Test Suite" 
+
+1. Edit the README file adding the link to the specifications and listing the conformance classes.
