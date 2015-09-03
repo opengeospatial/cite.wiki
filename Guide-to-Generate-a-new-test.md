@@ -12,7 +12,7 @@ Steps
 1. Determine the name of the test.
    See [guide for naming a repository](https://github.com/opengeospatial/cite/wiki/OGC-Compliance-Testing-Tools)
 
-1. Run the following command:
+1. Run the following command (from a local git repository). It will create a 'ets-{name}' folder that can then be committed to github:
  
          mvn archetype:generate -DarchetypeGroupId=org.opengis.cite -DarchetypeArtifactId=ets-archetype-testng -Dets-code={name}
    
