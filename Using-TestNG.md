@@ -2,7 +2,7 @@
 
 ## Contents
 ### Introduction
-### Test suite definition (testng.xml)
+### Test suite definition & conformance classes (testng.xml)
 ### Test fixtures
 ### Test listeners
 ### Test methods
