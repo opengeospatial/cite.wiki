@@ -1,13 +1,21 @@
-Guide to Generate a New Test
-==============================
+# Test suite development using TestNG
 
-Prerequisites
----------------
+## Contents
+### Introduction
+### Test suite definition (testng.xml)
+### Test fixtures
+### Test listeners
+### Test methods
+### Test preconditions
+### Test suite documentation (site, Javadocs)
+
+
+## Prerequisites
+
 Need maven 
 
 
-Steps
---------
+## Steps
 
 1. Determine the name of the test.
    See [guide for naming a repository](https://github.com/opengeospatial/cite/wiki/OGC-Compliance-Testing-Tools)
