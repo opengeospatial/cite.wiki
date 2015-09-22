@@ -4,11 +4,13 @@
 ### Introduction
 ### Test suite definition & conformance classes (testng.xml)
 ### Test fixtures
-### Test listeners
+### Test listeners (preprocessing)
 ### Test methods
+#### Custom assertions
+#### Assertion error messages
 ### Test preconditions
 ### Test suite documentation (site, Javadocs)
-
+### Unit tests
 
 ## Prerequisites
 
