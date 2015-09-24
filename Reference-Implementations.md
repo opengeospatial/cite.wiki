@@ -1,5 +1,8 @@
 Standard | Organization | Product & End Point
 --- | --- | ---
+CSW 2.0.2 | Florence Research Association | [GI-cat 9.4][gic-csw20]
+CSW 2.0.2 | pycsw | [pycsw 2.0][pycsw-20]
+CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 GML 3.2.1 | latlon | [Deegree 3.3.14][deg-gml321]
 WMS 1.1.1 | latlon | [Deegree 3.3.14][deg-wms111]
 WMS 1.3.0 | latlon | [Deegree 3.3.14][deg-wms13]
@@ -8,10 +11,13 @@ WFS 1.1.0 | latlon | [Deegree 3.3.14][deg-wfs110]
 WFS 2.0.0 | latlon | [Deegree 3.3.14][deg-wfs20]
 
 
-
 [deg-wms13]: http://cite.deegree.org/deegree-webservices-3.3.14-2/services/wms?service=WMS&request=GetCapabilities
 [deg-wms111]: http://cite.deegree.org/deegree-webservices-3.3.14/services/wms?service=WMS&request=GetCapabilities
 [deg-wfs100]: http://cite.deegree.org/deegree-webservices-3.3.14/services/wfs100?service=WFS&request=GetCapabilities
 [deg-wfs110]: http://cite.deegree.org/deegree-webservices-3.3.14/services/wfs110?service=WFS&request=GetCapabilities
 [deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.3.14/services/wfs200?service=WFS&request=GetCapabilities
 [deg-gml321]: http://cite.deegree.org/deegree-webservices-3.3.14/services/gml321?service=WFS&request=GetCapabilities
+
+[gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&version=2.0.2&request=GetCapabilities
+[pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities
+[geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&version=2.0.2
