@@ -6,6 +6,7 @@ CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 GML 3.2.1 | latlon | [Deegree 3.3.14][deg-gml321]
 GML 3.2.1 | Interactive Instruments | [XtraServer 4.4][xtras-gml32]
 SOS 2.0 | 52North | [52North][52n-sos20]
+SPS 2.0 | 52North | [52North][52n-sps20]
 WCS 2.0.1 | MapServer | [EOxServer][eoxs-wcs20]
 WCS EO 1.0 | EOS IT Services GmbH | [EOxServer][eoxs-wcseo20] 
 WMS 1.1.1 | latlon | [Deegree 3.3.14][deg-wms111]
@@ -31,6 +32,6 @@ WFS 2.0.0 | Interactive Instruments | [XtraServer 4.4][xtras-wfs20]
 [xtras-gml32]: http://services.interactive-instruments.de/cite2013wfs/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/2.0/cities)
 
 [52n-sos20]: http://sensorweb.demo.52north.org/52n-sos-webapp/service?service=SOS&request=GetCapabilities&AcceptVersions=2.0.0
-
+[52n-sps20]: http://sensorweb.demo.52north.org/52n-sps-2.0/sps?request=GetCapabilities
 [eoxs-wcs20]: http://ows.eox.at/cite-wcs?service=wcs&version=2.0.1&request=getcapabilities
 [eoxs-wcseo20]: http://ows.eox.at/cite/ows?service=wcs&version=2.0.1&request=getcapabilities
