@@ -2,19 +2,33 @@
 
 ## Contents
 ### Introduction
-### Test suite definition & conformance classes (testng.xml)
+- Requirements (JDK 7, Maven 3.0)
+- Using the Maven archetype (ETS template)
+
+### Test suite definition (testng.xml)
+- conformance classes
+
 ### Test fixtures
-### Test listeners (preprocessing)
+
+### Test listeners 
+- built-in listeners 
+- custom listeners (pre-/post-processing, reporting, etc.)
+
 ### Test methods
-#### Custom assertions
-#### Assertion error messages
+- Implementation
+- Custom assertions
+- Assertion error messages 
+
 ### Test preconditions
-### Test suite documentation (site, Javadocs)
+
+### Test suite documentation
+- README
+- Javadoc overview
+- site content
+- CTL wrapper script 
+- TE config file
+
 ### Unit tests
-
-## Prerequisites
-
-Need maven 
 
 
 ## Steps
