@@ -1,34 +1,35 @@
-# Test suite development using TestNG
+# Conformance Testing with TestNG
 
-## Contents
-### Introduction
+## Introduction
+The purpose of conformance testing is to determine the extent to which a product satisfies the requirements stipulated in the relevant specifications. 
+
 - Requirements (JDK 7, Maven 3.0)
 - Using the Maven archetype (ETS template)
 
-### Test suite definition (testng.xml)
+## Test suite definition (testng.xml)
 - conformance classes
 
-### Test fixtures
+## Test fixtures
 
-### Test listeners 
+## Test listeners 
 - built-in listeners 
 - custom listeners (pre-/post-processing, reporting, etc.)
 
-### Test methods
+## Test methods
 - Implementation
 - Custom assertions
 - Assertion error messages 
 
-### Test preconditions
+## Test preconditions
 
-### Test suite documentation
+## Test suite documentation
 - README
 - Javadoc overview
 - site content
 - CTL wrapper script 
 - TE config file
 
-### Unit tests
+## Unit tests
 
 
 ## Steps
