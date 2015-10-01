@@ -38,7 +38,10 @@ In order to use the archetype and build the resulting test suite a [Java Develop
 To create a new test suite open a command shell and invoke the interactive __archetype:generate__ 
 goal. It is necessary to specify the `ets-code` property at this point, the value of which must 
 be a legal Java package name. For OGC test suites the convention is to identify the principal 
-specification by major and minor version (wfs20, cat30, etc.). For example:
+specification by major and minor version (wfs20, cat30, etc.). See Listing 1 for an example 
+(note that long lines are broken in code listings using the '\' character).
+
+**Listing 1: Using the archetype interactively**
 
     mvn archetype:generate \
         -Dfilter=org.opengis.cite:ets-archetype-testng \
@@ -46,7 +49,10 @@ specification by major and minor version (wfs20, cat30, etc.). For example:
 
 Several prompts will ask for various property values in order to generate the test suite 
 project. The suggested default values may be modified if desired. It is also possible to 
-create a test suite non-interactively in "batch" mode by using the -B flag as shown below.
+create a test suite non-interactively in "batch" mode by using the -B flag as shown in 
+Listing 2.
+
+**Listing 2: Using the archetype in batch mode**
 
     mvn archetype:generate -B \
         -DarchetypeGroupId=org.opengis.cite \
@@ -57,8 +63,76 @@ create a test suite non-interactively in "batch" mode by using the -B flag as sh
         -Dpackage=org.opengis.cite.alpha10
 
 
-## Test suite definition (testng.xml)
-- conformance classes
+## Defining a test suite
+
+The TestNG framework offers considerable flexibility regarding the overall organization 
+of a test suite. A test suite can be conveniently defined by an [XML file](http://testng.org/doc/documentation-main.html#testng-xml). 
+Listing 3 shows the test suite definition produced when creating a new test suite from 
+the Maven archetype (it's located at `src/main/resources/org/opengis/cite/${ets-code}/testng.xml`).
+
+**Listing 3: A test suite definition file**
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="${ets-code}-${version}" verbose="0" configfailurepolicy="continue">
+  <parameter name="iut"  value=""/>
+
+  <listeners>
+    <listener class-name="org.opengis.cite.alpha10.TestRunListener" />
+    <listener class-name="org.opengis.cite.alpha10.SuiteFixtureListener" />
+    <listener class-name="org.opengis.cite.alpha10.TestFailureListener" />
+  </listeners>
+
+  <test name="Conformance Level 1">
+    <packages>
+      <package name="org.opengis.cite.alpha10.level1" />
+    </packages>
+  </test>
+  <test name="Conformance Level 2">
+    <packages>
+      <package name="org.opengis.cite.alpha10.level2" />
+    </packages>
+  </test>
+</suite>
+```
+
+Each &lt;test&gt; element occurring within a top-level &lt;suite&gt; element denotes 
+a set of tests that corresponds to a conformance class or level. Each set contains 
+one or more test classes that focus on particular capabilities or a functional area. 
+A test class contains test methods that implement the actual test cases. In Listing 
+3 the test classes are identified implicitly by package name. It is strongly 
+recommended that each conformance class have a corresponding package that contains 
+its constituent test classes. Keep in mind that the test sets (&lt;test&gt; elements) 
+comprising a suite are executed in document order as they occur in the XML 
+suite definition.
+
+It is also possible to incorporate tests implemented in other test suites. This is 
+accomplished by simply referring to the external packages or classes in the test 
+suite definition. For example, the WFS 2.0 test suite includes several test classes 
+from the GML 3.2 suite (see Listing 4).
+
+**Listing 4: Incorporating tests from other suites**
+
+```xml
+<test name="All GML application schemas">
+  <classes>
+    <class name="org.opengis.cite.iso19136.general.XMLSchemaTests" />
+    <class name="org.opengis.cite.iso19136.general.GeneralSchemaTests" />
+    <class name="org.opengis.cite.iso19136.general.ModelAndSyntaxTests" />
+    <class name="org.opengis.cite.iso19136.general.ComplexPropertyTests" />
+  </classes>
+</test>
+
+<test name="Simple WFS">
+  <packages>
+    <package name="org.opengis.cite.iso19142.simple" />
+  </packages>
+</test>
+```
+
+Each test suite is packaged as a standard JAR file. All classes must be available 
+on the classpath when a test suite is executed.
+
 
 ## Test fixtures
 
