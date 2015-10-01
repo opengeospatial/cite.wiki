@@ -10,8 +10,13 @@ September 25 | September 28 -  October 2
 October 23 | October 26 - 30
 November 20 |  November 23 - 27
 
-Note: No release in December
+## 2016
+Deadline to request release of test | Release in Beta and Production
+January 22  | January 25 - January 30
+February 20 | February 22 - February 26
 
+
+Note: No release in December
 
 
 
