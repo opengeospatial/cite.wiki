@@ -220,9 +220,13 @@ TestNG behavior. See the TestNG documentation for more information about the
 
 
 ## Test methods
+
+A test method is identified with the `@Test` annotation.
+
 - Implementation
 - Custom assertions
-- Assertion error messages 
+- Assertion error messages
+- Utility libraries
 
 ## Test preconditions
 
@@ -235,3 +239,15 @@ TestNG behavior. See the TestNG documentation for more information about the
 
 ## Unit tests
 
+
+## Further resources
+
+### Documentation
+* [TestNG documentation](http://testng.org/doc/documentation-main.html)
+* [TestNG Beginner's Guide](https://books.google.ca/books?id=bCvcMcLZwV4C) (book)
+* [Next Generation Java Testing: TestNG and Advanced Concepts](https://books.google.ca/books?id=bCvcMcLZwV4C) (book)
+
+### Mailing lists
+* [TestNG users](https://groups.google.com/forum/#!forum/testng-users)
+* [OGC CITE developers](https://lists.opengeospatial.org/mailman/listinfo/cite-dev)
+* [OGC CITE users](https://lists.opengeospatial.org/mailman/listinfo/cite-forum)
