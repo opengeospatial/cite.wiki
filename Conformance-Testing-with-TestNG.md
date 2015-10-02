@@ -9,17 +9,17 @@ a kind of "black box" testing that examines the externally visible characteristi
 behaviors of the implementation under test (IUT).
 
 The OGC maintains a [testing facility](http://cite.opengeospatial.org/te2/) for its members
-that currently provides access to test suites for more than 20 OGC specifications; some of 
-these specifications are international standards that have been jointly produced with ISO 
-([TC 211: Geographic information/Geomatics](http://www.isotc211.org/)). Every OGC specification 
-includes an _abstract test suite_ (ATS) that describes the conformance requirements. The 
-ATS--which generally appears in Annex A--establishes a basis for developing an _executable 
-test suite_ (ETS) that is run to perform a conformity assessment.
+that currently provides access to test suites for more than 20 OGC specifications, some of 
+which are international standards that have been jointly produced with ISO ([TC 211](http://www.isotc211.org/), 
+Geographic information/Geomatics). Every OGC specification includes an _abstract test suite_ 
+(ATS) that describes the conformance requirements. The ATS&#8212;which generally appears in 
+Annex A&#8212;establishes a basis for developing an _executable test suite_ (ETS) that is 
+run to perform a conformity assessment.
 
 The official OGC test harness ([TEAM Engine](https://github.com/opengeospatial/teamengine)) 
 can execute test suites written using [TestNG](http://testng.org/), a popular Java-based 
-testing framework. A Maven [archetype](http://maven.apache.org/archetype/) is available that 
-provides a template for creating a new ETS; it quickly generates a rudimentary test suite that 
+testing framework. A Maven [archetype](http://maven.apache.org/archetype/) is available to 
+serve as a template for creating a new ETS; it quickly generates a rudimentary test suite that 
 can be run immediately. The [source code](https://github.com/opengeospatial/ets-archetype-testng) 
 is hosted at GitHub. Project releases are available in the [central Maven repository](http://search.maven.org/) 
 with these coordinates (using the [latest version](https://repo1.maven.org/maven2/org/opengis/cite/ets-archetype-testng/) 
@@ -38,8 +38,9 @@ In order to use the archetype and build the resulting test suite a [Java Develop
 To create a new test suite open a command shell and invoke the interactive __archetype:generate__ 
 goal. It is necessary to specify the `ets-code` property at this point, the value of which must 
 be a legal Java package name. For OGC test suites the convention is to identify the principal 
-specification by major and minor version (wfs20, cat30, etc.). See Listing 1 for an example 
-(note that long lines are broken in code listings using the '\' character).
+specification by major and minor version: wfs20, cat30, and the like. See Listing 1 for 
+an example (note that in code listings the '\' character indicates that a line is 
+continued).
 
 **Listing 1: Using the archetype interactively**
 
@@ -68,7 +69,7 @@ Listing 2.
 The TestNG framework offers considerable flexibility regarding the overall organization 
 of a test suite. A test suite can be conveniently defined by an [XML file](http://testng.org/doc/documentation-main.html#testng-xml). 
 Listing 3 shows the test suite definition produced when creating a new test suite from 
-the Maven archetype (it's located at `src/main/resources/org/opengis/cite/${ets-code}/testng.xml`).
+the Maven archetype (it's a resource file located at `src/main/resources/org/opengis/cite/${ets-code}/testng.xml`).
 
 **Listing 3: A test suite definition file**
 
@@ -97,16 +98,15 @@ the Maven archetype (it's located at `src/main/resources/org/opengis/cite/${ets-
 ```
 
 Each &lt;test&gt; element occurring within a top-level &lt;suite&gt; element denotes 
-a set of tests that corresponds to a conformance class or level. Each set contains 
-one or more test classes that focus on particular capabilities or a functional area. 
-A test class contains test methods that implement the actual test cases. In Listing 
-3 the test classes are identified implicitly by package name. It is strongly 
-recommended that each conformance class have a corresponding package that contains 
-its constituent test classes. Keep in mind that the test sets (&lt;test&gt; elements) 
-comprising a suite are executed in document order as they occur in the XML 
-suite definition.
+a collection of tests that corresponds to a conformance class or level. Each collection 
+contains one or more test classes that focus on a functional area. A test class 
+contains test methods that implement the actual test cases. In Listing 3 the test 
+classes are identified implicitly by package name. It is strongly recommended that 
+each conformance class have a corresponding package that contains its constituent 
+test classes. Keep in mind that the test sets (&lt;test&gt; elements) comprising 
+a suite are executed in document order as they occur in the XML suite definition.
 
-It is also possible to incorporate tests implemented in other test suites. This is 
+It is possible to incorporate tests implemented in other test suites. This is 
 accomplished by simply referring to the external packages or classes in the test 
 suite definition. For example, the WFS 2.0 test suite includes several test classes 
 from the GML 3.2 suite (see Listing 4).
@@ -135,6 +135,41 @@ on the classpath when a test suite is executed.
 
 
 ## Test fixtures
+
+A test fixture is a set of resources that must be in place in order to run a test 
+and verify the outcome. A fixture might include items such as metadata about the 
+test subject, schemas used to validate response messages, or specialized client 
+components. Test fixtures can be created at multiple levels depending on how widely 
+they should be shared. A class fixture is shared by all test methods defined in 
+the class (or a subclass). A suite fixture contains items that are broadly accessible.
+
+In the TestNG framework the [ITestContext](http://testng.org/javadocs/org/testng/ITestContext.html) 
+interface represents a high-level test fixture that can be augmented with user-defined 
+attributes (of any type) that are set or retrieved as needed. One common testing scenario 
+involves compiling an XML Schema resource using the JAXP Validation API and then storing the 
+resulting thread-safe Schema object as a test suite ([ISuite](http://testng.org/javadocs/org/testng/ISuite.html)) 
+attribute that can be readily accessed by test methods.
+
+A test suite generated using the Maven archetype includes the `org.opengis.cite.${ets-code}.SuiteFixtureListener` 
+class. The <code>processSuiteParameters</code> method demonstrates how to parse a 
+test run input argument and store the resulting DOM Document object as a suite 
+attribute (Listing 5).
+
+**Listing 5: Assembling a test suite fixture**
+
+    ISuite suite;  // injected by TestNG
+    Map<String, String> params = suite.getXmlSuite().getParameters();
+    String iutParam = params.get(TestRunArg.IUT.toString());    
+    URI iutRef = URI.create(iutParam.trim());
+    Document iutDoc = URIUtils.parseURI(iutRef);
+    suite.setAttribute(SuiteAttribute.TEST_SUBJECT.getName(), iutDoc);
+
+Note that in most cases the SuiteFixtureListener class will need to be modified in 
+order to accommodate particular testing requirements. For example, if the main 
+test input is not an XML resource it would be more appropriate to store the 
+content of the resource in a local file or database for the duration of the 
+test run.
+
 
 ## Test listeners 
 - built-in listeners 
