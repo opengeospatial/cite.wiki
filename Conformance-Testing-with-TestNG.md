@@ -35,12 +35,12 @@ In order to use the archetype and build the resulting test suite a [Java Develop
 * JDK 7 or higher
 * Apache Maven 3.0 or higher
 
-To create a new test suite open a command shell and invoke the interactive __archetype:generate__ 
-goal. It is necessary to specify the `ets-code` property at this point, the value of which must 
-be a legal Java package name. For OGC test suites the convention is to identify the principal 
-specification by major and minor version: wfs20, cat30, and the like. See Listing 1 for 
-an example (note that in code listings the '\' character indicates that a line is 
-continued).
+To create a new test suite open a command shell (terminal window) and invoke the interactive 
+__archetype:generate__ goal. It is necessary to specify the `ets-code` property at this point, 
+the value of which must be a legal Java package name. For OGC test suites the convention is 
+to identify the principal specification by major and minor version: wfs20, cat30, and the 
+like. See Listing 1 for a sample invocation where the ets-code value is "alpha10"; note 
+that a '\' (backslash) character indicates that a line is continued.
 
 **Listing 1: Using the archetype interactively**
 
@@ -172,8 +172,52 @@ test run.
 
 
 ## Test listeners 
-- built-in listeners 
-- custom listeners (pre-/post-processing, reporting, etc.)
+
+Several listener interfaces are provided by the TestNG framework in order to modify 
+or extend default behaviors. The `ISuiteListener` and `ITestListener` interfaces are 
+of particular interest. The former includes methods that are invoked before and after 
+a test suite is executed; the latter declares several callback methods pertaining to 
+the life cycles of test classes and test methods.
+
+A test suite generated using the Maven archetype contains several predefined listeners 
+referenced in the definition file (see Listing 3). These listeners are all contained 
+in the root package; they are summarized in Table 1.
+
+<table>
+  <caption>Table 1: Predefined listeners</caption>
+  <thead>
+    <tr style="text-align: left; background-color: LightCyan">
+      <th>Name</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TestRunListener (IExecutionListener)</td>
+      <td>A listener that is invoked before and after a test run; it is typically used 
+      to configure components of the test environment for the duration of the entire 
+      test run.</td>
+    </tr>
+    <tr>
+      <td>SuiteFixtureListener (ISuiteListener)</td>
+      <td>A listener that performs various initialization and clean-up tasks, such as: 
+      processing input arguments, compiling application schemas, and deleting any temporary 
+      files created during a test run.</td>
+    </tr>
+    <tr>
+      <td>TestFailureListener (ITestListener)</td>
+      <td>A listener that augments a test result with diagnostic information in the event 
+      that a test method failed; this information will appear in the XML report when the 
+      test run is completed.</td>
+    </tr>
+  </tbody>
+</table>
+
+The predefined listeners may be modified if desired, and test developers can introduce 
+additional listeners that perform various pre- and post-processing tasks or modify 
+TestNG behavior. See the TestNG documentation for more information about the 
+[listener interfaces](http://testng.org/doc/documentation-main.html#testng-listeners).
+
 
 ## Test methods
 - Implementation
