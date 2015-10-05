@@ -257,9 +257,66 @@ this refers to the test requirement(s) or abstract test case that form the test 
 The Javadoc comments for the method should provide more information about the expected 
 result.
 
-- Custom assertions
-- Assertion error messages
-- Utility libraries
+Test methods may accept parameters, which is a very useful capability in some circumstances. 
+For example, when testing a web service a particular test may apply to every supported protocol 
+binding listed in the service description. Instead of implementing one test for each binding, 
+a single test with a parameter that identifies a specific binding will suffice. There are 
+[two main mechanisms](http://testng.org/doc/documentation-main.html#parameters) for passing 
+parameters:
+
+* specify simple values in the test suite definition (testng.xml)
+* supply arbitrary values&#8212;even Java objects&#8212;with data providers
+
+While TestNG does provide a basic [assertion facility](http://testng.org/javadocs/org/testng/Assert.html), 
+many test suites benefit from the use of custom assertions. The `ETSAssert` class in the 
+root package is provided for this purpose, and test developers are free to add more as 
+needed.
+
+Informative error messages greatly aid the diagnosis of test failures. The test method shown 
+in Listing 6 builds an assertion error message using a format string that includes several 
+arguments supplying details and contextual information. The `ErrorMessageKeys` class in the 
+root package defines keys that identify format strings in locale-specific resource bundles. For 
+example, the `ErrorMessageKeys.NOT_SCHEMA_VALID` key value is "NotSchemaValid"; this corresponds 
+to an entry in the properties file at src/main/resources/org/opengis/cite/${ets-code}/MessageBundle.properties: 
+
+    NotSchemaValid = {0} schema validation error(s) detected.\n {1}
+
+Test developers are strongly encouraged to follow this practice. As an additional benefit,
+error messages can be provided in multiple languages using locale-specific data. This is 
+primarily accomplished by creating a new properties file that contains the translated 
+values (MessageBundle_fr.properties, for example). For more information, see the 
+[Java internationalization tutorial](https://docs.oracle.com/javase/tutorial/i18n/).
+
+A test suite can make use of third-party libraries as needed; these dependencies are 
+explicitly identified in the project's POM file. The utility libraries listed in Table 
+2 may also be of interest if conformance testing entails more specialized assertion 
+checking. The source code can be obtained from GitHub, and release artifacts are available 
+from the [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22org.opengis.cite%22) 
+repository.
+
+<table>
+  <caption>Table 2: OGC/CITE utility libraries</caption>
+  <thead>
+    <tr style="text-align: left; background-color: LightCyan">
+      <th>Library</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a target="_blank" href="https://github.com/opengeospatial/schema-utils">schema-utils</a></td>
+      <td>Provides support for validating XML representations using the following standard 
+      schema languages: W3C XML Schema 1.0, Schematron (ISO/IEC 19757-3:2006), and RELAX NG 
+      (ISO/IEC 19757-2:2008).</td>
+    </tr>
+    <tr>
+      <td><a target="_blank" href="https://github.com/opengeospatial/geomatics-geotk">geomatics-geotk</a></td>
+      <td>Provides support for processing spatial data and associated metadata using 
+      various Geotk modules (see http://www.geotoolkit.org/)</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## Test preconditions
 
@@ -277,8 +334,8 @@ result.
 
 ### Documentation
 * [TestNG documentation](http://testng.org/doc/documentation-main.html)
-* [TestNG Beginner's Guide](https://books.google.ca/books?id=9CuP8S2glWQC) (book)
-* [Next Generation Java Testing: TestNG and Advanced Concepts](https://books.google.ca/books?id=bCvcMcLZwV4C) (book)
+* [TestNG Beginner's Guide](https://books.google.com/books?id=9CuP8S2glWQC) (Google Books)
+* [Next Generation Java Testing: TestNG and Advanced Concepts](https://books.google.com/books?id=bCvcMcLZwV4C) (Google Books)
 
 ### Mailing lists
 * [TestNG users](https://groups.google.com/forum/#!forum/testng-users)
