@@ -2,11 +2,15 @@
 
 ## Contents
 
-- [Getting started](#s1)
-- [Defining a test suite](#s2)
-- [Test fixtures](#s3)
-- [Test listeners](#s4)
-- [Test methods](#s5)
+1. [Getting started](#s1)
+2. [Defining a test suite](#s2)
+3. [Test fixtures](#s3)
+4. [Test listeners](#s4)
+5. [Test methods](#s5)
+6. [Test preconditions](#s6)
+7. [Test suite documentation](#s7)
+8. [Unit tests](#s8)
+9. [Further resources](#s9)
 
 -----
 
@@ -299,7 +303,7 @@ values (MessageBundle_fr.properties, for example). For more information, see the
 
 A test suite can make use of third-party libraries as needed; these dependencies are 
 explicitly identified in the project's POM file. The utility libraries listed in Table 
-2 may also be of interest if conformance testing entails more specialized assertion 
+2 may also be of interest if conformance testing calls for more specialized assertion 
 checking. The source code can be obtained from GitHub, and the release artifacts are available 
 from the [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22org.opengis.cite%22) 
 repository.
@@ -328,19 +332,41 @@ repository.
 </table>
 
 
-## Test preconditions
+## <a name="s6">6</a> Test preconditions
 
-## Test suite documentation
-- README
+A test, conformance class, or even an entire test suite may be subject to various preconditions 
+that must be satisfied before it can be executed. For example, a web service must be available 
+before a test run is initiated. Tests covering optional capabilities are generally not run if 
+they are not implemented. If any precondition is not met, the affected tests are assigned a 
+"SKIP" result.
+
+TestNG provides several annotations for configuration methods that check preconditions:
+
+- @BeforeSuite: The method will be run before any test methods in the suite are run.
+- @BeforeTest: The method will be run before any test methods in the affiliated &lt;test&gt; 
+set are run. 
+- @BeforeClass: The method will be run before any test method defined in the current class 
+is invoked.
+
+As a convenience, a test suite generated with the Maven archetype contains a `SuitePreconditions` 
+class wherein BeforeSuite methods can be defined. If a class containing configuration methods 
+belongs to a package that is not already listed in the test suite definition, it must be 
+added so the test runner will find it.
+
+
+## <a name="s7">7</a> Test suite documentation
+- Project README
 - Javadoc overview
-- site content
-- CTL wrapper script 
-- TE config file
+- Site content
+- TEAM Engine resources
+  - CTL wrapper script 
+  - Configuration file
 
-## Unit tests
+
+## <a name="s8">8</a> Unit tests
 
 
-## Further resources
+## <a name="s9">9</a> Further resources
 
 ### Documentation
 * [TestNG documentation](http://testng.org/doc/documentation-main.html)
