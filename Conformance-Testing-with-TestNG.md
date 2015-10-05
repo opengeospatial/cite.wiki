@@ -1,6 +1,16 @@
 # Conformance Testing with TestNG
 
-## Getting started
+## Contents
+
+- [Getting started](#s1)
+- [Defining a test suite](#s2)
+- [Test fixtures](#s3)
+- [Test listeners](#s4)
+- [Test methods](#s5)
+
+-----
+
+## <a name="s1">1</a> Getting started
 
 The purpose of conformance testing is to determine the extent to which a product satisfies 
 the requirements stipulated in the relevant specifications. In the context of the Open 
@@ -64,7 +74,7 @@ Listing 2.
         -Dpackage=org.opengis.cite.alpha10
 
 
-## Defining a test suite
+## <a name="s2">2</a> Defining a test suite
 
 The TestNG framework offers considerable flexibility regarding the overall organization 
 of a test suite. A test suite can be conveniently defined by an [XML file](http://testng.org/doc/documentation-main.html#testng-xml). 
@@ -142,7 +152,7 @@ Each test suite is packaged as a standard JAR file. All classes must be availabl
 on the classpath when a test suite is executed.
 
 
-## Test fixtures
+## <a name="s3">3</a> Test fixtures
 
 A test fixture is a set of resources that must be in place in order to run a test 
 and verify the outcome. A fixture might include items such as metadata about the 
@@ -179,7 +189,7 @@ content of the resource in a local file or database for the duration of the
 test run.
 
 
-## Test listeners 
+## <a name="s4">4</a> Test listeners 
 
 Several listener interfaces are provided by the TestNG framework in order to modify 
 or extend default behaviors. The `ISuiteListener` and `ITestListener` interfaces are 
@@ -227,14 +237,14 @@ TestNG behavior. See the TestNG documentation for more information about the
 [listener interfaces](http://testng.org/doc/documentation-main.html#testng-listeners).
 
 
-## Test methods
+## <a name="s5">5</a> Test methods
 
 In general, an abstract test case (ATC) gives rise to one or more test methods that 
-realize it. A test method bears the `@Test` annotation, which identifies it to the 
-test runner (SuiteRunner). In general, a test method includes at least one assertion 
-in order to verify the expected outcome: the content of a response message, the 
-state of the test subject, and so on. Listing 6 displays a test method that validates 
-an XML resource against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc4287).
+realize it. A test method bears the `@Test` annotation, which is automatically detected
+by the test runner (SuiteRunner). In general, a test method includes at least one assertion 
+in order to verify the expected outcome: the content of a response message, the state of 
+the test subject, and so on. Listing 6 displays a test method that validates an XML resource 
+against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc4287).
 
 **Listing 6: Sample test method**
 
@@ -290,7 +300,7 @@ values (MessageBundle_fr.properties, for example). For more information, see the
 A test suite can make use of third-party libraries as needed; these dependencies are 
 explicitly identified in the project's POM file. The utility libraries listed in Table 
 2 may also be of interest if conformance testing entails more specialized assertion 
-checking. The source code can be obtained from GitHub, and release artifacts are available 
+checking. The source code can be obtained from GitHub, and the release artifacts are available 
 from the [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22org.opengis.cite%22) 
 repository.
 
@@ -312,7 +322,7 @@ repository.
     <tr>
       <td><a target="_blank" href="https://github.com/opengeospatial/geomatics-geotk">geomatics-geotk</a></td>
       <td>Provides support for processing spatial data and associated metadata using 
-      various Geotk modules (see http://www.geotoolkit.org/)</td>
+      various <a target="_blank" href="http://www.geotoolkit.org/">Geotk modules</a>.</td>
     </tr>
   </tbody>
 </table>
