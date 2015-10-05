@@ -5,7 +5,7 @@
 The purpose of conformance testing is to determine the extent to which a product satisfies 
 the requirements stipulated in the relevant specifications. In the context of the Open 
 Geospatial Consortium's (OGC) [compliance program](http://cite.opengeospatial.org/), it is 
-a kind of "black box" testing that examines the externally visible characteristics or 
+a kind of "black box" testing that examines only the externally visible characteristics or 
 behaviors of the implementation under test (IUT).
 
 The OGC maintains a [testing facility](http://cite.opengeospatial.org/te2/) for its members
@@ -138,9 +138,9 @@ on the classpath when a test suite is executed.
 
 A test fixture is a set of resources that must be in place in order to run a test 
 and verify the outcome. A fixture might include items such as metadata about the 
-test subject, schemas used to validate response messages, or specialized client 
-components. Test fixtures can be created at multiple levels depending on how widely 
-they should be shared. A class fixture is shared by all test methods defined in 
+test subject, schemas used to validate response messages, input data, or specialized 
+client components. Test fixtures can be created at multiple levels depending on how 
+widely they should be shared. A class fixture is shared by all test methods defined in 
 the class (or a subclass). A suite fixture contains items that are broadly accessible.
 
 In the TestNG framework the [ITestContext](http://testng.org/javadocs/org/testng/ITestContext.html) 
@@ -221,9 +221,34 @@ TestNG behavior. See the TestNG documentation for more information about the
 
 ## Test methods
 
-A test method is identified with the `@Test` annotation.
+In general, an abstract test case (ATC) gives rise to one or more test methods that 
+realize it. A test method bears the `@Test` annotation, which identifies it to the 
+test runner (SuiteRunner). In general, a test method includes at least one assertion 
+in order to verify the expected outcome: the content of a response message, the 
+state of the test subject, and so on. Listing 6 displays a test method that validates 
+an XML resource against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc4287).
 
-- Implementation
+**Listing 6: Sample test method**
+
+```java
+@Test(description = "ATC 1-3")
+public void docIsValidAtomFeed() throws SAXException, IOException {
+    URL schemaRef = getClass().getResource(
+            "/org/opengis/cite/alpha10/rnc/atom.rnc");
+    RelaxNGValidator rngValidator = new RelaxNGValidator(schemaRef);
+    rngValidator.validate(new DOMSource(testSubject));
+    ValidationErrorHandler err = rngValidator.getErrorHandler();
+    Assert.assertFalse(err.errorsDetected(),
+            ErrorMessage.format(ErrorMessageKeys.NOT_SCHEMA_VALID,
+            err.getErrorCount(), err.toString()));
+}
+```
+
+Note that the `@Test` annotation in Listing 6 contains a _description_ attribute; 
+this refers to the test requirement(s) or abstract test case that form the test basis. 
+The Javadoc comments for the method should provide more information about the expected 
+result.
+
 - Custom assertions
 - Assertion error messages
 - Utility libraries
@@ -244,10 +269,10 @@ A test method is identified with the `@Test` annotation.
 
 ### Documentation
 * [TestNG documentation](http://testng.org/doc/documentation-main.html)
-* [TestNG Beginner's Guide](https://books.google.ca/books?id=bCvcMcLZwV4C) (book)
+* [TestNG Beginner's Guide](https://books.google.ca/books?id=9CuP8S2glWQC) (book)
 * [Next Generation Java Testing: TestNG and Advanced Concepts](https://books.google.ca/books?id=bCvcMcLZwV4C) (book)
 
 ### Mailing lists
 * [TestNG users](https://groups.google.com/forum/#!forum/testng-users)
-* [OGC CITE developers](https://lists.opengeospatial.org/mailman/listinfo/cite-dev)
-* [OGC CITE users](https://lists.opengeospatial.org/mailman/listinfo/cite-forum)
+* [OGC/CITE developers](https://lists.opengeospatial.org/mailman/listinfo/cite-dev)
+* [OGC/CITE users](https://lists.opengeospatial.org/mailman/listinfo/cite-forum)
