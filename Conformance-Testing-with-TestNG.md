@@ -99,12 +99,20 @@ the Maven archetype (it's a resource file located at `src/main/resources/org/ope
 
 Each &lt;test&gt; element occurring within a top-level &lt;suite&gt; element denotes 
 a collection of tests that corresponds to a conformance class or level. Each collection 
-contains one or more test classes that focus on a functional area. A test class 
-contains test methods that implement the actual test cases. In Listing 3 the test 
+contains one or more test classes that focus on a functional area. In a test report 
+the results are typically summarized by conformance class as shown in Figure 1.
+
+**Figure 1: Test results summary**
+
+[[images/results-overview.png]]
+
+A test class contains test methods that implement the actual test cases. In Listing 3 the test 
 classes are identified implicitly by package name. It is strongly recommended that 
 each conformance class have a corresponding package that contains its constituent 
 test classes. Keep in mind that the test sets (&lt;test&gt; elements) comprising 
 a suite are executed in document order as they occur in the XML suite definition.
+
+
 
 It is possible to incorporate tests implemented in other test suites. This is 
 accomplished by simply referring to the external packages or classes in the test 
