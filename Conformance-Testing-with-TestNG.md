@@ -8,9 +8,7 @@
 4. [Test listeners](#s4)
 5. [Test methods](#s5)
 6. [Test preconditions](#s6)
-7. [Test suite documentation](#s7)
-8. [Unit tests](#s8)
-9. [Further resources](#s9)
+7. [Further resources](#s7)
 
 -----
 
@@ -76,6 +74,15 @@ Listing 2.
         -Dets-code=alpha10 \
         -DartifactId=ets-alpha10 \
         -Dpackage=org.opengis.cite.alpha10
+
+After an initial test suite has been created, several files must be updated in order to 
+describe the test suite and provide guidance to users:
+
+- README (/)
+- Javadoc overview (/src/main/javadoc/overview.html)
+- Site content (/src/site/)
+- CTL wrapper script (/src/main/scripts/ctl/)
+- TEAM-Engine configuration file (/src/main/config/teamengine/config.xml)
 
 
 ## <a name="s2">2</a> Defining a test suite
@@ -253,8 +260,11 @@ against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc428
 **Listing 6: Sample test method**
 
 ```java
+/**
+ * Verify that the entity is a valid Atom feed in accord with RFC 4287.
+ */
 @Test(description = "ATC 1-3")
-public void docIsValidAtomFeed() throws SAXException, IOException {
+public void validAtomFeed() throws SAXException, IOException {
     URL schemaRef = getClass().getResource(
             "/org/opengis/cite/alpha10/rnc/atom.rnc");
     RelaxNGValidator rngValidator = new RelaxNGValidator(schemaRef);
@@ -331,6 +341,15 @@ repository.
   </tbody>
 </table>
 
+In order to provide some assurance that a test suite is implemented correctly it is necessary 
+to develop unit tests that verify the conformance test methods. The [JUnit framework](http://junit.org/) 
+is used for this purpose. Several sample unit tests are can be found in the src/test/java 
+directory.
+
+Some conformance tests may use quite a few objects in the course of accessing a fixture, interacting 
+with the IUT, or verifying a result. When it is desirable to mock or stub other objects in a unit 
+test, the [Mockito framework](http://mockito.org/) can be very useful.
+
 
 ## <a name="s6">6</a> Test preconditions
 
@@ -344,29 +363,17 @@ TestNG provides several annotations for configuration methods that check precond
 
 - @BeforeSuite: The method will be run before any test methods in the suite are run.
 - @BeforeTest: The method will be run before any test methods in the affiliated &lt;test&gt; 
-set are run. 
+set are run (usually applied to conformance classes).
 - @BeforeClass: The method will be run before any test method defined in the current class 
 is invoked.
 
 As a convenience, a test suite generated with the Maven archetype contains a `SuitePreconditions` 
-class wherein BeforeSuite methods can be defined. If a class containing configuration methods 
-belongs to a package that is not already listed in the test suite definition, it must be 
-added so the test runner will find it.
+class wherein BeforeSuite methods can be defined. Be aware that if a class containing any 
+configuration methods is not already included in the test suite definition, it must be added 
+so the test runner will find it.
 
 
-## <a name="s7">7</a> Test suite documentation
-- Project README
-- Javadoc overview
-- Site content
-- TEAM Engine resources
-  - CTL wrapper script 
-  - Configuration file
-
-
-## <a name="s8">8</a> Unit tests
-
-
-## <a name="s9">9</a> Further resources
+## <a name="s7">7</a> Further resources
 
 ### Documentation
 * [TestNG documentation](http://testng.org/doc/documentation-main.html)
