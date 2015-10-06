@@ -75,6 +75,24 @@ Listing 2.
         -DartifactId=ets-alpha10 \
         -Dpackage=org.opengis.cite.alpha10
 
+The main class, `TestNGController`, resides in the root package; it implements the 
+`TestSuiteController` interface declared in the [teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi) 
+module. The actual test run arguments are supplied in an XML representation of a Java 
+properties file. Specify the location of this file as a command-line argument or simply 
+put it in your user home directory (\$HOME or %USERPROFILE%) and name it “test-run-props.xml”. 
+An example is shown in Listing 3 (see also src/main/config/test-run-props.xml).
+
+**Listing 3: Passing test run arguments in a properties file**
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties version="1.0">
+  <comment>Test run arguments</comment>
+  <entry key="iut">http://www.w3schools.com/xml/note.xml</entry>
+</properties>
+```
+
 After an initial test suite has been created, several files must be updated in order to 
 describe the test suite and provide guidance to users:
 
@@ -89,10 +107,10 @@ describe the test suite and provide guidance to users:
 
 The TestNG framework offers considerable flexibility regarding the overall organization 
 of a test suite. A test suite can be conveniently defined by an [XML file](http://testng.org/doc/documentation-main.html#testng-xml). 
-Listing 3 shows the test suite definition produced when creating a new test suite from 
+Listing 4 shows the test suite definition produced when creating a new test suite from 
 the Maven archetype (it's a resource file located at `src/main/resources/org/opengis/cite/${ets-code}/testng.xml`).
 
-**Listing 3: A test suite definition file**
+**Listing 4: A test suite definition file**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -127,9 +145,9 @@ the results are typically summarized by conformance class as shown in Figure 1.
 
 [[images/results-overview.png]]
 
-A test class contains test methods that implement the actual test cases. In Listing 3 the test 
-classes are identified implicitly by package name. It is strongly recommended that 
-each conformance class have a corresponding package that contains its constituent 
+A test class contains test methods that implement the actual test cases. In Listing 4 
+the test classes are identified implicitly by package name. It is strongly recommended 
+that each conformance class have a corresponding package that contains its constituent 
 test classes. Keep in mind that the test sets (&lt;test&gt; elements) comprising 
 a suite are executed in document order as they occur in the XML suite definition.
 
@@ -138,9 +156,9 @@ a suite are executed in document order as they occur in the XML suite definition
 It is possible to incorporate tests implemented in other test suites. This is 
 accomplished by simply referring to the external packages or classes in the test 
 suite definition. For example, the WFS 2.0 test suite includes several test classes 
-from the GML 3.2 suite (see Listing 4).
+from the GML 3.2 suite (see Listing 5).
 
-**Listing 4: Incorporating tests from other suites**
+**Listing 5: Incorporating tests from other suites**
 
 ```xml
 <test name="All GML application schemas">
@@ -182,9 +200,9 @@ attribute that can be readily accessed by test methods.
 A test suite generated using the Maven archetype includes the `org.opengis.cite.${ets-code}.SuiteFixtureListener` 
 class. The <code>processSuiteParameters</code> method demonstrates how to parse a 
 test run input argument and store the resulting DOM Document object as a suite 
-attribute (Listing 5).
+attribute (Listing 6).
 
-**Listing 5: Assembling a test suite fixture**
+**Listing 6: Assembling a test suite fixture**
 
     ISuite suite;  // injected by TestNG
     Map<String, String> params = suite.getXmlSuite().getParameters();
@@ -209,7 +227,7 @@ a test suite is executed; the latter declares several callback methods pertainin
 the life cycles of test classes and test methods.
 
 A test suite generated using the Maven archetype contains several predefined listeners 
-referenced in the definition file (see Listing 3). These listeners are all contained 
+referenced in the definition file (see Listing 4). These listeners are all contained 
 in the root package; they are summarized in Table 1.
 
 <table>
@@ -254,10 +272,10 @@ In general, an abstract test case (ATC) gives rise to one or more test methods t
 realize it. A test method bears the `@Test` annotation, which is automatically detected
 by the test runner (SuiteRunner). In general, a test method includes at least one assertion 
 in order to verify the expected outcome: the content of a response message, the state of 
-the test subject, and so on. Listing 6 displays a test method that validates an XML resource 
+the test subject, and so on. Listing 7 displays a test method that validates an XML resource 
 against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc4287).
 
-**Listing 6: Sample test method**
+**Listing 7: Sample test method**
 
 ```java
 /**
@@ -276,7 +294,7 @@ public void validAtomFeed() throws SAXException, IOException {
 }
 ```
 
-Note that the `@Test` annotation in Listing 6 contains a _description_ attribute; 
+Note that the `@Test` annotation in Listing 7 contains a _description_ attribute; 
 this refers to the test requirement(s) or abstract test case that form the test basis. 
 The Javadoc comments for the method should provide more information about the expected 
 result.
@@ -297,7 +315,7 @@ root package is provided for this purpose, and test developers are free to add m
 needed.
 
 Informative error messages greatly aid the diagnosis of test failures. The test method shown 
-in Listing 6 builds an assertion error message using a format string that includes several 
+in Listing 7 builds an assertion error message using a format string that includes several 
 arguments supplying details and contextual information. The `ErrorMessageKeys` class in the 
 root package defines keys that identify format strings in locale-specific resource bundles. For 
 example, the `ErrorMessageKeys.NOT_SCHEMA_VALID` key value is "NotSchemaValid"; this corresponds 
