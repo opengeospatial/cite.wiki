@@ -1,6 +1,6 @@
 ## Summary of test releases in the OGC testing infrastructure
 
-Releases of new revision of tests and TEAM Engine follow a time boxed model. There is one release with new revision of tests in beta and one release in production every month. They should happen in the last week of the month. If there are any changes on a test, the test lead should have the test ready by the first 3 weeks, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed.  
+Releases of new revision of tests and TEAM Engine follow a time boxed model. There is one monthly release with new revision of tests in beta and at the same time a release in production. They should happen around the last week of the month. If there are any changes on a test, the test lead should have the test ready by the first 3 weeks, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed. The tests that are released in the production web site are those that have been in beta and no issues were reported related to that particular beta release. 
 
 The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example the following test and revision was released in beta in 2015-06
 - issue: WMS 1.1 revision 1.10 in beta 
@@ -8,41 +8,41 @@ The test lead informs of a test release by posting an issue in the OGC release t
 
 [See link to 2015-06 beta release](https://github.com/opengeospatial/te-releases/issues?q=milestone%3A%222015-06+beta%22)
 
-## The test lead should do the following:
+## Test lead release checklist:
 
-The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule).
+The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows
 
-- The master branch should contain the latests "stable" version. Make sure to run `git pull origin master` to make sure local master has the latest.
-- Make sure it builds properly running `mvn clean install`
-- Test locally the master branch with reference implementation (if there is one) or an available server (e.g. link reported in CITE Forum or issue tracker).
-- If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
-- Review closed issues to be included in the release. 
+- [ ]  The master branch should contain the latests "stable" version. Make sure to run `git pull origin master` to make sure local master has the latest.
+- [ ]  Make sure it builds properly running `mvn clean install`
+- [ ] Test locally the master branch with reference implementation (if there is one) or an available server (e.g. link reported in CITE Forum or issue tracker).
+- [ ] If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
+- [ ] Review closed issues to be included in the release. 
 	- Update title if appropriate
 	- Tag, if they are not tagged with the milestone number
-- Update release notes, usually the file is at src/site/markdown/relnotes.md
+- [ ] Update release notes, usually the file is at src/site/markdown/relnotes.md
 	- Add a new title for the revision, if there is not one already
 	- Copy the issues to be included in the release, link and title
 	- Add any other highlights
-- Commit to master.
-- Do a release. It will: create a revision based on the pom.xml version, update the GitHub page, tag, and update the revision on the pom for the next release. 
+- [ ] Commit to master.
+- [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
    -  Go to the root folder (e.g. ets-wms13)
-   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). So at the test root folder you a command like this should be executed `/path-to-script/build_release.sh`
-- Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). 
-- Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in Beta. For example: WFS 1.1 revision 1.23 in Beta.
+   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
+- [ ] Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). 
+- [ ] Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
 	
 
 ## OGC Staff should do the following:
 
 ### Beta
 
-- In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
-- Update the release file csv
-- Create a new issue in the tracker for releasing in production the revision stated in the issue. For example if the original issue is **WMS 1.3 revision 1.15 in Beta**, then the new issue is **WMS 1.3 revision 1.15 in Production**
-- announce to CITE forum and CITE SC lists the new release
+- [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
+- [ ] Update the release file csv
+- [ ] Create a new issue in the tracker for releasing in production the revision stated in the issue. For example if the original issue is **WMS 1.3 revision 1.15 in Beta**, then the new issue is **WMS 1.3 revision 1.15 in Production**
+- [ ] announce to CITE forum and CITE SC lists the new release
 
 ### Production
 
-- Review which tests were in beta and can be moved to production. If no issue were reported in the forum then the test can go to production
+- [ ] Review which tests were in beta and can be moved to production. If no issue were reported in the forum then the test can go to production
 
 ### TEAM ENGINE
 
