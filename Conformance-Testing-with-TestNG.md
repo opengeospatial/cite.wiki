@@ -227,8 +227,9 @@ a test suite is executed; the latter declares several callback methods pertainin
 the life cycles of test classes and test methods.
 
 A test suite generated using the Maven archetype contains several predefined listeners 
-referenced in the definition file (see Listing 4). These listeners are all contained 
-in the root package; they are summarized in Table 1.
+referenced in the definition file (see Listing 4). These listeners (except for the PrimarySuiteListener 
+provided by the [teamengine-spi module](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)) are all contained in the root package; they are 
+summarized in Table 1.
 
 <table>
   <caption>Table 1: Predefined listeners</caption>
