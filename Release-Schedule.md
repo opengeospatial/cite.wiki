@@ -8,7 +8,7 @@ July 24 | July 27 - 31
 August 24 | August 25 - 31
 September 25 | September 28 -  October 2
 October 23 | October 26 - 30
-November 20 |  November 23 - 27
+November 30 |  November 30 - December 4
 
 ## 2016
 Deadline to request release of test | Release in Beta and Production
