@@ -2,13 +2,16 @@
 
 ## Contents
 
-1. [Introduction](#s1)
-2. [Add a dependency on a third-party library](#s2)
-3. [Process test run arguments](#s3)
-4. [Create a shared test fixture](#s4)
-5. [Declare specification-related constants](#s5)
-6. [Create a package for each conformance class](#s6)
-7. [Add a test method](#s7)
+01. [Introduction](#s1)
+02. [Add a dependency on a third-party library](#s2)
+03. [Process test run arguments](#s3)
+04. [Create a shared test fixture](#s4)
+05. [Declare specification-related constants](#s5)
+06. [Create a package for each conformance class](#s6)
+07. [Add a test method](#s7)
+08. [Provide informative error messages](#s8)
+09. [Update TestNG configuration file](#s9)
+10. [Verify a test method](#s10)
 
 -----
 
@@ -255,3 +258,108 @@ public void fileHeaderString() throws IOException {
             .format(ErrorMessageKeys.INVALID_HEADER_STR, new String(headerString, StandardCharsets.US_ASCII)));
 }
 ```
+
+## <a name="s8">8</a> Provide informative error messages
+
+It is very important to provide informative error messages so testers are not baffled 
+by the reason for a failing test assertion. It is even possible to localize error 
+messages using resource bundles, a long-standing mechanism in Java for isolating
+[locale-specific data](https://docs.oracle.com/javase/tutorial/i18n/resbundle/).
+
+The `ErrorMessageKeys` class in the root package defines keys used to access localized 
+messages for assertion errors; the messages themselves are stored in Properties files 
+on the classpath in the root package (the MessageBundle*.properties files, one per 
+supported language). There are several keys already defined for common error messages, 
+but it is a simple matter to add more specific ones. For example, to add an error key 
+for indicating an invalid header string in a GeoPackage file:
+
+    public static final String INVALID_HEADER_STR = "InvalidHeaderString";
+
+Supplement this with matching entries in the existing resource bundles:
+
+    # MessageBundle.properties (default), MessageBundle_en.properties
+    InvalidHeaderString = Data file has unexpected header string: {0}
+
+Note the use of a message parameter, which is invaluable in providing diagnostic 
+information. As shown in recipe 7 the `ErrorMessage` class provides a method for 
+creating an assertion error message:
+
+    ErrorMessage.format(ErrorMessageKeys.INVALID_HEADER_STR, 
+        new String(headerString, StandardCharsets.US_ASCII))
+
+
+## <a name="s9">9</a> Update TestNG configuration file
+
+The execution of a test suite is driven by the TestNG configuration file, a classpath 
+resource located in the root package (the `testng.xml` file found under src/main/resources 
+in the code base). Each &lt;test&gt; element in the file corresponds to a conformance 
+class. The &lt;packages&gt; element lists the packages that contain the test methods.
+Add an element for the __Core__ conformance class:
+
+```xml
+<test name="Core">
+  <packages>
+    <package name="org.opengis.cite.gpkg10.core" />
+  </packages>
+</test>
+```
+
+
+## <a name="s10">10</a> Verify a test method
+
+Like any other code, we should be confident that the test code behaves as expected 
+such that a failing test verdict is due to a faulty IUT and not a buggy test. So we 
+define (positive and negative) unit tests in order to verify test methods. The 
+[JUnit](http://junit.org/) and [Mockito](http://mockito.org/) frameworks are available 
+for this purpose.
+
+The `VerifySQLiteContainerTests` class verifies test methods defined by `SQLiteContainerTests`.
+In general this naming convention is recommended: the test methods in _ConformanceClassATests_ 
+are exercised by _VerifyConformanceClassATests_.
+
+``java
+package org.opengis.cite.gpkg10.core;
+
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
+
+import java.io.File;
+import java.io.IOException;
+import java.net.URISyntaxException;
+import java.net.URL;
+import java.sql.SQLException;
+
+import org.junit.BeforeClass;
+import org.junit.Rule;
+import org.junit.Test;
+import org.junit.rules.ExpectedException;
+import org.opengis.cite.gpkg10.SuiteAttribute;
+import org.testng.ISuite;
+import org.testng.ITestContext;
+
+public class VerifySQLiteContainerTests {
+
+    private static ITestContext testContext;
+    private static ISuite suite;
+    @Rule
+    public ExpectedException thrown = ExpectedException.none();
+
+    @BeforeClass
+    public static void initTestFixture() {
+        testContext = mock(ITestContext.class);
+        suite = mock(ISuite.class);
+        when(testContext.getSuite()).thenReturn(suite);
+    }
+
+    @Test
+    public void validHeaderString() throws IOException, SQLException, URISyntaxException {
+        URL gpkgUrl = getClass().getResource("/gpkg/simple_sewer_features.gpkg");
+        File dataFile = new File(gpkgUrl.toURI());
+        when(suite.getAttribute(SuiteAttribute.TEST_SUBJ_FILE.getName())).thenReturn(dataFile);
+        SQLiteContainerTests iut = new SQLiteContainerTests();
+        iut.initCommonFixture(testContext);
+        iut.fileHeaderString();
+    }
+}
+
+Elements of the test fixture can be mocked or stubbed as appropriate.
