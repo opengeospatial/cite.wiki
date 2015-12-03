@@ -315,9 +315,9 @@ for this purpose.
 
 The `VerifySQLiteContainerTests` class verifies test methods defined by `SQLiteContainerTests`.
 In general this naming convention is recommended: the test methods in _ConformanceClassATests_ 
-are exercised by _VerifyConformanceClassATests_.
+are exercised by _VerifyConformanceClassATests_ (under src/test/java).
 
-``java
+```java
 package org.opengis.cite.gpkg10.core;
 
 import static org.mockito.Mockito.mock;
@@ -361,5 +361,6 @@ public class VerifySQLiteContainerTests {
         iut.fileHeaderString();
     }
 }
+```
 
 Elements of the test fixture can be mocked or stubbed as appropriate.
