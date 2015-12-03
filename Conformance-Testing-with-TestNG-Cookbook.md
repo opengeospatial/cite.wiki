@@ -5,7 +5,10 @@
 1. [Introduction](#s1)
 2. [Add a dependency on a third-party library](#s2)
 3. [Process test run arguments](#s3)
-4. [Create a common test fixture](#s4)
+4. [Create a shared test fixture](#s4)
+5. [Declare specification-related constants](#s5)
+6. [Create a package for each conformance class](#s6)
+7. [Add a test method](#s7)
 
 -----
 
@@ -69,7 +72,7 @@ void processSuiteParameters(ISuite suite) {
 ```
 
 
-## <a name="s4">4</a> Create a common test fixture
+## <a name="s4">4</a> Create a shared test fixture
 
 It is often convenient to create a shared test fixture, and the `CommonFixture` class 
 in the root package may be used for this purpose. In this test suite a shared fixture 
@@ -114,3 +117,70 @@ public void initCommonFixture(ITestContext testContext) {
 }
 ```
 
+## <a name="s5">5</a> Declare specification-related constants
+
+Most specifications define constant values that show up in test assertions. Add a class 
+to the root package that declares these constants. The `GPKG10` class contains various 
+constants pertaining to GeoPackage content and SQLite database files.
+
+```java
+/**
+ * Provides various constants pertaining to GeoPackage 1.0 data containers.
+ */
+public class GPKG10 {
+
+    /** Length of SQLite database file header (bytes). */
+    public static final int DB_HEADER_LENGTH = 100;
+    /** Starting offset of "Application ID" field in file header (4 bytes). */
+    public static final int APP_ID_OFFSET = 68;
+    /** SQLite v3 header string (terminated with a NULL character). */
+    public static final byte[] SQLITE_MAGIC_HEADER = new String("SQLite format 3\0")
+            .getBytes(StandardCharsets.US_ASCII);
+    /** Application id for OGC GeoPackage 1.0. */
+    public static final byte[] APP_GP10 = new String("GP10").getBytes(StandardCharsets.US_ASCII);
+    /** GeoPackage file name extension. */
+    public static final String GPKG_FILENAME_SUFFIX = ".gpkg";
+}
+```
+
+## <a name="s6">6</a> Create a package for each conformance class
+
+Almost every OGC specification and ISO geomatics standard ([ISO TC 211](http://www.isotc211.org/)) 
+defines one or more conformance classes. A conformance class is a set of logically 
+related test cases that cover some functional area. For example, the GeoPackage __Core__ 
+conformance class includes constraints that apply to all packages; the __Tiles__ conformance 
+class only applies to packages that contain tile data.
+
+Conformance test suites implemented using TestNG adhere to the convention of putting 
+tests that belong to different conformance classes into separate packages. So we'll 
+create a new package for the __Core__ conformance class. Don't neglect to include a
+package comment file (package-info.java) that describes the conformance class and 
+identifies the relevant source(s) of test requirements.
+
+```java
+/**
+ * This package contains tests covering the <strong>Core</strong> conformance
+ * class. The constraints apply to all GeoPackage files and fall into three
+ * areas:
+ * 
+ * <ul>
+ * <li>SQLite Container</li>
+ * <li>Spatial Reference Systems</li>
+ * <li>Contents</li>
+ * </ul>
+ * 
+ * <p style="margin-bottom: 0.5em">
+ * <strong>Sources</strong>
+ * </p>
+ * <ul>
+ * <li><a href="http://www.geopackage.org/spec/#_core" target="_blank">
+ * GeoPackage Encoding Standard - Core</a></li>
+ * </ul>
+ */
+package org.opengis.cite.gpkg10.core;
+```
+
+
+## <a name="s7">7</a> Add a test method
+
+TODO
