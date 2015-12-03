@@ -146,16 +146,17 @@ public class GPKG10 {
 ## <a name="s6">6</a> Create a package for each conformance class
 
 Almost every OGC specification and ISO geomatics standard ([ISO TC 211](http://www.isotc211.org/)) 
-defines one or more conformance classes. A conformance class is a set of logically 
-related test cases that cover some functional area. For example, the GeoPackage __Core__ 
-conformance class includes constraints that apply to all packages; the __Tiles__ conformance 
-class only applies to packages that contain tile data.
+defines an abstract test suite (ATS) containing one or more conformance classes. A 
+conformance class is a set of logically related test cases that cover some functional 
+capability. For example, the GeoPackage __Core__ conformance class includes constraints 
+that apply to all packages; the __Tiles__ conformance class only applies to packages 
+that contain tile data.
 
 Conformance test suites implemented using TestNG adhere to the convention of putting 
 tests that belong to different conformance classes into separate packages. So we'll 
 create a new package for the __Core__ conformance class. Don't neglect to include a
-package comment file (package-info.java) that describes the conformance class and 
-identifies the relevant source(s) of test requirements.
+package comment file (`package-info.java`) that describes the conformance class and 
+identifies the relevant sources of test requirements.
 
 ```java
 /**
@@ -183,4 +184,74 @@ package org.opengis.cite.gpkg10.core;
 
 ## <a name="s7">7</a> Add a test method
 
-TODO
+In general a test method is traced to an abstract test case (ATC) or requirement 
+in a relevant specification. Test classes are declared as appropriate, but often 
+it makes sense to preserve a logical grouping if a specification presents one.
+For example, the GeoPackage specification splits the core conformance constraints
+into three groups: the container itself, spatial reference systems, and package 
+contents. Declare a test class for checking the general characteristics of a 
+GeoPackage. Note that it extends `CommonFixture` so as to use the shared test 
+fixture.
+
+```java
+package org.opengis.cite.gpkg10.core;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+
+import org.opengis.cite.gpkg10.CommonFixture;
+import org.opengis.cite.gpkg10.ErrorMessage;
+import org.opengis.cite.gpkg10.ErrorMessageKeys;
+import org.opengis.cite.gpkg10.GPKG10;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+/**
+ * Defines test methods that apply to an SQLite database file. The GeoPackage
+ * standard defines a SQL database schema designed for use with the SQLite
+ * software library.
+ * 
+ * <p style="margin-bottom: 0.5em">
+ * <strong>Sources</strong>
+ * </p>
+ * <ul>
+ * <li><a href="http://www.geopackage.org/spec/#_sqlite_container" target=
+ * "_blank">GeoPackage Encoding Standard - SQLite Container</a> (OGC 12-128r12)
+ * </li>
+ * <li><a href="http://www.sqlite.org/fileformat2.html" target= "_blank">SQLite
+ * Database File Format</a></li>
+ * </ul>
+ */
+public class SQLiteContainerTests extends CommonFixture {
+}
+```
+
+Now add a test method to verify requirement 1: "A GeoPackage SHALL be a SQLite 
+database file using version 3 of the SQLite file format." Do use Javadoc comments
+to describe the applicable constraints and expected outcome.  
+
+```java
+/**
+ * A GeoPackage shall be a SQLite database file using version 3 of the
+ * SQLite file format. The first 16 bytes of a GeoPackage must contain the
+ * (UTF-8/ASCII) string "SQLite format 3", including the terminating NULL
+ * character.
+ * 
+ * @throws IOException
+ *             If an I/O error occurs while trying to read the data file.
+ * 
+ * @see <a href="http://www.geopackage.org/spec/#_requirement-1" target=
+ *      "_blank">File Format - Requirement 1</a>
+ */
+@Test(description = "See OGC 12-128r12: Requirement 1")
+public void fileHeaderString() throws IOException {
+    final byte[] headerString = new byte[GPKG10.SQLITE_MAGIC_HEADER.length];
+    try (FileInputStream fileInputStream = new FileInputStream(this.gpkgFile)) {
+        fileInputStream.read(headerString);
+    }
+    Assert.assertEquals(headerString, GPKG10.SQLITE_MAGIC_HEADER, ErrorMessage
+            .format(ErrorMessageKeys.INVALID_HEADER_STR, new String(headerString, StandardCharsets.US_ASCII)));
+}
+```
