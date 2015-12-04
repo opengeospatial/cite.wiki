@@ -1,6 +1,6 @@
 # Conformance Testing with TestNG Cookbook
 
-## Contents
+## Recipes
 
 01. [Introduction](#s1)
 02. [Add a dependency on a third-party library](#s2)
@@ -47,8 +47,8 @@ test subject, or implementation under test (IUT). The value of the _iut_ argumen
 is expected to be an absolute URI that refers to the IUT; in our example this 
 should be a GeoPackage file. The built-in listener `PrimarySuiteListener` (provided 
 by the teamengine-spi module) adds the supplied test run arguments to the collection 
-of suite-level parameters. The arguments can then be validated and processed by
-the `SuiteFixtureListener` in the root package. In the processSuiteParameters method 
+of suite-level parameters. The input arguments can then be validated and processed by
+the `SuiteFixtureListener` in the root package. In the `processSuiteParameters` method 
 the _iut_ argument value is dereferenced and the resulting entity is saved to a 
 local file. The File object is set as the value of the suite attribute named 
 "testSubjectFile"; it can then be accessed as needed.
@@ -77,8 +77,9 @@ void processSuiteParameters(ISuite suite) {
 
 ## <a name="s4">4</a> Create a shared test fixture
 
-It is often convenient to create a shared test fixture, and the `CommonFixture` class 
-in the root package may be used for this purpose. In this test suite a shared fixture 
+It is often convenient to create a shared test fixture that provides easy access to 
+commonly used objects for the duration of a test run. The `CommonFixture` class in 
+the root package may be used for this purpose. In this test suite a shared fixture 
 contains the following elements:
 
 * a SQLite database file containing a GeoPackage;
@@ -122,9 +123,10 @@ public void initCommonFixture(ITestContext testContext) {
 
 ## <a name="s5">5</a> Declare specification-related constants
 
-Most specifications define constant values that show up in test assertions. Add a class 
-to the root package that declares these constants. The `GPKG10` class contains various 
-constants pertaining to GeoPackage content and SQLite database files.
+Most specifications define constant values that show up in test assertions and error 
+messages. Add a class to the root package that declares these constants. The `GPKG10` 
+class contains various constants pertaining to GeoPackage content and SQLite database 
+files.
 
 ```java
 /**
@@ -148,12 +150,12 @@ public class GPKG10 {
 
 ## <a name="s6">6</a> Create a package for each conformance class
 
-Almost every OGC specification and ISO geomatics standard ([ISO TC 211](http://www.isotc211.org/)) 
-defines an abstract test suite (ATS) containing one or more conformance classes. A 
-conformance class is a set of logically related test cases that cover some functional 
-capability. For example, the GeoPackage __Core__ conformance class includes constraints 
-that apply to all packages; the __Tiles__ conformance class only applies to packages 
-that contain tile data.
+Almost every OGC specification and ISO geomatics standard (in the 19100 series 
+overseen by [TC 211](http://www.isotc211.org/)) defines an abstract test suite (ATS) 
+containing one or more conformance classes. A conformance class is a set of logically 
+related test cases that cover some functional capability. For example, the GeoPackage 
+__Core__ conformance class includes constraints that apply to all packages; the 
+__Tiles__ conformance class only applies to packages that contain tile data.
 
 Conformance test suites implemented using TestNG adhere to the convention of putting 
 tests that belong to different conformance classes into separate packages. So we'll 
@@ -187,14 +189,14 @@ package org.opengis.cite.gpkg10.core;
 
 ## <a name="s7">7</a> Add a test method
 
-In general a test method is traced to an abstract test case (ATC) or requirement 
+In general a test method is traced to an abstract test case (ATC) or a requirement 
 in a relevant specification. Test classes are declared as appropriate, but often 
-it makes sense to preserve a logical grouping if a specification presents one.
-For example, the GeoPackage specification splits the core conformance constraints
-into three groups: the container itself, spatial reference systems, and package 
-contents. Declare a test class for checking the general characteristics of a 
-GeoPackage. Note that it extends `CommonFixture` so as to use the shared test 
-fixture.
+it makes sense to preserve a logical grouping (this also helps to reduce the size 
+of test classes). For example, the GeoPackage specification splits the core conformance 
+constraints into three groups: the container structure, spatial reference systems, 
+and package contents. Declare a test class for checking the general characteristics 
+of a GeoPackage as a whole. Note that it extends `CommonFixture` so as to use the 
+shared test fixture.
 
 ```java
 package org.opengis.cite.gpkg10.core;
@@ -264,14 +266,15 @@ public void fileHeaderString() throws IOException {
 It is very important to provide informative error messages so testers are not baffled 
 by the reason for a failing test assertion. It is even possible to localize error 
 messages using resource bundles, a long-standing mechanism in Java for isolating
-[locale-specific data](https://docs.oracle.com/javase/tutorial/i18n/resbundle/).
+[locale-specific data](https://docs.oracle.com/javase/tutorial/i18n/resbundle/). 
+Test developers may add error messages in multiple languages if desired.
 
 The `ErrorMessageKeys` class in the root package defines keys used to access localized 
 messages for assertion errors; the messages themselves are stored in Properties files 
 on the classpath in the root package (the MessageBundle*.properties files, one per 
 supported language). There are several keys already defined for common error messages, 
 but it is a simple matter to add more specific ones. For example, to add an error key 
-for indicating an invalid header string in a GeoPackage file:
+for indicating the presence of an invalid header string in a GeoPackage file:
 
     public static final String INVALID_HEADER_STR = "InvalidHeaderString";
 
@@ -293,8 +296,9 @@ creating an assertion error message:
 The execution of a test suite is driven by the TestNG configuration file, a classpath 
 resource located in the root package (the `testng.xml` file found under src/main/resources 
 in the code base). Each &lt;test&gt; element in the file corresponds to a conformance 
-class. The &lt;packages&gt; element lists the packages that contain the test methods.
-Add an element for the __Core__ conformance class:
+class. The &lt;packages&gt; element lists the packages that contain the test methods. 
+Test methods that are not included by any reference will not be run. Add an element for 
+the __Core__ conformance class:
 
 ```xml
 <test name="Core">
@@ -314,7 +318,7 @@ define (positive and negative) unit tests in order to verify test methods. The
 for this purpose.
 
 The `VerifySQLiteContainerTests` class verifies test methods defined by `SQLiteContainerTests`.
-In general this naming convention is recommended: the test methods in _ConformanceClassATests_ 
+Adopting this naming convention is recommended: the test methods in _ConformanceClassATests_ 
 are exercised by _VerifyConformanceClassATests_ (under src/test/java).
 
 ```java
@@ -363,4 +367,6 @@ public class VerifySQLiteContainerTests {
 }
 ```
 
-Elements of the test fixture can be mocked or stubbed as appropriate.
+Elements of the test fixture can be mocked or stubbed as appropriate. See the 
+[Mockito documentation](http://site.mockito.org/mockito/docs/current/org/mockito/Mockito.html) 
+for more information.
