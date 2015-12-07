@@ -75,10 +75,10 @@ void processSuiteParameters(ISuite suite) {
 ```
 
 
-## <a name="s4">4</a> Create a shared test fixture
+## <a name="s4">4</a> Create a Java object (test fixture) for a shared resource connection
 
 It is often convenient to create a shared test fixture that provides easy access to 
-commonly used objects for the duration of a test run. The `CommonFixture` class in 
+commonly used objects for the duration of a test run. These can include a Web Service or a database connection. The `CommonFixture` class in 
 the root package may be used for this purpose. In this test suite a shared fixture 
 contains the following elements:
 
