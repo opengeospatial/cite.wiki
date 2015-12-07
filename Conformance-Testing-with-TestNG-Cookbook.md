@@ -24,7 +24,7 @@ presents some recipes for modifying a pristine test suite in order to implement 
 test requirements. The OGC [GeoPackage](http://www.geopackage.org/) specification will 
 be used to provide concrete examples.
 
-## <a name="s2">2</a> Add a dependency on a third-party library
+## <a name="s2">2</a> Identify and add dependencies on third-party library
 
 It is common to make use of external libraries in order to implement new test methods.
 In this case we need a JDBC driver to access a SQLite database. This is accomplished by 
@@ -41,7 +41,7 @@ simply adding the following dependency to the project POM file:
 The driver will be available in the classpath as a compile dependency (the default scope).
 
 
-## <a name="s3">3</a> Process test run arguments
+## <a name="s3">3</a> Configure the test run arguments to test an implementation or file
 
 The conformance test suite will accept one or more arguments that identify the 
 test subject, or implementation under test (IUT). The value of the _iut_ argument 
@@ -76,10 +76,10 @@ void processSuiteParameters(ISuite suite) {
 ```
 
 
-## <a name="s4">4</a> Create a shared test fixture
+## <a name="s4">4</a> Create a Java object (test fixture) for a shared resource connection
 
 It is often convenient to create a shared test fixture that provides easy access to 
-commonly used objects for the duration of a test run. The `CommonFixture` class in 
+commonly used objects for the duration of a test run. These can include a Web Service or a database connection. The `CommonFixture` class in 
 the root package may be used for this purpose. In this test suite a shared fixture 
 contains the following elements:
 
@@ -371,6 +371,7 @@ public class VerifySQLiteContainerTests {
 Elements of the test fixture can be mocked or stubbed as appropriate. See the 
 [Mockito documentation](http://site.mockito.org/mockito/docs/current/org/mockito/Mockito.html) 
 for more information.
+
 
 ## <a name="s11">11</a> Publish test suite documentation
 
