@@ -23,7 +23,7 @@ presents some recipes for modifying a pristine test suite in order to implement 
 test requirements. The OGC [GeoPackage](http://www.geopackage.org/) specification will 
 be used to provide concrete examples.
 
-## <a name="s2">2</a> Add a dependency on a third-party library
+## <a name="s2">2</a> Identify and add a dependencies on third-party library
 
 It is common to make use of external libraries in order to implement new test methods.
 In this case we need a JDBC driver to access a SQLite database. This is accomplished by 
