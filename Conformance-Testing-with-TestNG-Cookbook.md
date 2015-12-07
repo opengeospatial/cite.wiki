@@ -40,7 +40,7 @@ simply adding the following dependency to the project POM file:
 The driver will be available in the classpath as a compile dependency (the default scope).
 
 
-## <a name="s3">3</a> Process test run arguments
+## <a name="s3">3</a> Configure the test run arguments to test an implementation or file
 
 The conformance test suite will accept one or more arguments that identify the 
 test subject, or implementation under test (IUT). The value of the _iut_ argument 
