@@ -39,7 +39,7 @@ WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
 [geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0&request=GetCapabilities
 
 [xtras-wfs20]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetCapabilities&service=wfs
-[xtras-gml32]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/2.0/cities)
+[xtras-gml32]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/4.0/cities)
 [xtras-wms11]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.1.1
 [xtras-wms13]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.3
 [xtras-wfs110]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wfs110/wfs/wfs?request=getCapabilities&service=WFS
