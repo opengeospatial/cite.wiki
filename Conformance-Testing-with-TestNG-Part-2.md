@@ -1,4 +1,4 @@
-# Conformance Testing with TestNG Cookbook
+# Conformance Testing with TestNG, Part 2: Cookbook
 
 ## Recipes
 
