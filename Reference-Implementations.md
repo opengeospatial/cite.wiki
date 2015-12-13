@@ -34,9 +34,9 @@ WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
 
 [gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&version=2.0.2&request=GetCapabilities
 [pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities
-[pycsw-30]: http://demo.pycsw.org/cite/csw?service=CSW&version=3.0&request=GetCapabilities
+[pycsw-30]: http://demo.pycsw.org/cite/csw?service=CSW&version=3.0.0&request=GetCapabilities
 [geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&version=2.0.2
-[geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0&request=GetCapabilities
+[geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0.0&request=GetCapabilities
 
 [xtras-wfs20]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetCapabilities&service=wfs
 [xtras-gml32]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/4.0/cities)
