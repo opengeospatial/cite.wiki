@@ -421,9 +421,7 @@ support for [Apache Maven](https://maven.apache.org/).
 
 **Arguments**: The first argument must refer to an XML properties file containing the 
 required test run arguments. If not specified, the default location at `${user.home}/test-run-props.xml` 
-will be used.
-   
-You can modify the sample file in `src/main/config/test-run-props.xml`
+will be used. You can modify the sample file in `src/main/config/test-run-props.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
