@@ -411,7 +411,7 @@ The site may be accessed at http://opengeospatial.github.io/ets-gpkg10/.
 
 ## <a name="s12">12</a> Run the tests
 
-### 1. Integrated development environment (IDE)
+### 12-1. Integrated development environment (IDE)
 
 You can use a Java IDE such as Eclipse, NetBeans, or IntelliJ to build and run the test 
 suite. First, clone the repository and build the project. All of these IDEs have built-in 
@@ -437,7 +437,7 @@ You can modify the sample file in `src/main/config/test-run-props.xml`
 The TestNG results file (`testng-results.xml`) will be written to a subdirectory
 in `${user.home}/testng/` having a UUID value as its name.
 
-### 2. Command shell (console)
+### 12-2. Command shell (console)
 
 One of the build artifacts is an "all-in-one" JAR file that includes the test 
 suite and all of its dependencies; this makes it very easy to execute the test 
@@ -445,7 +445,7 @@ suite in a command shell:
 
     java -jar ets-gpkg10-0.1-SNAPSHOT-aio.jar [-o|--outputDir $TMPDIR] [test-run-props.xml]
 
-### 3. OGC test harness
+### 12-3. OGC test harness
 
 Use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official OGC test harness.
 The latest test suite releases are usually available at the [beta testing facility](http://cite.opengeospatial.org/te2/). 
