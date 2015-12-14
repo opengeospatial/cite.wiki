@@ -82,8 +82,8 @@ void processSuiteParameters(ISuite suite) {
 A test fixture (also known as a test context) establishes a consistent baseline for 
 running tests. It includes all the things that must be in place in order to run a test 
 and verify a particular outcome. In practice, a fixture includes a set of of reusable 
-components that persist for the duration of multiple tests--or even the entire test run.
-Examples of fixture items include: 
+components that persist for the duration of multiple tests--or even the lifetime of the 
+entire test run. Examples of fixture items include: 
 
 * a description of the test subject (e.g. service metadata);
 * Pre-compiled schemas used to validate response messages; 
