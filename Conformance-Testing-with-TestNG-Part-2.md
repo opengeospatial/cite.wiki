@@ -5,7 +5,7 @@
 01. [Introduction](#s1)
 02. [Add a dependency on a third-party library](#s2)
 03. [Process test run arguments](#s3)
-04. [Create a shared test fixture](#s4)
+04. [Create a reusable test fixture](#s4)
 05. [Declare specification-related constants](#s5)
 06. [Create a package for each conformance class](#s6)
 07. [Add a test method](#s7)
@@ -13,16 +13,17 @@
 09. [Update TestNG configuration file](#s9)
 10. [Verify a test method](#s10)
 11. [Publish test suite documentation](#s11)
+12. [Run the tests](#s12)
 
 -----
 
 ## <a name="s1">1</a> Introduction
 
-This guide assumes you have read _Conformance Testing with TestNG_ and have generated 
-a new test suite using the Maven archetype as described in that document. This document 
-presents some recipes for modifying a pristine test suite in order to implement specific 
-test requirements. The OGC [GeoPackage](http://www.geopackage.org/) specification will 
-be used to provide concrete examples.
+This guide assumes you have read _Conformance Testing with TestNG, Part 1: Essentials_ 
+and have generated a new test suite using the Maven archetype as described in that document. 
+This document presents some recipes for modifying a pristine test suite in order to 
+implement specific test requirements. The OGC [GeoPackage](http://www.geopackage.org/) 
+specification will be used to provide concrete examples.
 
 ## <a name="s2">2</a> Identify and add dependencies on third-party library
 
@@ -76,10 +77,22 @@ void processSuiteParameters(ISuite suite) {
 ```
 
 
-## <a name="s4">4</a> Create a Java object (test fixture) for a shared resource connection
+## <a name="s4">4</a> Create a reusable test fixture
 
-It is often convenient to create a shared test fixture that provides easy access to 
-commonly used objects for the duration of a test run. These can include a Web Service or a database connection. The `CommonFixture` class in 
+A test fixture (also known as a test context) establishes a consistent baseline for 
+running tests. It includes all the things that must be in place in order to run a test 
+and verify a particular outcome. In practice, a fixture includes a set of of reusable 
+components that persist for the duration of multiple tests--or even the entire test run.
+Examples of fixture items include: 
+
+* a description of the test subject (e.g. service metadata);
+* Pre-compiled schemas used to validate response messages; 
+* an HTTP client component used to interact with a web service; 
+* sample data that must be loaded in advance of testing;
+* a driver used to create a database connection.
+
+It is often convenient to create a shared fixture that provides easy access to 
+commonly used objects for the duration of a test run. The `CommonFixture` class in 
 the root package may be used for this purpose. In this test suite a shared fixture 
 contains the following elements:
 
@@ -121,6 +134,13 @@ public void initCommonFixture(ITestContext testContext) {
     this.dataSource = sqliteSource;
 }
 ```
+
+Note that the File object is obtained from a suite attribute in the `ITestContext` 
+object that is injected into the initCommonFixture method. Any @Before or @Test 
+method can declare a parameter of type ITestContext; when this is done, TestNG 
+will perform the dependency injection automatically. The DataSource belongs to 
+the test class (as a protected field, so it's accessible to all subclasses).
+
 
 ## <a name="s5">5</a> Declare specification-related constants
 
@@ -387,3 +407,7 @@ in order to make it publicly available.
     git push origin gh-pages
 
 The site may be accessed at http://opengeospatial.github.io/ets-gpkg10/.
+
+## <a name="s12">12</a> Run the tests
+
+TODO
