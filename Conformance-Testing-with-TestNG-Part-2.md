@@ -417,9 +417,9 @@ You can use a Java IDE such as Eclipse, NetBeans, or IntelliJ to build and run t
 suite. First, clone the repository and build the project. All of these IDEs have built-in 
 support for [Apache Maven](https://maven.apache.org/).
 
-Set the main class to run: `org.opengis.cite.gpkg10.TestNGController`
+**Set the main class to run**: `org.opengis.cite.gpkg10.TestNGController`
 
-Arguments: The first argument must refer to an XML properties file containing the 
+**Arguments**: The first argument must refer to an XML properties file containing the 
 required test run arguments. If not specified, the default location at `${user.home}/test-run-props.xml` 
 will be used.
    
