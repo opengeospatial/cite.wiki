@@ -445,8 +445,7 @@ suite in a command shell:
 
 ### 12-3. OGC test harness
 
-Use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official OGC test harness.
-The latest test suite releases are usually available at the [beta testing facility](http://cite.opengeospatial.org/te2/). 
+You may also use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official OGC test harness, to execute the test suite. The latest test suite releases are usually available at the [beta testing facility](http://cite.opengeospatial.org/te2/). 
 You can also [build and deploy](https://github.com/opengeospatial/teamengine) the test 
 harness yourself and use a local installation. The test suite can be invoked through 
 the graphical interface or by using the RESTful API as indicated below.
