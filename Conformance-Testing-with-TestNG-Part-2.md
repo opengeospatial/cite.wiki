@@ -137,7 +137,7 @@ public void initCommonFixture(ITestContext testContext) {
 
 Note that the File object is obtained from a suite attribute in the `ITestContext` 
 object that is injected into the initCommonFixture method. Any @Before or @Test 
-method can declare a parameter of type ITestContext; when this is done, TestNG 
+method can declare a parameter of type `ITestContext`; when this is done, TestNG 
 will perform the dependency injection automatically. The DataSource belongs to 
 the test class (as a protected field, so it's accessible to all subclasses).
 
@@ -408,6 +408,50 @@ in order to make it publicly available.
 
 The site may be accessed at http://opengeospatial.github.io/ets-gpkg10/.
 
+
 ## <a name="s12">12</a> Run the tests
 
-TODO
+### 1. Integrated development environment (IDE)
+
+You can use a Java IDE such as Eclipse, NetBeans, or IntelliJ to build and run the test 
+suite. First, clone the repository and build the project. All of these IDEs have built-in 
+support for [Apache Maven](https://maven.apache.org/).
+
+Set the main class to run: `org.opengis.cite.gpkg10.TestNGController`
+
+Arguments: The first argument must refer to an XML properties file containing the 
+required test run arguments. If not specified, the default location at `${user.home}/test-run-props.xml` 
+will be used.
+   
+You can modify the sample file in `src/main/config/test-run-props.xml`
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties version="1.0">
+  <comment>Test run arguments</comment>
+  <entry key="iut">http://www.geopackage.org/data/simple_sewer_features.gpkg</entry>
+</properties>
+```
+
+The TestNG results file (`testng-results.xml`) will be written to a subdirectory
+in `${user.home}/testng/` having a UUID value as its name.
+
+### 2. Command shell (console)
+
+One of the build artifacts is an "all-in-one" JAR file that includes the test 
+suite and all of its dependencies; this makes it very easy to execute the test 
+suite in a command shell:
+
+`java -jar ets-gpkg10-0.1-SNAPSHOT-aio.jar [-o|--outputDir $TMPDIR] [test-run-props.xml]`
+
+### 3. OGC test harness
+
+Use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official OGC test harness.
+The latest test suite release are usually available at the [beta testing facility](http://cite.opengeospatial.org/te2/). 
+You can also [build and deploy](https://github.com/opengeospatial/teamengine) the test 
+harness yourself and use a local installation. The test suite can be invoked through 
+the graphical interface or by using the RESTful API as indicated below.
+
+    /teamengine/rest/suites/gpkg10/0.1-SNAPSHOT/run?iut=http://www.geopackage.org/data/simple_sewer_features.gpkg
+
