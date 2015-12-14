@@ -22,6 +22,8 @@ WFS 1.1.0 | latlon | [Deegree 3.3.14][deg-wfs110]
 WFS 1.1.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs110]
 WFS 2.0.0 | latlon | [Deegree 3.3.14][deg-wfs20]
 WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
+WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
+
 
 * Standard not yet approved.
 
@@ -51,3 +53,5 @@ WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
 
 [geos-wms111]: http://cite.demo.opengeo.org:8080/geoserver_wms11/wms?service=wms&request=getcapabilities&version=1.1.1
 [geos-wms130]: http://cite.demo.opengeo.org:8080/geoserver_wms13/wms?service=wms&request=getcapabilities&version=1.3.0
+
+[avit-wfs20]: https://wfst.axl.aero/AxlRest/wfs?service=WFS&version=2.0.0&request=GetCapabilities
