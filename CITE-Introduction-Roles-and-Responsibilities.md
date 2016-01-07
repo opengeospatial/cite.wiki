@@ -1,10 +1,10 @@
 ## Introduction
 
-This document summarizes the goal, principles and process shared by all the test suites leaders supporting the OGC Compliance Program (CITE).
+This document summarizes the goal, principles, and process shared by all the test suites leaders supporting the OGC Compliance Program (CITE).
 
 ## Vision shared by CITE developers
 
-All Geospatial software in the world is OGC compliant. We have better systems interoperability and we help to save lives and make this world better and safer. Integration of geospatial data is not a problem, when software is OGC Compliant.
+All Geospatial software in the world is OGC compliant. We have better systems interoperability and we help to save lives and make this world better and safer. Integration of geospatial data is not a problem when software is OGC Compliant.
 
 ## Goals shared by CITE developers
 
@@ -29,15 +29,15 @@ Leads do the following:
 - support TEAM Engine
 - [Interact with the CITE Manager](Communications-Manager-and-Test-Leads) to prioritize issues
 
-If Leads are not in-kind, they need to provide a monthly report of their work, in particular if there is an MoU in place for exchange of hours or if they are paid by OGC.
+If Leads are not in-kind, they need to provide a monthly report of their work, in particular if there is an MoU in place for an exchange of hours or if they are paid by OGC.
  
 ## CITE Manager
-The leads interact with the CITE Manager (See [Communications-Manager-and-Test-Leads](Communications-Manager-and-Test-Leads)). The Manager do the following:
+The leads interact with the CITE Manager (See [Communications-Manager-and-Test-Leads](Communications-Manager-and-Test-Leads)). The Manager does the following:
 - Monitor the CITE forum to make sure the questions, issues and suggestions are being responded and captured in the appropriate GitHub repository
 - Coordinate with the leads to prioritize issues
 - Do releases of the tests in TEAM Engine beta and production
 - Do releases of TEAM Engine
-- Maintain documentation about the process, support and management of CITE tools
+- Maintain documentation about the process, support, and management of CITE tools
 
 ## Process to Support the Forum
 
@@ -46,7 +46,7 @@ The leads interact with the CITE Manager (See [Communications-Manager-and-Test-L
 * Test Lead (or CITE Manager) does the following:
   * If it is a fast response (< 5 min) - the Test Lead responds directly to the forum 
   * If it seems like a bug or good question to capture (for TEAM Engine or Tests), the Test Lead: 
-     1. creates an issue in the resepctive GitHub project and assigns the issue to him/herself
+     1. creates an issue in the respective GitHub project and assigns the issue to him/herself
      2. responds to the Forum. pointing to the issue in GitHub, inviting those interested to continue the conversation in GitHub
      3. Test Leads works on the issue. 
 
@@ -60,13 +60,14 @@ OGC uses [waffle](https://waffle.io/opengeospatial/cite), which is a [Kanban boa
 
 
 The board has 4 columns
+
 1. Backlog - new issues
-2. In-investigation - This column contains issues that are prioritize by the Test Lead and the CITE Manager. The issue on the top has highest priority that the issue on the bottom
-3. Waiting - Issues in this column are waiting for an external resolution.
+2. In-investigation - This column contains issues that are prioritized by the Test Lead and the CITE Manager. The issue on the top has the highest priority
+3. Waiting - Issues in this column are waiting for an external resolution
 4. Closed - issues are closed
 
 The board can be filtered by project, assigned, milestones and labels.
-For example if the Test Lead has the following github account: robert-smith-the-lead, the link to the all the issues assigned to this github user is  https://waffle.io/opengeospatial/cite?assigned=robert-smith-the-lead
+For example, if the Test Lead has the following github account: robert-smith-the-lead, the link to the all the issues assigned to this github user is  https://waffle.io/opengeospatial/cite?assigned=robert-smith-the-lead
 
 ## Releasing Tests and TEAM Engine
 
