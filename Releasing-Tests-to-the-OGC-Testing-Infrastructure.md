@@ -1,8 +1,9 @@
 ## Summary of test releases in the OGC testing infrastructure
 
-Releases of new revision of tests and TEAM Engine follow a time boxed model. There is one monthly release with new revision of tests in beta and at the same time a release in production. They should happen around the last week of the month. If there are any changes on a test, the test lead should have the test ready by the first 3 weeks, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed. The tests that are released in the production web site are those that have been in beta and no issues were reported related to that particular beta release. 
 
-The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example the following test and revision was released in beta in 2015-06
+Releases of new revisions of tests and TEAM Engine follow a time boxed model. There is one monthly release with new revisions of tests in beta and at the same time a release in production. They should happen around the last week of the month. If there are any changes on a test, the test lead should have the test ready by the first 3 weeks, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed. The tests that are released in the production website are those that have been in beta and no issues were reported related to that particular beta release. 
+
+The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example, the following test and revision were released in beta in 2015-06
 - issue: WMS 1.1 revision 1.10 in beta 
 - milestone: 2015-06 beta
 
