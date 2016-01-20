@@ -13,7 +13,7 @@ November 30 |  November 30 - December 4
 ## 2016
 Deadline to request release of test | Release in Beta and Production
 --- | ---
-January 22  | January 25 - January 30
+January 25  | January 26 - January 30
 February 20 | February 22 - February 26
 
 
