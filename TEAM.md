@@ -22,8 +22,8 @@
 
 | Lorenzo Bigagli | CSW 2.0 Lead  
  --- | --- 
-[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a Researcher at the National Research Council of Italy. His academic background includes a Ph.D. inMethods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. inSoftware Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, service composition and the Sensor Web. He is involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
+[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a Researcher at the National Research Council of Italy. His academic background includes a Ph.D. inMethods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. inSoftware Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, service composition and the Sensor Web. He had been involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
 
-| name | role  
+| Tania Khalafbeigi | Sensor Things API lead  
  --- | --- 
-[[images/team/xxx]] | explanation <br> [[images/team/logo]]
+[[images/team/taniak.jpg]] | Tania is Software Engineer at SensorUp Inc. and whe is Research Assistant at the University of Calgary <br> [[images/team/ucal.png]]
