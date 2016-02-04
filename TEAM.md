@@ -2,7 +2,7 @@
 --- | --- 
 [[images/team/lb.jpg]] | Luis is the executive director of the OGC Compliance. Luis has a Ph.D. and M.S. in Environmental Informatics from Drexel University, and an M.S. in Industrial Engineering from the Andes University in Bogota, Colombia. He has 15 years of experience in software development, GIS, knowledge representation, semantic web, data integration and international project management. <br> [[images/team/ogc.png]] 
 
-| Richard Martell | TEAM Engine Lead
+| Richard Martell | TEAM Engine Lead, WFS 2.0, CAT 3.0, GML, KML
  --- | --- 
 [[images/team/rmartell.jpg]] | Richard is lead developer at Galdos. He is expert in OGC standards. He has been specification editor and developer of tests for various OGC standards, including GML, KML, WFS, WMS and WMTS. <br>[[images/team/galdos.png]]
 
