@@ -1,6 +1,6 @@
  Luis Bermudez| Executive Director Compliance, OGC | Program Director |
 --- | --- | ---
-[[images/team/lb.jpg]] | Luis manages the compliance program at OGC. Luis has a Ph.D. and M.S. in Environmental Informatics from Drexel University, and an M.S. in Industrial Engineering from the Andes University in Bogota, Colombia. He has 15 years of experience in software development, GIS, knowledge representation, semantic web, data integration and international project management. | [[images/team/ogc.png]]
+[[images/team/lb.jpg]] | Luis is the executive director of the OGC Compliance. Luis has a Ph.D. and M.S. in Environmental Informatics from Drexel University, and an M.S. in Industrial Engineering from the Andes University in Bogota, Colombia. He has 15 years of experience in software development, GIS, knowledge representation, semantic web, data integration and international project management. [[images/team/ogc.png]] | [[images/team/ogc.png]]
 
 | Richard Martell | Lead Developer, Galdos | TEAM Engine Lead
  --- | --- | ---
@@ -12,7 +12,7 @@
 
 | Ricky Lin | Senior Engineer, GIS Research Center, Feng-Chia University, Taiwan | SWE |  
  --- | --- | ---
-[[images/team/ricky.jpg]] |  | [[images/team/fsu.jpg]]
+[[images/team/ricky.jpg]] |  | [[images/team/fcu.jpg]]
 
 
 
