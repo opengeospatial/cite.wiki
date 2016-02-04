@@ -15,11 +15,15 @@
 [[images/team/ricky.jpg]] |Ricky is the Senior Engineer, GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
 
-| name |role  
+| Jinsongdi Yu | WCS 2.0, EO-WCS support  
  --- | --- 
-[[images/team/xxx.jpg]] | explanation <br> [[images/team/logo]]
+[[images/team/jin.jpg]] | Jin is a Research Associateat Jacobs University in Bremen. He was born in Fujian, China, in 1984. He has a M.S. in GIS at China University of Mining and Technology. His Current research focuses on specification-based quality guarantee of geo web services. He has been involved in the OGC since 2008. <br> [[images/team/jacu.jpg]]
 
 
-| name |role  
+| name | role  
  --- | --- 
-[[images/team/xxx.jpg]] | explanation <br> [[images/team/logo]]
+[[images/team/xxx]] | explanation <br> [[images/team/logo]]
+
+| name | role  
+ --- | --- 
+[[images/team/xxx]] | explanation <br> [[images/team/logo]]
