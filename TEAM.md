@@ -15,14 +15,14 @@
 [[images/team/ricky.jpg]] |Ricky is the Senior Engineer, GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
 
-| Jinsongdi Yu | WCS 2.0, EO-WCS support  
+| Jinsongdi Yu | WCS 2.0, EO-WCS Lead  
  --- | --- 
-[[images/team/jin.jpg]] | Jin is a Research Associateat Jacobs University in Bremen. He was born in Fujian, China, in 1984. He has a M.S. in GIS at China University of Mining and Technology. His Current research focuses on specification-based quality guarantee of geo web services. He has been involved in the OGC since 2008. <br> [[images/team/jacu.jpg]]
+[[images/team/jin.jpg]] | Jin is a Research Associate at Jacobs University in Bremen. He was born in Fujian, China, in 1984. He has a M.S. in GIS at China University of Mining and Technology. His Current research focuses on specification-based quality guarantee of geo web services. He has been involved in the OGC since 2008. <br> [[images/team/jacu.jpg]]
 
 
-| name | role  
+| Lorenzo Bigagli | CSW 2.0 Lead  
  --- | --- 
-[[images/team/xxx]] | explanation <br> [[images/team/logo]]
+[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a Researcher at the National Research Council of Italy. His academic background includes a Ph.D. inMethods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. inSoftware Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, service composition and the Sensor Web. He is involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
 
 | name | role  
  --- | --- 
