@@ -1,14 +1,26 @@
-The following is the release schedule for the tests in the OGC Beta website
+## OGC Beta Validation Website
 
-## 2016
-Deadline to request release of test | Release in Beta and Production
---- | ---
-January 25  | January 26 - January 30
-February 23 | February 23 - February 29
-March 26 | April 1 - April 7
-April 22 | April 25 - April 29
+There will be a release every month with updates of the tests and TEAM Engine. If there are no changes, there will be no release.
 
+Test Leads should request a release in beta by the end of the month. The release in beta will happen during the first 10 days of the next month. For example, for the March release, if a test changes during March and it's ready to be released, the lead test will notify by the 31st of March and the new version of the test, along with all the other new version of the other tests and a possible update of TEAM Engine, will happen during April 1-10. 
 
-Note: No release in December
+## OGC Production Validation Website
+
+There will be a release two times per year in May and November. One month before the release an RC will be available in the Beta Validation Website.
+
+## Main Schedule 2016
+****
+
+Month | Beta Release | Production Release | RC
+---------|---------|--------- |---------
+April | | | X
+May | X | X | 
+June | X | | 
+July | X | | 
+Aug | X | | 
+Sep | X | | 
+Oct | | | X
+Nov | X | X | 
+Dec | X | | 
 
 
