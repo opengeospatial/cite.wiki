@@ -48,8 +48,8 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
 [52n-sos20]: http://sensorweb.demo.52north.org/52n-sos-webapp/service?service=SOS&request=GetCapabilities&AcceptVersions=2.0.0
 [52n-sps20]: http://sensorweb.demo.52north.org/52n-sps-2.0/sps?request=GetCapabilities
-[eoxs-wcs20]: http://ows.eox.at/cite-wcs?service=wcs&version=2.0.1&request=getcapabilities
-[eoxs-wcseo20]: http://ows.eox.at/cite/ows?service=wcs&version=2.0.1&request=getcapabilities
+[eoxs-wcs20]: http://ows.eox.at/cite/mapserver?service=wcs&version=2.0.1&request=getcapabilities
+[eoxs-wcseo20]: http://ows.eox.at/cite/eoxserver/ows?service=wcs&version=2.0.1&request=getcapabilities
 
 [geos-wms111]: http://cite.demo.opengeo.org:8080/geoserver_wms11/wms?service=wms&request=getcapabilities&version=1.1.1
 [geos-wms130]: http://cite.demo.opengeo.org:8080/geoserver_wms13/wms?service=wms&request=getcapabilities&version=1.3.0
