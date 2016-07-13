@@ -34,10 +34,10 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 [deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.3.14/services/wfs200?service=WFS&request=GetCapabilities
 [deg-gml321]: http://cite.deegree.org/deegree-webservices-3.3.14/services/gml321?service=WFS&request=GetCapabilities
 
-[gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&version=2.0.2&request=GetCapabilities
-[pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities
+[gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&AcceptVersions=2.0.2&request=GetCapabilities (Not Working)
+[pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&acceptVersions =2.0.2&request=GetCapabilities
 [pycsw-30]: http://demo.pycsw.org/cite/csw?service=CSW&version=3.0.0&request=GetCapabilities
-[geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&version=2.0.2
+[geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&AcceptVersions=2.0.2
 [geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0.0&request=GetCapabilities
 
 [xtras-wfs20]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetCapabilities&service=wfs
