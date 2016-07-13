@@ -1,6 +1,6 @@
 Standard | Organization | Product & End Point
 --- | --- | ---
-CSW 2.0.2 | Florence Research Association | [GI-cat 9.4][gic-csw20] (Not working)
+CSW 2.0.2 | Florence Research Association | [GI-cat 9.4 - Not working][gic-csw20]
 CSW 2.0.2 | pycsw | [pycsw 2.0][pycsw-20]
 CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 CAT 3.0 * | pycsw | [pycsw 2.0][pycsw-30]
@@ -35,7 +35,7 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 [deg-gml321]: http://cite.deegree.org/deegree-webservices-3.3.14/services/gml321?service=WFS&request=GetCapabilities
 
 [gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&AcceptVersions=2.0.2&request=GetCapabilities (Not Working)
-[pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&acceptVersions =2.0.2&request=GetCapabilities
+[pycsw-20]: http://demo.pycsw.org/cite/csw?service=CSW&acceptVersions=2.0.2&request=GetCapabilities
 [pycsw-30]: http://demo.pycsw.org/cite/csw?service=CSW&version=3.0.0&request=GetCapabilities
 [geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&AcceptVersions=2.0.2
 [geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0.0&request=GetCapabilities
