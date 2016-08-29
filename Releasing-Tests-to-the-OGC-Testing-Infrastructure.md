@@ -25,11 +25,12 @@ The test lead should prepare and inform about a new release of a test following 
 	- Copy the issues to be included in the release, link and title
 	- Add any other highlights
 - [ ] Commit to master.
-- [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
-   -  Go to the root folder (e.g. ets-wms13)
-   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
 - [ ] Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). 
 - [ ] Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
+- [ ] (Optional) Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
+   -  Go to the root folder (e.g. ets-wms13)
+   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
+
 	
 
 ## OGC Staff should do the following:
