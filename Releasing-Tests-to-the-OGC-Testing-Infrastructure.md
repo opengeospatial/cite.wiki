@@ -27,10 +27,6 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] Commit to master.
 - [ ] Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues). 
 - [ ] Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
-- [ ] (Optional) Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
-   -  Go to the root folder (e.g. ets-wms13)
-   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
-
 	
 
 ## OGC Staff should do the following:
@@ -38,17 +34,22 @@ The test lead should prepare and inform about a new release of a test following 
 ### Beta
 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
-- [ ] Update the release file csv
-- [ ] Create a new issue in the tracker for releasing in production the revision stated in the issue. For example if the original issue is **WMS 1.3 revision 1.15 in Beta**, then the new issue is **WMS 1.3 revision 1.15 in Production**
-- [ ] announce to CITE forum and CITE SC lists the new release
+- [ ] Update the release file cvs
+- [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
+   -  Go to the root folder (e.g. ets-wms13)
+   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
+- [ ] Check that the issue in the tracker is properly written and associate to the correct milestone.
+- [ ] Close issues and milestone
+- [ ] Announce to CITE forum and CITE SC lists the new release
+
 
 ### Production
 
-- [ ] Review which tests were in beta and can be moved to production. If no issue were reported in the forum then the test can go to production
+- [ ] Review which tests were in beta and can be moved to production. If no issue were reported in the forum then the test can go to production atet the proposed schedule.
 
 ### TEAM ENGINE
 
-- A new revision of TEAM Engine should be make available first in beta for one month and then move to production, similar to how the tests are treated.
+- Revisions of TEAM Engine will be treated in the same way as the tests are treated.
 
 
 
