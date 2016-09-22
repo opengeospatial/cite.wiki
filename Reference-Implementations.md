@@ -27,11 +27,11 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
 * Standard not yet approved.
 
-[deg-wms13]: ​http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms130?service=WMS&request=GetCapabilities
+[deg-wms13]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms130?service=WMS&request=GetCapabilities
 [deg-wms111]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms111?service=WMS&request=GetCapabilities
 [deg-wfs100]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs100?service=WFS&request=GetCapabilities
 [deg-wfs110]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs110?service=WFS&request=GetCapabilities
-[deg-wfs20]: ​http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs200?service=WFS&request=GetCapabilities
+[deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs200?service=WFS&request=GetCapabilities
 [deg-gml321]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/gml321?service=WFS&request=GetFeature&Version=2.0.0&typenames=app:Autos
 
 [gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&AcceptVersions=2.0.2&request=GetCapabilities (Not Working)
