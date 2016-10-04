@@ -1,9 +1,9 @@
 Standard | Organization | Product & End Point
 --- | --- | ---
 CSW 2.0.2 | Florence Research Association | [GI-cat 9.4 - Not working][gic-csw20]
-CSW 2.0.2 | pycsw | [pycsw 2.0][pycsw-20]
+CSW 2.0.2 | OSGeo | [pycsw 2.0][pycsw-20]
 CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
-CAT 3.0 * | pycsw | [pycsw 2.0][pycsw-30]
+CAT 3.0 * | OSGeo | [pycsw 2.0][pycsw-30]
 CAT 3.0 * | ESRI | [Geoportal server][geop-csw30]
 GML 3.2.1 | latlon | [Deegree 3.4][deg-gml321]
 GML 3.2.1 | Interactive Instruments | [XtraServer 4.6][xtras-gml32]
