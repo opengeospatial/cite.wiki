@@ -3,8 +3,8 @@ Standard | Organization | Product & End Point
 CSW 2.0.2 | Florence Research Association | [GI-cat 9.4 - Not working][gic-csw20]
 CSW 2.0.2 | OSGeo | [pycsw 2.0][pycsw-20]
 CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
-CAT 3.0 * | OSGeo | [pycsw 2.0][pycsw-30]
-CAT 3.0 * | ESRI | [Geoportal server][geop-csw30]
+CAT 3.0 | OSGeo | [pycsw 2.0][pycsw-30]
+CAT 3.0 | ESRI | [Geoportal server][geop-csw30]
 GML 3.2.1 | latlon | [Deegree 3.4][deg-gml321]
 GML 3.2.1 | Interactive Instruments | [XtraServer 4.6][xtras-gml32]
 SOS 2.0 | 52North | [52North][52n-sos20]
@@ -23,9 +23,6 @@ WFS 1.1.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs110]
 WFS 2.0.0 | latlon | [Deegree 3.4][deg-wfs20]
 WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
 WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
-
-
-* Standard not yet approved.
 
 [deg-wms13]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms130?service=WMS&request=GetCapabilities
 [deg-wms111]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms111?service=WMS&request=GetCapabilities
