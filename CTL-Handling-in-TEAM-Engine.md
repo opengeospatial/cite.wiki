@@ -31,7 +31,13 @@ This page will provide details about how CTL is read and process.
 
 
   
+    
 
+* # **Invoke CTL test using REST:**
+
+  * The teamengine has the module "teamengine-spi-ctl", it is responsible to execute the CTL test through the REST.
+
+  * The CtlExecutor class is the starting point of the CTL REST api.
 
 
 
