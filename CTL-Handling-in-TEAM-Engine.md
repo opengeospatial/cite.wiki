@@ -21,7 +21,7 @@ This page will provide details about how CTL is read and process.
                   </ctl:test>
 
 
-    * Added new field into CTL test, now we have to make accessible into teamengine. So we need to update the generate_xsl.xsl file to read this new attributes from the CTL.
+    * We have added new attributes into CTL test, now we have to make accessible that attributes into teamengine. So we need to update the generate_xsl.xsl file to read this new attributes from the CTL.
 
     * After that generator class will transform this CTL test into executable stylesheet (XSLT) template.
 
