@@ -6,22 +6,22 @@ CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 CAT 3.0 | OSGeo | [pycsw 2.0][pycsw-30]
 CAT 3.0 | ESRI | [Geoportal server][geop-csw30]
 GML 3.2.1 | latlon | [Deegree 3.4][deg-gml321]
-GML 3.2.1 | Interactive Instruments | [XtraServer 4.6][xtras-gml32]
+GML 3.2.1 | Interactive Instruments | [XtraServer 4.10][xtras-gml32]
 SOS 2.0 | 52North | [52North][52n-sos20]
 SPS 2.0 | 52North | [52North][52n-sps20]
 WCS 2.0.1 | OSGeo | [MapServer][eoxs-wcs20]
 EO-WCS 1.0 | EOX IT Services GmbH | [EOxServer][eoxs-wcseo20] 
 WMS 1.1.1 | latlon | [Deegree 3.4][deg-wms111]
 WMS 1.1.1 | OSGeo | [GeoServer][geos-wms111]
-WMS 1.1.1 | Interactive Instruments | [XtraServer 4.6][xtras-wms11]
+WMS 1.1.1 | Interactive Instruments | [XtraServer 4.10][xtras-wms11]
 WMS 1.3.0 | latlon | [Deegree 3.4][deg-wms13]
 WMS 1.3.0 | OSGeo | [GeoServer][geos-wms130]
-WMS 1.3.0 | Interactive Instruments | [XtraServer 4.6][xtras-wms13]
+WMS 1.3.0 | Interactive Instruments | [XtraServer 4.10][xtras-wms13]
 WFS 1.0.0 | latlon | [Deegree 3.4][deg-wfs100]
 WFS 1.1.0 | latlon | [Deegree 3.4][deg-wfs110]
-WFS 1.1.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs110]
+WFS 1.1.0 | Interactive Instruments | [XtraServer 4.10][xtras-wfs110]
 WFS 2.0.0 | latlon | [Deegree 3.4][deg-wfs20]
-WFS 2.0.0 | Interactive Instruments | [XtraServer 4.6][xtras-wfs20]
+WFS 2.0.0 | Interactive Instruments | [XtraServer 4.10][xtras-wfs20]
 WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
 [deg-wms13]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wms130?service=WMS&request=GetCapabilities
@@ -37,11 +37,11 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 [geop-csw20]: http://gptogc.esri.com/geoportal/csw?request=GetCapabilities&service=CSW&AcceptVersions=2.0.2
 [geop-csw30]:http://gptogc.esri.com/geoportal/csw3?service=CSW&version=3.0.0&request=GetCapabilities
 
-[xtras-wfs20]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetCapabilities&service=wfs
-[xtras-gml32]: http://services.interactive-instruments.de/cite-xs-46/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/4.0/cities)
-[xtras-wms11]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.1.1
-[xtras-wms13]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.3
-[xtras-wfs110]: http://services.interactive-instruments.de/cite-xs-46/cite/cgi-bin/wfs110/wfs/wfs?request=getCapabilities&service=WFS
+[xtras-wfs20]: http://services.interactive-instruments.de/cite-xs-410/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetCapabilities&service=wfs
+[xtras-gml32]: http://services.interactive-instruments.de/cite-xs-410/simpledemo/cgi-bin/cities-postgresql/wfs?request=GetFeature&service=WFS&version=2.0.0&TYPENAMES=ci:City&COUNT=10&NAMESPACES=xmlns(ci,http://www.interactive-instruments.de/namespaces/demo/cities/4.0/cities)
+[xtras-wms11]: http://services.interactive-instruments.de/cite-xs-410/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.1.1
+[xtras-wms13]: http://services.interactive-instruments.de/cite-xs-410/cite/cgi-bin/wms/wms/wms?request=GetCapabilities&version=1.3
+[xtras-wfs110]: http://services.interactive-instruments.de/cite-xs-410/cite/cgi-bin/wfs110/wfs/wfs?request=getCapabilities&service=WFS
 
 [52n-sos20]: http://sensorweb.demo.52north.org/52n-sos-webapp/service?service=SOS&request=GetCapabilities&AcceptVersions=2.0.0
 [52n-sps20]: http://sensorweb.demo.52north.org/52n-sps-2.0/sps?request=GetCapabilities
