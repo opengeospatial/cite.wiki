@@ -26,4 +26,4 @@
 
 | Tania Khalafbeigi | Sensor Things API lead  
  --- | --- 
-[[images/team/taniak.jpg]] | Tania is Software Engineer at SensorUp Inc. and whe is Research Assistant at the University of Calgary <br> [[images/team/ucal.png]]
+[[images/team/taniak.jpg]] | Tania is Software Engineer at SensorUp Inc. and she is Research Assistant at the University of Calgary <br> [[images/team/ucal.png]]
