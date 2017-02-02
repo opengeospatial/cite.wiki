@@ -1,6 +1,6 @@
 Standard | Organization | Product & End Point
 --- | --- | ---
-CSW 2.0.2 | Florence Research Association | [GI-cat 9.4 - Not working][gic-csw20]
+CSW 2.0.2 | Florence Research Association | [GI-cat 12.0][gic-csw20]
 CSW 2.0.2 | OSGeo | [pycsw 2.0][pycsw-20]
 CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 CAT 3.0 | OSGeo | [pycsw 2.0][pycsw-30]
