@@ -10,7 +10,7 @@ GML 3.2.1 | latlon | [Deegree 3.4][deg-gml321]
 GML 3.2.1 | Interactive Instruments | [XtraServer 4.10][xtras-gml32]
 SOS 2.0 | 52North | [52North][52n-sos20]
 SPS 2.0 | 52North | [52North][52n-sps20]
-WCS 2.0.1 | rasdaman | [rasdaman][http://kahlua.eecs.jacobs-university.de:8080/wcs-conformance-testing?service=WCS&version=2.0.1&request=GetCapabilities]
+WCS 2.0.1 | rasdaman | [rasdaman][rasdaman-wcs20]
 WCS 2.0.1 | OSGeo | [MapServer][eoxs-wcs20]
 EO-WCS 1.0 | EOX IT Services GmbH | [EOxServer][eoxs-wcseo20] 
 WMS 1.1.1 | latlon | [Deegree 3.4][deg-wms111]
@@ -48,6 +48,7 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
 [52n-sos20]: http://sensorweb.demo.52north.org/52n-sos-webapp/service?service=SOS&request=GetCapabilities&AcceptVersions=2.0.0
 [52n-sps20]: http://sensorweb.demo.52north.org/52n-sps-2.0/sps?request=GetCapabilities
+[rasdaman-wcs20]: http://kahlua.eecs.jacobs-university.de:8080/wcs-conformance-testing?service=WCS&version=2.0.1&request=GetCapabilities
 [eoxs-wcs20]: http://ows.eox.at/cite/mapserver?service=wcs&version=2.0.1&request=getcapabilities
 [eoxs-wcseo20]: http://ows.eox.at/cite/eoxserver/ows?service=wcs&version=2.0.1&request=getcapabilities
 
