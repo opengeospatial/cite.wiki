@@ -40,5 +40,9 @@ The TestNG test already has the representation of conformance class, just we nee
 
   * We have to add a snippet in the config.xml of the TestNG test under the **`suite`** element.
 
-
-
+  * **Example:**
+   ```
+         <conformanceClasses>
+           <conformanceClass>GML Documents</conformanceClass>
+         </conformanceClasses>
+   ```
