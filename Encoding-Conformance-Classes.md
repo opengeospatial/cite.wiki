@@ -46,3 +46,7 @@ The TestNG test already has the representation of conformance class, just we nee
            <conformanceClass>GML Documents</conformanceClass>
          </conformanceClasses>
    ```
+We have to place the basic conformance class name here `<conformanceClass>Basic conformance class name</conformanceClass>`.
+
+
+After this changes the teamengine will generate earl report and display the HTML report accordingly. 
