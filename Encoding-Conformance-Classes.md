@@ -6,7 +6,7 @@ Following are steps to represent the conformance class(CC) and basic conformance
 
 # Configuration in CTL test
 
-* To represent the conformance class and basic conformance class we need to add two attributes **`isConformanceClass`** and **`isBasic`**.
+* To represent the conformance class and basic conformance class we need to add two attributes i.e. **`isConformanceClass`** and **`isBasic`**.
 
   * ### isConformanceClass: 
   By using this attribute we are making a particular test as conformance class, just we need to add an attribute with its value. 
@@ -17,10 +17,10 @@ Following are steps to represent the conformance class(CC) and basic conformance
 
 * For Example:
 
-                  <ctl:test name="ex:basic-main" isConformanceClass="true" isBasic="true">
-                    ......
-                    ......    
-                  </ctl:test>
+  <ctl:test name="ex:basic-main" isConformanceClass="true" isBasic="true">
+  ......
+  ...... 
+  </ctl:test>
 
 **Note:**
 
@@ -28,4 +28,17 @@ Following are steps to represent the conformance class(CC) and basic conformance
   2. If the test is not CC as well as basic CC then there is no need add above attribute for that test.
 
 **Important note:** 
-  All the conformance class test should be at the main.ctl file means the place whether our test is starts from the ctl test.
+  All the conformance class test should be at the main.ctl file means the place whether our starting point of the test from the ctl test.
+
+
+
+# Configuration in TestNG tests
+
+The TestNG test already has the representation of conformance class, just we need to add configuration to represent the basic conformance class.
+
+* Following configuration is used to represent the basic CC in TestNG test:
+
+  * We have to add a snippet in the config.xml of the TestNG test under the **`suite`** element.
+
+
+
