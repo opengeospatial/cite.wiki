@@ -35,6 +35,8 @@ The configuration in the tests to represent the conformance class(CC) and basic 
 TestNG tests already have the notion of conformance classes (CC). Still needs to be configured to represent the basic conformance class. The following needs to be checked and performed:
 
    * Add a snippet in the config.xml of the TestNG test under the **`suite`** element that explicitly states which tests are basic. For example:
+
+_**Luis Note: what don't call the XML element <BasicConformanceClasses>?**_
   
  ```
          <conformanceClasses>
