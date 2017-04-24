@@ -39,5 +39,5 @@ TestNG tests already have the notion of conformance classes (CC). Still needs to
  ```
          <BasicConformanceClasses>
            <conformanceClass>Basic conformance class name</conformanceClass>
-         </BasicConformanceClasses >
+         </BasicConformanceClasses>
    ```
