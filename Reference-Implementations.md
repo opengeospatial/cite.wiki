@@ -6,23 +6,24 @@ CSW 2.0.2 | ESRI | [Geoportal server][geop-csw20]
 CAT 3.0 | OSGeo | [pycsw 2.0][pycsw-30]
 CAT 3.0 | ESRI | [Geoportal server][geop-csw30]
 GeoPackage 1.0 | Luciad | [LuciadFusion 2015 and LuciadLightspeed 2015][luciad-gpk10]
-GML 3.2.1 | latlon | [Deegree 3.4][deg-gml321]
+GML 3.2.1 | lat/lon | [deegree 3.4][deg-gml321]
 GML 3.2.1 | Interactive Instruments | [XtraServer 4.10][xtras-gml32]
 SOS 2.0 | 52North | [52North][52n-sos20]
 SPS 2.0 | 52North | [52North][52n-sps20]
 WCS 2.0.1 | rasdaman | [rasdaman][rasdaman-wcs20]
 WCS 2.0.1 | OSGeo | [MapServer][eoxs-wcs20]
 EO-WCS 1.0 | EOX IT Services GmbH | [EOxServer][eoxs-wcseo20] 
-WMS 1.1.1 | latlon | [Deegree 3.4][deg-wms111]
+WMS 1.1.1 | lat/lon | [deegree 3.4][deg-wms111]
 WMS 1.1.1 | OSGeo | [GeoServer][geos-wms111]
 WMS 1.1.1 | Interactive Instruments | [XtraServer 4.10][xtras-wms11]
-WMS 1.3.0 | latlon | [Deegree 3.4][deg-wms13]
+WMS 1.3.0 | lat/lon | [deegree 3.4][deg-wms13]
 WMS 1.3.0 | OSGeo | [GeoServer][geos-wms130]
 WMS 1.3.0 | Interactive Instruments | [XtraServer 4.10][xtras-wms13]
-WFS 1.0.0 | latlon | [Deegree 3.4][deg-wfs100]
-WFS 1.1.0 | latlon | [Deegree 3.4][deg-wfs110]
+WMTS 1.0.0 | lat/lon | [deegree 3.4][deg-wmts100]
+WFS 1.0.0 | lat/lon | [deegree 3.4][deg-wfs100]
+WFS 1.1.0 | lat/lon | [deegree 3.4][deg-wfs110]
 WFS 1.1.0 | Interactive Instruments | [XtraServer 4.10][xtras-wfs110]
-WFS 2.0.0 | latlon | [Deegree 3.4][deg-wfs20]
+WFS 2.0.0 | lat/lon | [deegree 3.4][deg-wfs20]
 WFS 2.0.0 | Interactive Instruments | [XtraServer 4.10][xtras-wfs20]
 WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
@@ -32,6 +33,7 @@ WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 [deg-wfs110]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs110?service=WFS&request=GetCapabilities
 [deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/wfs200?service=WFS&request=GetCapabilities
 [deg-gml321]: http://cite.deegree.org/deegree-webservices-3.4-RC1/services/gml321?service=WFS&request=GetFeature&Version=2.0.0&typenames=app:Autos
+[deg-wmts100]: http://cite.deegree.org/deegree-webservices-3.4-RC2/services/wmts100?service=WMTS&request=GetCapabilities
 
 [gic-csw20]: http://23.21.100.193/gi-cat-RI/services/cswiso?service=CSW&AcceptVersions=2.0.2&request=GetCapabilities 
 [luciad-gpk10]: https://demo.luciad.com/GeoPackageData/
