@@ -34,10 +34,10 @@ The revision number uses a double digit number, where m and n are non-negative i
 
         m.n
 
-The version depends on the state of the test:
+The version depends on the state of the test.** If the tests is in beta and has not been released, the version should be <1.0**:
 
-- In development: 0.n (e.g. 0.2,0.3,..)
-- Approved (for compliance certification): m.n (e.g. 1.0)
+- In development (It as not been approved by OGC): 0.n (e.g. 0.2,0.3,..)
+- Approved by the TC (for compliance certification): m.n (e.g. 1.0)
 
 n is incremented whenever:
 
