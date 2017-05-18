@@ -15,8 +15,8 @@ A release for a particular month will happen on the first days of the next month
 Month | Beta Release | Production Release | RC
 ---------|---------|--------- |---------
 April | | | X
-May | X | X | 
-June | X | | 
+May | X |  | 
+June | X |X | 
 July | X | | 
 Aug | X | | 
 Sep | X | | 
