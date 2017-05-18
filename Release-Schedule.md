@@ -2,7 +2,8 @@
 
 There will be a release every month with updates of the tests and TEAM Engine. If there are no changes, there will be no release.
 
-Test Leads should request a release in beta by the end of the month. The release in beta will happen during the first ten days of the next month. For example, for the March release, if a test changes during March and it's ready to be released, the test lead will notify by the 31st of March. The new version of the test, along with all the other new versions of the other tests and possible updates of TEAM Engine will happen during April 1-10. 
+Test Leads should request a release in beta by the end of the month. The release in beta will happen during the first ten days of the next month. For example, for the April release, if a test changes during March and it's ready to be released, the test lead will notify on the first week of April that a release is ready. The new version of the test, along with all the other new versions of the other tests and possible updates of TEAM Engine will happen during the 2-3 weeks of April.
+
 
 ## OGC Production Validation Website
 
