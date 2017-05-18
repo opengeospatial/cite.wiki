@@ -12,16 +12,16 @@ There will be a release two times per year in May and November. One month before
 A release for a particular month will happen on the first days of the next month.
 ****
 
-Month | Beta Release | Production Release | RC
----------|---------|--------- |---------
-April | | | X
+Month | Beta Release | Production Release
+---------|---------|---------
+April | | 
 May | X |  | 
 June | X |X | 
 July | X | | 
 Aug | X | | 
 Sep | X | | 
 Oct | | | X
-Nov | X | X | 
+Nov | X | X |
 Dec | X | | 
 
 
