@@ -48,6 +48,8 @@ m is incremented whenever:
 
 - new tests are added (either to existing conformance classes or in new ones). New conformance classes can be added after a test suite is initially approved
 
+- The first version of a test is 0.1
+
 The master branch contains the latest code; it must _always_ build and should be stable enough that the test suite is runnable (even if not all tests have been fully verified). The version in master is:
 		
 		m.n-SNAPSHOT
