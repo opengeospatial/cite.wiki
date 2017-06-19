@@ -29,7 +29,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
 	
 
-## OGC Staff should do the following:
+## OGC Validation Tools Release Manager checklist:
 
 ### Beta
 
