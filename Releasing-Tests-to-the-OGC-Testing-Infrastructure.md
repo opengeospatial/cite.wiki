@@ -41,6 +41,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] Check that the issue in the tracker is properly written and associate to the correct milestone.
 - [ ] Close issues and milestone
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/
+- [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues)
 - [ ] Announce to CITE forum and CITE SC lists the new release
 
 
