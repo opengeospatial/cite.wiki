@@ -26,6 +26,16 @@ For example:
 
 	https://github.com/opengeospatial/ets-wcs10
 
+### Naming of test suites for profiles
+
+The same pattern as for non profile test suites shall be used but, in addition, the abbreviation of the profile has to be added to the name (right behind a '-'). So, before that, the abbreviation of the standard the profile bases on is used.
+
+If there are more than one base standards, the most general one shall be picked for the name.
+
+Thus, the convention is:
+
+	ets-[Abbreviation-of-base-standard][MajorNumber-of-base-standard][MinorNumber-of-base-standard]-[Abbreviation-of-profile][MajorNumber-of-profile][MinorNumber-of-profile]
+
 ## Versioning of test suites
 
 Every time there is a new release of the test, the code should be tagged following the convention explained in this section.
