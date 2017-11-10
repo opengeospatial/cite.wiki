@@ -34,7 +34,11 @@ If there are more than one base standards, the most general one shall be picked 
 
 Thus, the convention is:
 
-	ets-[Abbreviation-of-base-standard][MajorNumber-of-base-standard][MinorNumber-of-base-standard]-[Abbreviation-of-profile][MajorNumber-of-profile][MinorNumber-of-profile]
+	ets-[Abbreviation-of-base-standard][MajorNumber][MinorNumber]-[Abbreviation-of-profile][MajorNumber][MinorNumber]
+
+For example:
+
+	ets-wfs20-dgiwg (here, major and minor number of profile is missing)
 
 ## Versioning of test suites
 
