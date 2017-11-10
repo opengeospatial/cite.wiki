@@ -28,7 +28,7 @@ For example:
 
 ### Naming of test suites for profiles
 
-The same pattern as for non profile test suites shall be used but, in addition, the abbreviation of the profile has to be added to the name (right behind a '-'). So, before that, the abbreviation of the standard the profile bases on is used.
+The same pattern as for non profile test suites shall be used but, in addition, the abbreviation of the profile has to be added to the name (right behind a '-'). Before that, the abbreviation of the standard the profile bases on must be used.
 
 If there are more than one base standards, the most general one shall be picked for the name.
 
