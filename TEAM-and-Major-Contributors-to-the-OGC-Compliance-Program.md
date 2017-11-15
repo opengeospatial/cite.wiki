@@ -27,7 +27,7 @@
 
 | Lorenzo Bigagli | CSW 2.0 Lead  
  --- | --- 
-[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a Researcher at the National Research Council of Italy. His academic background includes a Ph.D. inMethods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. inSoftware Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, service composition and the Sensor Web. He had been involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
+[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a researcher at the National Research Council of Italy. His academic background includes a Ph.D. in Methods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. in Software Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, publish/subscribe and the Sensor Web. He had been involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
 
 
 Luis Bermudez| Executive Director Innovation, OGC 
