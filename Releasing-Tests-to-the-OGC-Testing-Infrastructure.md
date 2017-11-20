@@ -38,7 +38,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
    -  Go to the root folder (e.g. ets-wms13)
    -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
-- [ ] Check that the issue in the tracker is properly written and associate to the correct milestone.
+- [ ] Check that the issues in the tracker are properly written and associated to the correct milestone.
 - [ ] Close issues and milestone
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/
 - [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues)
