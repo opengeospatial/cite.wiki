@@ -11,19 +11,19 @@ The test lead informs of a test release by posting an issue in the OGC release t
 
 ## Test lead release checklist:
 
-The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows
+The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows:
 
 - [ ]  The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
 - [ ]  Make sure it builds properly running `mvn clean install`.
 - [ ] Test locally the master branch with the [reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations), if there is one.
 - [ ] If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
 - [ ] Review closed issues to be included in the release. 
-	- Update title if appropriate
-	- Tag, if they are not tagged with the milestone number
-- [ ] Update release notes, usually the file is at src/site/markdown/relnotes.md
-	- Add a new title for the revision, if there is not one already
-	- Copy the issues to be included in the release, link and title
-	- Add any other highlights
+	- Update title if appropriate.
+	- Tag, if they are not tagged with the milestone number.
+- [ ] Update release notes, usually the file is at src/site/markdown/relnotes.md.
+	- Add a new title for the revision, if there is not one already.
+	- Copy the issues to be included in the release, link and title.
+	- Add any other highlights.
 - [ ] Commit to master.
 - [ ] Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) and set label `approved-by-test-lead`.
 	- Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
@@ -34,15 +34,15 @@ The test lead should prepare and inform about a new release of a test following 
 ### Beta
 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone
-- [ ] Update the release file csv (repository: https://github.com/opengeospatial/teamengine-builder)
+- [ ] Update the release file csv (repository: https://github.com/opengeospatial/teamengine-builder).
 - [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
-   -  Go to the root folder (e.g. ets-wms13)
-   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`
+   -  Go to the root folder (e.g. ets-wms13).
+   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`.
 - [ ] Check that the issues in the tracker are properly written and associated to the correct milestone.
-- [ ] Close issues and milestone
+- [ ] Close issues and milestone.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/
-- [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues)
-- [ ] Announce to CITE forum and CITE SC lists the new release
+- [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
+- [ ] Announce to CITE forum and CITE SC lists the new release.
 
 
 ### Production
