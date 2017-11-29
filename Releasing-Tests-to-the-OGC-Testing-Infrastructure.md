@@ -13,7 +13,7 @@ The test lead informs of a test release by posting an issue in the OGC release t
 
 The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows
 
-- [ ]  The master branch should contain the latests "stable" version. Make sure all verified pull requests are merged.
+- [ ]  The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
 - [ ]  Make sure it builds properly running `mvn clean install`.
 - [ ] Test locally the master branch with the [reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations), if there is one.
 - [ ] If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
