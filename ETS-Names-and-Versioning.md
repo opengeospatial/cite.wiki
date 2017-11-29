@@ -38,7 +38,7 @@ Thus, the convention is:
 
 For example:
 
-	ets-wfs20-dgiwg (here, major and minor number of profile is missing)
+	ets-wfs20-dgiwg20
 
 ## Versioning of test suites
 
