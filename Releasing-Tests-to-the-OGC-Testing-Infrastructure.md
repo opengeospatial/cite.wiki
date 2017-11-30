@@ -16,7 +16,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ]  The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
 - [ ]  Make sure it builds properly running `mvn clean install`.
 - [ ] Test locally the master branch with the [reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations), if there is one.
-- [ ] If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
+	- If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
 - [ ] Review closed issues to be included in the release. 
 	- Update title if appropriate.
 	- Tag, if they are not tagged with the milestone number.
