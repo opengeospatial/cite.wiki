@@ -36,8 +36,14 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone.
 - [ ] Update the release file csv (repository: https://github.com/opengeospatial/teamengine-builder).
 - [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
-   -  Go to the root folder (e.g. ets-wms13).
-   -  Run this [script](https://github.com/opengeospatial/cite/blob/master/build/build_release.sh). If you are within the folder of the test, the script should look like: `/path-to-script/build_release.sh`.
+   - Check if Maven configuration has been updated: https://github.com/opengeospatial/cite/wiki/How-to-create-Releases-with-Maven
+   - Create release by executing following commands:
+```
+mvn -Dresume=false -DdryRun=true release:prepare
+mvn -Dresume=false release:prepare
+mvn checkout [RELEASE_TAG]
+mvn clean site-deploy
+```
 - [ ] Check that the issues in the tracker are properly written and associated to the correct milestone.
 - [ ] Close issues and milestone.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
