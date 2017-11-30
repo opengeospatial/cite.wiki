@@ -75,6 +75,6 @@ Following is a recommended Maven configuration for all projects:
 
 Execute followings command to publish sites:
 ```
-mvn clean site-deploy
+mvn clean install site-deploy
 ```
 If a release shall be deployed, check out the tag of the release first.
