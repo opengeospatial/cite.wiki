@@ -47,7 +47,7 @@ mvn -Dresume=false release:prepare
 git checkout [RELEASE_TAG]
 mvn clean site-deploy
 ```
-- [ ] Close milestore in the ETS issue tracker.
+- [ ] Close milestone in the ETS issue tracker.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
 - [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce to CITE forum and CITE SC lists the new release.
