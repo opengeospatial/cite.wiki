@@ -34,6 +34,8 @@ The test lead should prepare and inform about a new release of a test following 
 ### Beta
 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone.
+- [ ] Check that the issues in the ETS issue tracker are properly written and associated to the correct milestone.
+- [ ] Close issues in the ETS issue tracker.
 - [ ] Update the release file csv (repository: https://github.com/opengeospatial/teamengine-builder).
 - [ ] Clone the repository, ensure that the master branch is active and up to date.
 - [ ] Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
@@ -45,8 +47,7 @@ mvn -Dresume=false release:prepare
 git checkout [RELEASE_TAG]
 mvn clean site-deploy
 ```
-- [ ] Check that the issues in the tracker are properly written and associated to the correct milestone.
-- [ ] Close issues and milestone.
+- [ ] Close milestore in the ETS issue tracker.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
 - [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce to CITE forum and CITE SC lists the new release.
