@@ -42,7 +42,7 @@ The test lead should prepare and inform about a new release of a test following 
 ```
 mvn -Dresume=false -DdryRun=true release:prepare
 mvn -Dresume=false release:prepare
-mvn checkout [RELEASE_TAG]
+git checkout [RELEASE_TAG]
 mvn clean site-deploy
 ```
 - [ ] Check that the issues in the tracker are properly written and associated to the correct milestone.
