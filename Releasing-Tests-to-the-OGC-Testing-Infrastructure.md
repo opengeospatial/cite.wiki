@@ -34,7 +34,7 @@ The test lead should prepare and inform about a new release of a test following 
 ### Beta
 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone.
-- [ ] Check that the issues in the ETS issue tracker are properly written and associated to the correct milestone.
+- [ ] Check that the issues and pull requests in the ETS issue tracker are properly written and associated to the correct milestone.
 - [ ] Close issues in the ETS issue tracker.
 - [ ] Update the release file csv (repository: https://github.com/opengeospatial/teamengine-builder).
 - [ ] Clone the repository, ensure that the master branch is active and up to date.
