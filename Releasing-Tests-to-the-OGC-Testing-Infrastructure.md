@@ -45,7 +45,7 @@ The test lead should prepare and inform about a new release of a test following 
 mvn -Dresume=false -DdryRun=true release:prepare
 mvn -Dresume=false release:prepare
 git checkout [RELEASE_TAG]
-mvn clean install site-deploy
+mvn clean site-deploy
 ```
 - [ ] Close milestone in the ETS issue tracker.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
