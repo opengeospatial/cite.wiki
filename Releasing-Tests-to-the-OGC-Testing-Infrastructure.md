@@ -49,7 +49,7 @@ mvn clean install site site:stage scm-publish:publish-scm
 ```
 - [ ] Close milestone in the ETS issue tracker.
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
-- [ ] Close issues in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
+- [ ] Close issues and milestone in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce to CITE forum and CITE SC lists the new release.
 
 
