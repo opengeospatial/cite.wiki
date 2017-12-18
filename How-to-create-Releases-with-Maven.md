@@ -36,29 +36,12 @@ Following is a recommended Maven configuration for all projects:
 ```
 ...
       <plugin>
-        <artifactId>maven-site-plugin</artifactId>
-        <configuration>
-          <skipDeploy>true</skipDeploy>
-        </configuration>
-      </plugin>
-...
-      <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-scm-publish-plugin</artifactId>
         <version>1.1</version>
         <configuration>
-          <content>${project.reporting.outputDirectory}</content>
           <scmBranch>gh-pages</scmBranch>
         </configuration>
-        <executions>
-          <execution>
-            <id>scm-publish</id>
-            <phase>site-deploy</phase>
-            <goals>
-              <goal>publish-scm</goal>
-            </goals>
-          </execution>
-        </executions>
       </plugin>
 ...
   <distributionManagement>
@@ -75,6 +58,6 @@ Following is a recommended Maven configuration for all projects:
 
 Execute followings command to publish sites:
 ```
-mvn clean install site-deploy
+mvn clean install site site:stage scm-publish:publish-scm
 ```
 If a release shall be deployed, check out the tag of the release first.
