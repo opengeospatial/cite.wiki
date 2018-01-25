@@ -7,6 +7,7 @@ This manual applies to all CITE projects using Maven.
 Following is a recommended Maven release plugin configuration for all projects:
 ```
       <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-release-plugin</artifactId>
         <version>2.5.3</version>
         <configuration>
