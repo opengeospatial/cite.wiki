@@ -13,6 +13,8 @@ The test lead informs of a test release by posting an issue in the OGC release t
 
 The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows:
 
+### Prepare release (for each test suite individually)
+
 - [ ]  The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
 - [ ]  Make sure it builds properly running `mvn clean install site`.
 - [ ] Test locally the master branch with the [reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations), if there is one.
@@ -33,6 +35,8 @@ The test lead should prepare and inform about a new release of a test following 
 
 ### Beta
 
+#### Create release (for each test suite individually)
+
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone.
 - [ ] Check that the issues and pull requests in the ETS issue tracker are properly written and associated to the correct milestone.
 - [ ] Close issues in the ETS issue tracker.
@@ -48,10 +52,12 @@ git checkout [RELEASE_TAG]
 mvn clean install site site:stage scm-publish:publish-scm
 ```
 - [ ] Close milestone in the ETS issue tracker.
+
+#### Install and advertise releases (for all test suites together)
+
 - [ ] Install new releases on beta environment: http://cite.opengeospatial.org/te2/.
 - [ ] Close issues and milestone in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce to CITE forum and CITE SC lists the new release.
-
 
 ### Production
 
