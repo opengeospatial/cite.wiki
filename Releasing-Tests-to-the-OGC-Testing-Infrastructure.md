@@ -13,7 +13,7 @@ The test lead informs of a test release by posting an issue in the OGC release t
 
 The test lead should prepare and inform about a new release of a test following the [Release-Schedule](Release-Schedule). The process check list is as follows:
 
-### Prepare release (for each test suite individually)
+#### Prepare release (for each test suite individually)
 
 - [ ]  The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
 - [ ]  Make sure it builds properly running `mvn clean install site`.
