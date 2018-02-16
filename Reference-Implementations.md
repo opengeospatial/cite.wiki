@@ -1,4 +1,4 @@
-The official list of reference implementations is available at the [OGC Portal]( http://www.opengeospatial.org/resource/products/compliant). This page provides a list of well known servers that anybody can use to learn more about how a proper implementation of an OGC standard should work.
+This is an unofficial list of OGC reference implementations. The official list of reference implementations is available at the [OGC Portal]( http://www.opengeospatial.org/resource/products/compliant). This page provides a list of well known servers that anybody can use to learn more about how a proper implementation of an OGC standard should work.
 
 Standard | Organization | Product & End Point
 --- | --- | ---
