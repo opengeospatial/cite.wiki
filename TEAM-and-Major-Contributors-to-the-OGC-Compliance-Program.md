@@ -3,6 +3,11 @@
 | | Dirk was born in Buxtehude (Germany) in 1985. He holds a diploma in Geography from the University of Bonn, Germany. Since 2012 Dirk is working at lat/lon as a developer and expert for spatial data infrastructures. His main area of work focuses on the implementation of several OGC Standards such as WMS, WFS, CSW, GML and WCS within the deegree initiative, which provides its implementations of OGC Standards based on an open source license (LGPL). His involvement in the OGC started in 2015. Dirk is responsible for maintenance of the for WMS, WFS and WCS tests (ETS). <br> [[images/team/latlon_logo.png]]
 
 
+| Keshav Nangare | Support for TEAM Engine and Test Suites
+ --- | --- 
+| | Keshav is developer at Mindstix Software Labs. 
+
+
 | Jeff Yuztler | GeoPackage lead  
  --- | --- 
 [[images/team/jeffy.jpg]] | Jeff is an architect, systems engineer, and software engineer for Image Matters. He has been working with OGC since 2001 and is currently the chairman of the GeoPackage SWG and a member of the OGC Architecture Board. <br> [[images/team/imagematters.png]]
