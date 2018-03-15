@@ -17,7 +17,7 @@
 [[images/team/taniak.jpg]] | Tania is Software Engineer at SensorUp Inc. and she is Research Assistant at the University of Calgary <br> [[images/team/ucal.png]]
 
 
-| [Ricky Lin](https://github.com/epicureanism) | SWE   
+| [Ricky Lin](https://github.com/epicureanism) | SWE, SOS, SensorML   
  --- | --- 
 [[images/team/ricky.jpg]] |Ricky is the Senior Engineer, GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
