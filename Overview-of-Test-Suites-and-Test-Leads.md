@@ -17,8 +17,8 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [SFS 1.2](https://github.com/opengeospatial/ets-sfs12)                                                 | CTL    | x | x |                                                          | 
 | [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
 | [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
-| [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x |                                                          | 
-| [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x |                                                          | 
+| [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
+| [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WCS 2.0](https://github.com/opengeospatial/ets-wcs20)                                                 | CTL    | x | x |                                                          | 
 | [WFS 1.0](https://github.com/opengeospatial/ets-wfs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 1.1](https://github.com/opengeospatial/ets-wfs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
