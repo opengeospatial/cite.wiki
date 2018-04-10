@@ -57,7 +57,7 @@ Following is a recommended Maven configuration for all projects:
 
 ## Publish sites with Maven scm publish plugin
 
-Execute followings command to publish sites:
+Execute following commands to publish sites:
 ```
 mvn clean install site site:stage scm-publish:publish-scm
 ```
