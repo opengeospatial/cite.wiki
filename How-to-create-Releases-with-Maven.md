@@ -5,7 +5,7 @@ This manual applies to all CITE projects using Maven.
 ## Configure Maven release plugin
 
 Following is a recommended Maven release plugin configuration for all projects:
-```
+```xml
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-release-plugin</artifactId>
@@ -82,7 +82,7 @@ mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 ## Configure Maven scm publish plugin
 
 Following is a recommended Maven configuration for all projects:
-```
+```xml
 ...
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
