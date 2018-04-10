@@ -1,6 +1,6 @@
 This manual applies to all CITE projects using Maven.
 
-# How to configure and use the Maven release plugin (recommended workflow)
+# How to configure and use the Maven release plugin
 
 ## Configure Maven release plugin
 
@@ -29,7 +29,7 @@ When remote artefact repository is available (e.g. Nexus), second command should
 mvn -Dresume=false release:prepare release:perform
 ```
 
-# How to publish sites (recommended workflow)
+# How to publish sites
 
 ## Configure Maven scm publish plugin
 
