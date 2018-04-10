@@ -13,8 +13,56 @@ Following is a recommended Maven release plugin configuration for all projects:
         <configuration>
           <autoVersionSubmodules>true</autoVersionSubmodules>
           <tagNameFormat>@{project.version}</tagNameFormat>
+          <releaseProfiles>release</releaseProfiles>
         </configuration>
       </plugin>
+```
+
+## Create signed artefacts (optional, also see [How-to-deploy-on-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-on-Central-Maven-Repository))
+
+Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
+```xml
+  <profiles>
+    <profile>
+      <id>release</id>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-gpg-plugin</artifactId>
+            <version>1.6</version>
+            <executions>
+              <execution>
+                <id>sign-artifacts</id>
+                <phase>verify</phase>
+                <goals>
+                  <goal>sign</goal>
+                </goals>
+                <configuration>
+                  <gpgArguments>
+                    <arg>--pinentry-mode</arg>
+                    <arg>loopback</arg>
+                  </gpgArguments>
+                </configuration>
+              </execution>
+            </executions>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
+```
+
+## Deploy artefacts to staging repository (optional, also see [How-to-deploy-on-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-on-Central-Maven-Repository))
+
+Add staging repository to ```pom.xml``` of project to be deployed:
+```xml
+  <distributionManagement>
+    <repository>
+      <id>sonatype-nexus-staging</id>
+      <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+    </repository>
+  </distributionManagement>
 ```
 
 ## Execute release with Maven release plugin
@@ -24,9 +72,9 @@ Execute followings commands to create a release:
 mvn -Dresume=false -DdryRun=true release:prepare
 mvn -Dresume=false release:prepare
 ```
-When remote artefact repository is available (e.g. Nexus), second command should be replaced by:
+If optional steps were executed (signing and deploying artefacts to staging repository), second command should be replaced by:
 ```
-mvn -Dresume=false release:prepare release:perform
+mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 ```
 
 # How to publish sites
