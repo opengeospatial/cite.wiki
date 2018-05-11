@@ -26,10 +26,8 @@ The test lead should prepare and inform about a new release of a test following 
 	- Add a new title for the revision, if there is not one already.
 	- Copy the issues to be included in the release, link and title.
 	- Add any other highlights.
-- [ ] Commit to master.
 - [ ] Create a new issue in the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) and set label `approved-by-test-lead`.
 	- Write a title for the issue should containing: [Abbreviation] [version] revision [revision] in *Beta*. For example: WFS 1.1 revision 1.23 in Beta. It should always be in Beta. OGC staff will create the issue related to making the releases in the production, official web site.
-	
 
 ## OGC Validation Tools Release Manager checklist:
 
