@@ -1,6 +1,6 @@
 This manual applies to all CITE projects using Maven.
 
-# How to configure and use the Maven release plugin
+# How to configure Maven
 
 ## Configure Maven release plugin
 
@@ -66,20 +66,6 @@ Add staging repository to ```pom.xml``` of project to be deployed:
   </distributionManagement>
 ```
 
-## Execute release with Maven release plugin
-
-Execute followings commands to create a release:
-```
-mvn -Dresume=false -DdryRun=true release:prepare
-mvn -Dresume=false release:prepare
-```
-If optional steps were executed (signing and deploying artefacts to staging repository), second command should be replaced by:
-```
-mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
-```
-
-# How to publish sites
-
 ## Configure Maven scm publish plugin
 
 Following is a recommended Maven configuration for all projects:
@@ -103,6 +89,20 @@ Following is a recommended Maven configuration for all projects:
 ...
 ```
 [SCM_URL] has to be replaced with the URL of the project repository (e.g. scm:git:git@github.com:opengeospatial/ets-gpkg12.git)
+
+# How to execute Maven plugins
+
+## Execute release with Maven release plugin
+
+Execute followings commands to create a release:
+```
+mvn -Dresume=false -DdryRun=true release:prepare
+mvn -Dresume=false release:prepare
+```
+If optional steps were executed (signing and deploying artefacts to staging repository), second command should be replaced by:
+```
+mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
+```
 
 ## Publish sites with Maven scm publish plugin
 
