@@ -92,7 +92,7 @@ Following is a recommended Maven configuration for all projects:
 
 # How to execute Maven plugins
 
-## Execute release with Maven release plugin
+## Create release with Maven release plugin
 
 Execute followings commands to create a release:
 ```
