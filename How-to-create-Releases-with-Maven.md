@@ -7,7 +7,6 @@ This manual applies to all CITE projects using Maven.
 Following is a recommended Maven release plugin configuration for all projects:
 ```xml
       <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-release-plugin</artifactId>
         <version>2.5.3</version>
         <configuration>
@@ -28,7 +27,6 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
       <build>
         <plugins>
           <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-gpg-plugin</artifactId>
             <version>1.6</version>
             <executions>
@@ -72,7 +70,6 @@ Following is a recommended Maven configuration for all projects:
 ```xml
 ...
       <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-scm-publish-plugin</artifactId>
         <version>1.1</version>
         <configuration>
