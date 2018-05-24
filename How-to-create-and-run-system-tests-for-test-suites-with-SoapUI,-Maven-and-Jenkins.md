@@ -11,7 +11,7 @@ Hints:
 
 Add following to pom.xml.
 
-```
+```xml
 ...
   <properties>
     <soapui.teamengine.endpoint>[ADD_CONTENT]</soapui.teamengine.endpoint>
