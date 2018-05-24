@@ -1,0 +1,97 @@
+# Create SoapUI test suite
+
+Create SoapUI project file for target test suite and push it to ```test/[TEST_SUITE_ID]-soapui-project.xml```.
+
+Hints:
+
+* All custom configuration variables should be defined on project level. Otherwise, Maven cannot modify them.
+* Use custom configuration variables which are described below.
+
+# Update Maven configuration
+
+Add following to pom.xml.
+
+```
+...
+  <properties>
+    <soapui.teamengine.endpoint>[ADD_CONTENT]</soapui.teamengine.endpoint>
+    <soapui.ets.version>[ADD_CONTENT]</soapui.ets.version>
+    <soapui.iut>[ADD_CONTENT]</soapui.iut>
+    <soapui.tests.passed>[ADD_CONTENT]</soapui.tests.passed>
+    <soapui.tests.skipped>[ADD_CONTENT]</soapui.tests.skipped>
+    <soapui.tests.failed>[ADD_CONTENT]</soapui.tests.failed>
+  </properties>
+...
+      <plugin>
+        <groupId>com.smartbear.soapui</groupId>
+        <artifactId>soapui-maven-plugin</artifactId>
+        <version>5.4.0</version>
+        <dependencies>
+          <dependency>
+            <groupId>com.jgoodies</groupId>
+            <artifactId>forms</artifactId>
+            <version>1.0.7</version>
+          </dependency>
+        </dependencies>
+        <configuration>
+          <projectFile>test/[TEST_SUITE_ID]-soapui-project.xml</projectFile>
+          <junitReport>true</junitReport>
+          <testFailIgnore>true</testFailIgnore>
+          <projectProperties>
+            <value>teamengine.endpoint=${soapui.teamengine.endpoint}</value>
+            <value>ets.version=${soapui.ets.version}</value>
+            <value>iut=${soapui.iut}</value>
+            <value>tests.passed=${soapui.tests.passed}</value>
+            <value>tests.skipped=${soapui.tests.skipped}</value>
+            <value>tests.failed=${soapui.tests.failed}</value>
+          </projectProperties>
+        </configuration>
+      </plugin>
+...
+  <pluginRepositories>
+    <pluginRepository>
+      <id>smartbear-sweden-plugin-repository</id>
+      <url>http://www.soapui.org/repository/maven2/</url>
+    </pluginRepository>
+  </pluginRepositories>
+...
+```
+
+Caution: All place holders must be replaced.
+
+# Create Jenkinsfile
+
+Create Jenkinsfile with path ```jenkinsfiles/test/Jenkinsfile``` and add following content.
+
+```
+pipeline {
+  agent any
+  tools {
+    maven 'mvn'
+    jdk 'JDK 8'
+  }
+  stages {
+    stage('Preparation') {
+      steps{
+        deleteDir()
+        sh 'git clone git@github.com:opengeospatial/[TEST_SUITE_ID].git .'
+      }
+    }
+    stage('Test') {
+      steps{
+        sh 'mvn --version'
+        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
+      }
+    }
+    stage('Results') {
+      steps{
+        junit 'TEST-*.xml'
+      }
+    }
+  }
+}
+```
+
+Caution: All place holders must be replaced.
+
+Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkinsfile.
