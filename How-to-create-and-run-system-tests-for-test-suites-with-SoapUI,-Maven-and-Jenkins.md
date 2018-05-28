@@ -26,6 +26,7 @@ Add following to pom.xml.
         <groupId>com.smartbear.soapui</groupId>
         <artifactId>soapui-maven-plugin</artifactId>
         <version>5.4.0</version>
+        <inherited>false</inherited>
         <dependencies>
           <dependency>
             <groupId>com.jgoodies</groupId>
@@ -80,7 +81,7 @@ pipeline {
     stage('Test') {
       steps{
         sh 'mvn --version'
-        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
+        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test --non-recursive -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
       }
     }
     stage('Results') {
