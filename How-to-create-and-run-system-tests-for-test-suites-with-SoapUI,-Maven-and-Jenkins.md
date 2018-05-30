@@ -1,6 +1,6 @@
 # Create SoapUI test suite
 
-Create SoapUI project file for target test suite and push it to ```test/[TEST_SUITE_ID]-soapui-project.xml```.
+Create SoapUI project file for target test suite and push it to ```src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml```.
 
 Hints:
 
@@ -35,7 +35,7 @@ Add following to pom.xml.
           </dependency>
         </dependencies>
         <configuration>
-          <projectFile>test/[TEST_SUITE_ID]-soapui-project.xml</projectFile>
+          <projectFile>src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml</projectFile>
           <junitReport>true</junitReport>
           <testFailIgnore>true</testFailIgnore>
           <projectProperties>
