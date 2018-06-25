@@ -1,6 +1,6 @@
 # Configure Maven
 
-# Create Docker Image and create and run Docker Containers
+# Create Docker Image and create and start Docker Containers
 
 ## Requirements
 
