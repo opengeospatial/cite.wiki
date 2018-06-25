@@ -13,7 +13,7 @@
 * Command: ```mvn clean install -Pdocker```
 * Result: Docker Image with Name ```opengeospatial/[TEST_SUITE_ID]``` is created.
 
-## Build Docker Image and create and start Docker container
+## Build Docker Image and create and start Docker Container
 
 * Command: ```mvn clean install docker:run -Pdocker```
 * Result: Test suite can be accessed via http://localhost:8081/teamengine
