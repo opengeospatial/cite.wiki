@@ -1,4 +1,12 @@
-# Create SoapUI test suite
+# System tests
+
+## Requirements
+
+* Maven, Java and Git must be installed.
+* Jenkins is used to execute the tests.
+* Target test suite must be cloned.
+
+## Create SoapUI test suite
 
 Create SoapUI project file for target test suite and push it to ```src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml```.
 
@@ -7,7 +15,7 @@ Hints:
 * All custom configuration variables should be defined on project level. Otherwise, Maven cannot modify them.
 * Use custom configuration variables which are described below.
 
-# Update Maven configuration
+## Update Maven configuration
 
 Add following to pom.xml.
 
@@ -60,7 +68,7 @@ Add following to pom.xml.
 
 Caution: All place holders must be replaced.
 
-# Create Jenkinsfile
+## Create Jenkinsfile
 
 Create Jenkinsfile with path ```jenkinsfiles/test/Jenkinsfile``` and add following content.
 
@@ -96,3 +104,11 @@ pipeline {
 Caution: All place holders must be replaced.
 
 Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkinsfile.
+
+# Integration tests
+
+## Requirements
+
+* Maven, Java and Git must be installed.
+* Docker must be installed and must be executable by user running the build.
+* Target test suite must be cloned.
