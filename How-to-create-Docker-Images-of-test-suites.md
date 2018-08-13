@@ -5,7 +5,7 @@
 ## Requirements
 
 * Maven, Java and Git must be installed.
-* Docker must be installed on OS and must be executable by user running the build.
+* Docker must be installed and must be executable by user running the build.
 * Target test suite must be cloned.
 
 ## Build Docker Image
