@@ -66,7 +66,7 @@ Add following to pom.xml.
 ...
 ```
 
-Caution: All place holders (```[]```) must be replaced.
+Caution: All place holders (```[...]```) must be replaced.
 
 ## Create Jenkinsfile
 
@@ -101,7 +101,7 @@ pipeline {
 }
 ```
 
-Caution: All place holders (```[]```) must be replaced.
+Caution: All place holders (```[...]```) must be replaced.
 
 Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkinsfile.
 
