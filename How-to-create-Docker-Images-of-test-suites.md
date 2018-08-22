@@ -36,8 +36,7 @@ Caution: All place holders (```[...]```) must be replaced.
 
 Add following to pom.xml.
 
-xml
-```
+```xml
 ...
   <properties>
     <docker.teamengine.version>[TEAMENGINE_VERSION]</docker.teamengine.version>
