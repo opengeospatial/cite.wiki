@@ -157,7 +157,7 @@ Add following to pom.xml.
 
 Caution: All place holders (```[...]```) must be replaced.
 
-# Create Docker Image and create and start Docker Containers
+# Create Docker Image and create and start Docker Container
 
 ## Requirements
 
