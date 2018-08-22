@@ -30,6 +30,8 @@ RUN cd /root/ && unzip -q -o [TEST_SUITE_ID]-*-deps.zip -d /usr/local/tomcat/web
 CMD ["catalina.sh", "run"]
 ```
 
+Caution: All place holders (```[...]```) must be replaced.
+
 # Update Maven configuration
 
 # Create Docker Image and create and start Docker Containers
