@@ -39,7 +39,7 @@ Add following to pom.xml.
 ```
 ...
   <properties>
-    <docker.teamengine.version>5.3</docker.teamengine.version>
+    <docker.teamengine.version>[TEAMENGINE_VERSION]</docker.teamengine.version>
   </properties>
 ...
   <profiles>
@@ -154,6 +154,8 @@ Add following to pom.xml.
   </profiles>
 ...
 ```
+
+Caution: All place holders (```[...]```) must be replaced.
 
 # Create Docker Image and create and start Docker Containers
 
