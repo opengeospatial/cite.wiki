@@ -36,6 +36,7 @@ Caution: All place holders (```[...]```) must be replaced.
 
 Add following to pom.xml.
 
+xml
 ```
 ...
   <properties>
