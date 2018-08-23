@@ -50,7 +50,7 @@ Add following to pom.xml.
           <plugin>
             <groupId>io.fabric8</groupId>
             <artifactId>docker-maven-plugin</artifactId>
-            <version>0.26.0</version>
+            <version>0.26.1</version>
             <configuration>
               <images>
                 <image>
