@@ -21,12 +21,6 @@
  --- | --- 
 [[images/team/ricky.jpg]] |Ricky is the Senior Engineer, GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
-
-| [Lorenzo Bigagli](https://github.com/lorebiga) | CSW 2.0 Lead  
- --- | --- 
-[[images/team/lorenzob.jpg]] | Lorenzo Bigagli is a researcher at the National Research Council of Italy. His academic background includes a Ph.D. in Methods and Technologies for Environmental Monitoring at the University of Basilicata, Italy, and a M.S. in Software Engineering at the University of Florence, Italy. He has been teaching at the University of Florence and Padua, starting 2001. His current research focuses on catalog services, publish/subscribe and the Sensor Web. He had been involved in the OGC since 2003. <br> [[images/team/cnr.jpg]]
-
-
 [Luis Bermudez](https://github.com/bermud) | Executive Director Innovation, OGC 
 --- | --- 
 [[images/team/lb.jpg]] | Luis is the executive director of the OGC Compliance. Luis has a Ph.D. and M.S. in Environmental Informatics from Drexel University, and an M.S. in Industrial Engineering from the Andes University in Bogota, Colombia. He has 15 years of experience in software development, GIS, knowledge representation, semantic web, data integration and international project management. <br> [[images/team/ogc.png]] 
