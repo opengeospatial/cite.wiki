@@ -2,7 +2,7 @@ All Test Leads are introduced on the wiki page [TEAM and Major Contributors to t
 
 Repository | Implementation | Beta? | Production? | Test Lead  
 ---------- | -------------- | ------| ----------- |-----------
-| [CSW 2.0.2](https://github.com/opengeospatial/ets-csw202)                                              | CTL    | x | x | [Lorenzo Bigagli](https://github.com/lorebiga)           | 
+| [CSW 2.0.2](https://github.com/opengeospatial/ets-csw202)                                              | CTL    | x | x |                                                          | 
 | [CAT 3.0](https://github.com/opengeospatial/ets-cat30)                                                 | TestNG | x | x |                                                          | 
 | [GeoPackage 1.0](https://github.com/opengeospatial/ets-gpkg10)                                         | TestNG | x | x |                                                          |  
 | [GeoPackage 1.2](https://github.com/opengeospatial/ets-gpkg12)                                         | TestNG | x |   | [Jeff Yuztler](https://github.com/jyutzler)              | 
