@@ -36,7 +36,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [KML 2.2](https://github.com/opengeospatial/ets-kml22)                                                 | CTL    | x | x |                                                          | 
 | [KML 2.x](https://github.com/opengeospatial/ets-kml2)                                                  | TestNG | x |   |                                                          | 
 | [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | CTL    | x |   |                                                          | 
-| [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   |                                                          | 
+| [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
 | [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
 | [GML Documents](https://github.com/opengeospatial/ets-gml32-data)                                      | TestNG |   |   |                                                          | 
 | [ISO 19139](https://github.com/opengeospatial/ets-19139)                                               | TestNG |   |   |                                                          | 
