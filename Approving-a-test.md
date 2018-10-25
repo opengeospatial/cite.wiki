@@ -10,5 +10,6 @@ Process:
 4. We will put it in the OGC newsletter and we can socially promoted
 
 Feedback gets capture in the issue tracker
+
 Lead Web validation tools and test lead agreed that the test is in good condition.
 
