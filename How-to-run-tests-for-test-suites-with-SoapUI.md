@@ -110,6 +110,12 @@ Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkins
 
 # Integration tests
 
+## Preconditions
+
+During integration-test Maven phase a running instance of target test suite must be available via REST interface.
+
+This can be accomplished by using Docker. Following configuration must be done: [How to create Docker Images of test suites](https://github.com/opengeospatial/cite/wiki/How-to-create-Docker-Images-of-test-suites)
+
 ## Update Maven configuration
 
 ## Create or update Jenkinsfile
