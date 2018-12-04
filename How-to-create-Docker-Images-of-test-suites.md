@@ -1,6 +1,6 @@
 # Create Dockerfile
 
-Create Dockerfile for target test suite and push it to ```src/main/docker/Dockerfile```.
+Create Dockerfile for target test suite and push it to ```src/docker/Dockerfile```.
 
 ```
 FROM tomcat:7.0-jre8
@@ -56,7 +56,7 @@ Add following to pom.xml.
                 <image>
                   <name>opengeospatial/${project.artifactId}</name>
                   <build>
-                    <dockerFileDir>${project.basedir}/src/main/docker</dockerFileDir>
+                    <dockerFileDir>${project.basedir}/src/docker</dockerFileDir>
                     <tags>
                       <tag>${project.version}-teamengine-${docker.teamengine.version}</tag>
                     </tags>
