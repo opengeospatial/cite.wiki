@@ -3,11 +3,7 @@
 
 Releases of new revisions of tests and TEAM Engine follow a time boxed model. There is one monthly release with new revisions of tests in beta and at the same time a release in production. The release should happen in the week 2 or 3 of the month. If there are any changes on a test, the test lead should have the test ready by the first week of the month, and inform before the deadline for that particular month. See [Release-Schedule](Release-Schedule) for the exact dates. If there are no updates on a particular test, no new releases of the test will be performed. The tests that are released in the production website are those that have been in beta and no issues were reported related to that particular beta release. 
 
-The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example, the following test and revision were released in beta in 2015-06
-- issue: WMS 1.1 revision 1.10 in beta 
-- milestone: 2015-06 beta
-
-[See link to 2015-06 beta release](https://github.com/opengeospatial/te-releases/issues?q=milestone%3A%222015-06+beta%22)
+The test lead informs of a test release by posting an issue in the OGC release tracker. OGC staff associates a milestone (month) to the issue providing information about the month the issue will be released. For example, the test *WMS 1.1 revision 1.10*   was released in the [beta release 2015-06](https://github.com/opengeospatial/te-releases/milestone/17?closed=1)
 
 ## Test lead release checklist:
 
