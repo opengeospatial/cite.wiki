@@ -1,3 +1,5 @@
+**Attention**: Parts of this manual are outdated. Please use https://github.com/opengeospatial/ets-wfs20/ as reference instead.
+
 # Create SoapUI test suite
 
 Create SoapUI project file for target test suite and push it to ```src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml```.
