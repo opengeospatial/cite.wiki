@@ -1,3 +1,5 @@
+**Attention**: Parts of this manual are outdated. Please use https://github.com/opengeospatial/ets-wfs20/ as reference instead.
+
 # Create Dockerfile
 
 Create Dockerfile for target test suite and push it to ```src/docker/Dockerfile```.
