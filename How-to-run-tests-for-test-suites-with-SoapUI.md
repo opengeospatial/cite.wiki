@@ -131,7 +131,7 @@ Command (executed in main directory of target test suite):
 mvn clean com.smartbear.soapui:soapui-maven-plugin:test
 ```
 
-Hint:
+Hints:
 
 * SoapUI related properties defined in Maven POM are used to configure test execution. They may be changed to create a different test set up.
 
@@ -144,9 +144,116 @@ During integration-test Maven phase a running instance of target test suite must
 This can be accomplished by using Docker.
 Following configuration must be done: [How to create Docker Images of test suites](https://github.com/opengeospatial/cite/wiki/How-to-create-Docker-Images-of-test-suites)
 
+In addition, configuration of system tests must be done as described in previous chapter.
+
 ## Update Maven configuration
 
+Add following to pom.xml.
+
+```xml
+...
+  <properties>
+    <soapui.teamengine.endpoint>http://localhost:8081/teamengine</soapui.teamengine.endpoint>
+    <soapui.ets.version>${project.version}</soapui.ets.version>
+    <soapui.iut>[ADD_CONTENT]</soapui.iut>
+    <soapui.tests.passed>[ADD_CONTENT]</soapui.tests.passed>
+    <soapui.tests.skipped>[ADD_CONTENT]</soapui.tests.skipped>
+    <soapui.tests.failed>[ADD_CONTENT]</soapui.tests.failed>
+  </properties>
+...
+  <profiles>
+    <profile>
+      <id>integration-tests</id>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>com.smartbear.soapui</groupId>
+            <artifactId>soapui-maven-plugin</artifactId>
+            <executions>
+              <execution>
+                <phase>integration-test</phase>
+                <goals>
+                  <goal>test</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>io.fabric8</groupId>
+            <artifactId>docker-maven-plugin</artifactId>
+            <executions>
+              <execution>
+                <id>start</id>
+                <phase>pre-integration-test</phase>
+                <goals>
+                  <goal>build</goal>
+                  <goal>start</goal>
+                </goals>
+              </execution>
+              <execution>
+                <id>stop</id>
+                <phase>post-integration-test</phase>
+                <goals>
+                  <goal>stop</goal>
+                  <goal>remove</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <artifactId>maven-dependency-plugin</artifactId>
+            <executions>
+              <execution>
+                <goals>
+                  <goal>copy</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
+```
+
+Caution: All place holders (```[...]```) must be replaced.
+
 ## Create or update Jenkinsfile
+
+Create Jenkinsfile with path ```jenkinsfiles/build/Jenkinsfile``` and add following content.
+
+```
+pipeline {
+  agent any
+  tools {
+    maven 'mvn'
+    jdk 'JDK 8'
+  }
+  stages {
+    stage('Preparation') {
+      steps{
+        deleteDir()
+        sh 'git clone git@github.com:opengeospatial/[TEST_SUITE_ID].git .'
+      }
+    }
+    stage('Build') {
+      steps{
+        sh 'mvn --version'
+        sh 'mvn clean install site -Pintegration-tests,docker -Dsoapui.test.fail.ignore=true'
+      }
+    }
+    stage('Results') {
+      steps{
+        junit '**/target/surefire-reports/TEST-*.xml'
+        junit '**/target/soapui/TEST-*.xml'
+        archive 'target/*'
+      }
+    }
+  }
+}
+```
+
+Caution: All place holders (```[...]```) must be replaced.
 
 Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkinsfile.
 
@@ -159,3 +266,12 @@ Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkins
 * Target test suite must be cloned.
 
 ### Run tests manually
+
+Command (executed in main directory of target test suite):
+```
+mvn clean verify -Pintegration-tests
+```
+
+Hints:
+
+* SoapUI related properties defined in Maven POM are used to configure test execution. Please adjust `soapui.iut`, `soapui.tests.passed`, `soapui.tests.skipped` and `soapui.tests.failed` to correct values.
