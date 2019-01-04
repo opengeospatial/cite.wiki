@@ -1,5 +1,3 @@
-**Attention**: Parts of this manual are outdated. Please use https://github.com/opengeospatial/ets-wfs20/ as reference instead.
-
 # Create SoapUI test suite
 
 Create SoapUI project file for target test suite and push it to ```src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml```.
@@ -8,6 +6,15 @@ Hints:
 
 * All custom configuration variables should be defined on project level. Otherwise, Maven cannot modify them.
 * Use custom configuration variables which are described below.
+
+Also, create a SoapUI settings file and push it to ```src/test/resources/soapui/[TEST_SUITE_ID]-soapui-settings.xml```.
+
+Content of SoapUI settings file shall be:
+```xml
+<con:soapui-settings xmlns:con="http://eviware.com/soapui/config">
+   <con:setting id="HttpSettings@socket_timeout">300000</con:setting>
+</con:soapui-settings>
+```
 
 # System tests
 
@@ -18,6 +25,7 @@ Add following to pom.xml.
 ```xml
 ...
   <properties>
+    <soapui.test.fail.ignore>false</soapui.test.fail.ignore>
     <soapui.teamengine.endpoint>[ADD_CONTENT]</soapui.teamengine.endpoint>
     <soapui.ets.version>[ADD_CONTENT]</soapui.ets.version>
     <soapui.iut>[ADD_CONTENT]</soapui.iut>
@@ -26,32 +34,39 @@ Add following to pom.xml.
     <soapui.tests.failed>[ADD_CONTENT]</soapui.tests.failed>
   </properties>
 ...
-      <plugin>
-        <groupId>com.smartbear.soapui</groupId>
-        <artifactId>soapui-maven-plugin</artifactId>
-        <version>5.4.0</version>
-        <inherited>false</inherited>
-        <dependencies>
-          <dependency>
-            <groupId>com.jgoodies</groupId>
-            <artifactId>forms</artifactId>
-            <version>1.0.7</version>
-          </dependency>
-        </dependencies>
-        <configuration>
-          <projectFile>src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml</projectFile>
-          <junitReport>true</junitReport>
-          <testFailIgnore>true</testFailIgnore>
-          <projectProperties>
-            <value>teamengine.endpoint=${soapui.teamengine.endpoint}</value>
-            <value>ets.version=${soapui.ets.version}</value>
-            <value>iut=${soapui.iut}</value>
-            <value>tests.passed=${soapui.tests.passed}</value>
-            <value>tests.skipped=${soapui.tests.skipped}</value>
-            <value>tests.failed=${soapui.tests.failed}</value>
-          </projectProperties>
-        </configuration>
-      </plugin>
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>com.smartbear.soapui</groupId>
+          <artifactId>soapui-maven-plugin</artifactId>
+          <version>5.4.0</version>
+          <dependencies>
+            <dependency>
+              <groupId>com.jgoodies</groupId>
+              <artifactId>forms</artifactId>
+              <version>1.0.7</version>
+            </dependency>
+          </dependencies>
+          <configuration>
+            <projectFile>src/test/resources/soapui/[TEST_SUITE_ID]-soapui-project.xml</projectFile>
+            <settingsFile>src/test/resources/soapui/[TEST_SUITE_ID]-soapui-settings.xml</settingsFile>
+            <outputFolder>${project.build.directory}/soapui</outputFolder>
+            <junitReport>true</junitReport>
+            <testFailIgnore>${soapui.test.fail.ignore}</testFailIgnore>
+            <projectProperties>
+              <value>teamengine.endpoint=${soapui.teamengine.endpoint}</value>
+              <value>ets.version=${soapui.ets.version}</value>
+              <value>iut=${soapui.iut}</value>
+              <value>tests.passed=${soapui.tests.passed}</value>
+              <value>tests.skipped=${soapui.tests.skipped}</value>
+              <value>tests.failed=${soapui.tests.failed}</value>
+            </projectProperties>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
 ...
   <pluginRepositories>
     <pluginRepository>
@@ -85,12 +100,13 @@ pipeline {
     stage('Test') {
       steps{
         sh 'mvn --version'
-        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
+        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.test.fail.ignore=true -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
       }
     }
     stage('Results') {
       steps{
-        junit 'TEST-*.xml'
+        junit '**/target/soapui/TEST-*.xml'
+        archive 'target/*'
       }
     }
   }
@@ -109,6 +125,15 @@ Now, SoapUI tests can be executed with any Jenkins instance by using the Jenkins
 * Target test suite must be cloned.
 
 ### Run tests manually
+
+Command (executed in main directory of target test suite):
+```
+mvn clean com.smartbear.soapui:soapui-maven-plugin:test
+```
+
+Hint:
+
+* SoapUI related properties defined in Maven POM are used to configure test execution. They may be changed to create a different test set up.
 
 # Integration tests
 
