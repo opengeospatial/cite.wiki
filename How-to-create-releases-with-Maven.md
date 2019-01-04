@@ -87,7 +87,52 @@ Following is a recommended Maven configuration for all projects:
 ```
 [SCM_URL] has to be replaced with the URL of the project repository (e.g. scm:git:git@github.com:opengeospatial/ets-gpkg12.git)
 
-# How to execute Maven plugins
+# Create Jenkinsfile
+
+Create Jenkinsfile with path `jenkinsfiles/release/Jenkinsfile` and add following content.
+```
+pipeline {
+  agent any
+  tools {
+    maven 'mvn'
+    jdk 'JDK 8'
+  }
+  stages {
+    stage('Preparation') {
+      steps{
+        deleteDir()
+        sh 'git clone git@github.com:opengeospatial/[TEST_SUITE_ID].git .'
+      }
+    }
+    stage('Release') {
+      steps{
+        sh 'mvn --version'
+        sh 'mvn -Dresume=false -DdryRun=true release:prepare -Psign-artifacts-with-ogc,integration-tests,docker -DreleaseVersion=${releaseVersion} -DdevelopmentVersion=${developmentVersion}'
+        sh 'mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc,integration-tests,docker -DreleaseVersion=${releaseVersion} -DdevelopmentVersion=${developmentVersion}'
+      }
+    }
+    stage('Publication of site') {
+      steps{
+        sh 'mvn --version'
+        sh 'git checkout ${releaseVersion}'
+        sh 'mvn clean install site site:stage scm-publish:publish-scm'
+      }
+    }
+    stage('Results') {
+      steps{
+        junit '**/target/surefire-reports/TEST-*.xml'
+        archive 'target/*'
+      }
+    }
+  }
+}
+```
+
+Caution: All place holders (`[...]`) must be replaced.
+
+Now, releases can be created with any Jenkins instance by using the Jenkinsfile.
+
+# How to execute Maven plugins manually
 
 ## Create release with Maven release plugin
 
