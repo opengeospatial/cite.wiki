@@ -87,7 +87,7 @@ Following is a recommended Maven configuration for all projects:
 ```
 [SCM_URL] has to be replaced with the URL of the project repository (e.g. scm:git:git@github.com:opengeospatial/ets-gpkg12.git)
 
-# Create Jenkinsfile
+# How to create Jenkinsfile
 
 Create Jenkinsfile with path `jenkinsfiles/release/Jenkinsfile` and add following content.
 ```
