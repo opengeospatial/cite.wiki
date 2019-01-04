@@ -17,7 +17,7 @@ Following is a recommended Maven release plugin configuration for all projects:
       </plugin>
 ```
 
-## Create signed artefacts (optional, also see [How-to-deploy-on-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-on-Central-Maven-Repository))
+## Create signed artefacts (optional, also see [How-to-deploy-to-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository))
 
 Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
 ```xml
@@ -52,7 +52,7 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
   </profiles>
 ```
 
-## Deploy artefacts to staging repository (optional, also see [How-to-deploy-on-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-on-Central-Maven-Repository))
+## Deploy artefacts to staging repository (optional, also see [How-to-deploy-to-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository))
 
 Add staging repository to ```pom.xml``` of project to be deployed:
 ```xml
