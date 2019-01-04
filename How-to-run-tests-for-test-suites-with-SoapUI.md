@@ -220,7 +220,7 @@ Caution: All place holders (```[...]```) must be replaced.
 
 ## Create or update Jenkinsfile
 
-Create Jenkinsfile with path ```jenkinsfiles/build/Jenkinsfile``` and add following content.
+Create or update Jenkinsfile with path ```jenkinsfiles/build/Jenkinsfile``` and add following content.
 
 ```
 pipeline {
