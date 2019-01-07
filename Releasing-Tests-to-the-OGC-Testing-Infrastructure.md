@@ -37,6 +37,7 @@ The test lead should prepare and inform about a new release of a test following 
    - [ ] Check if Maven configuration has been updated: [How to create Releases with Maven](https://github.com/opengeospatial/cite/wiki/How-to-create-Releases-with-Maven).
    - [ ] Create release with [Jenkins](http://build.opengeospatial.org/jenkins/).
 - [ ] Close milestone in the ETS issue tracker.
+- [ ] Set label `ready-for-installation`.
 
 #### Install and advertise releases (for all test suites together)
 
