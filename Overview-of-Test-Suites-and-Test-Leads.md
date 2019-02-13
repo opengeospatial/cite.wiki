@@ -1,4 +1,4 @@
-All Test Leads are introduced on the wiki page [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program).
+All Test Leads are introduced on wiki page [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program).
 
 Repository | Implementation | Beta? | Production? | Test Lead  
 ---------- | -------------- | ------| ----------- |-----------
