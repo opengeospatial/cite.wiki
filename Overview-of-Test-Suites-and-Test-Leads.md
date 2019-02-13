@@ -5,7 +5,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [CSW 2.0.2](https://github.com/opengeospatial/ets-csw202)                                              | CTL    | x | x |                                                          | 
 | [CAT 3.0](https://github.com/opengeospatial/ets-cat30)                                                 | TestNG | x | x |                                                          | 
 | [GeoPackage 1.0](https://github.com/opengeospatial/ets-gpkg10)                                         | TestNG | x | x |                                                          |  
-| [GeoPackage 1.2](https://github.com/opengeospatial/ets-gpkg12)                                         | TestNG | x |   | [Jeff Yuztler](https://github.com/jyutzler)              | 
+| [GeoPackage 1.2](https://github.com/opengeospatial/ets-gpkg12)                                         | TestNG | x | x | [Jeff Yuztler](https://github.com/jyutzler)              | 
 | [GeoPackage NSG](https://github.com/opengeospatial/ets-gpkg12-nsg)                                     | TestNG | x |   |                                                          | 
 | [GML 3.2](https://github.com/opengeospatial/ets-gml32)                                                 | TestNG | x | x |                                                          | 
 | [SOS 1.0](https://github.com/opengeospatial/ets-sos10)                                                 | CTL    | x | x | [Ricky Lin](https://github.com/epicureanism)             | 
