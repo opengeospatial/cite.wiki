@@ -23,7 +23,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [WFS 1.0](https://github.com/opengeospatial/ets-wfs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 1.1](https://github.com/opengeospatial/ets-wfs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 2.0](https://github.com/opengeospatial/ets-wfs20)                                                 | TestNG | x | x |                                                          | 
-| [WFS 3.0](https://github.com/opengeospatial/ets-wfs30)                                                 | TestNG | x | x |                                                          | 
+| [WFS 3.0](https://github.com/opengeospatial/ets-wfs30)                                                 | TestNG | x |   |                                                          | 
 | [WFS 2.0 NSG](https://github.com/opengeospatial/ets-wfs20-nsg)                                         | TestNG | x |   |                                                          | 
 | [WMS 1.1](https://github.com/opengeospatial/ets-wms11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WMS 1.3](https://github.com/opengeospatial/ets-wms13)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              |
