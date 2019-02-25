@@ -7,7 +7,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [GeoPackage 1.0](https://github.com/opengeospatial/ets-gpkg10)                                         | TestNG | x | x | open                                                     |  
 | [GeoPackage 1.2](https://github.com/opengeospatial/ets-gpkg12)                                         | TestNG | x | x | [Jeff Yuztler](https://github.com/jyutzler)              | 
 | [GeoPackage NSG](https://github.com/opengeospatial/ets-gpkg12-nsg)                                     | TestNG | x |   | open                                                     | 
-| [GML 3.2](https://github.com/opengeospatial/ets-gml32)                                                 | TestNG | x | x | open                                                     | 
+| [GML 3.2](https://github.com/opengeospatial/ets-gml32)                                                 | TestNG | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [SOS 1.0](https://github.com/opengeospatial/ets-sos10)                                                 | CTL    | x | x | [Ricky Lin](https://github.com/epicureanism)             | 
 | [SOS 2.0](https://github.com/opengeospatial/ets-sos20)                                                 | CTL    | x | x | [Ricky Lin](https://github.com/epicureanism)             | 
 | [SPS 1.0]( https://github.com/opengeospatial/ets-sps10)                                                | CTL    | x | x | open                                                     | 
@@ -17,20 +17,20 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [SFS 1.2](https://github.com/opengeospatial/ets-sfs12)                                                 | CTL    | x | x | open                                                     | 
 | [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
 | [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
-| [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
-| [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
+| [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x | open                                                     | 
+| [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x | open                                                     | 
 | [WCS 2.0](https://github.com/opengeospatial/ets-wcs20)                                                 | CTL    | x | x | open                                                     | 
 | [WFS 1.0](https://github.com/opengeospatial/ets-wfs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 1.1](https://github.com/opengeospatial/ets-wfs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
-| [WFS 2.0](https://github.com/opengeospatial/ets-wfs20)                                                 | TestNG | x | x | open                                                     | 
-| [WFS 3.0](https://github.com/opengeospatial/ets-wfs30)                                                 | TestNG | x |   | open                                                     | 
+| [WFS 2.0](https://github.com/opengeospatial/ets-wfs20)                                                 | TestNG | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
+| [WFS 3.0](https://github.com/opengeospatial/ets-wfs30)                                                 | TestNG | x |   | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 2.0 NSG](https://github.com/opengeospatial/ets-wfs20-nsg)                                         | TestNG | x |   | open                                                     | 
 | [WMS 1.1](https://github.com/opengeospatial/ets-wms11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WMS 1.3](https://github.com/opengeospatial/ets-wms13)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              |
 | [WMS 1.3 Client](https://github.com/opengeospatial/ets-wms-client13)                                   | CTL    | x | x | open                                                     | 
 | [WMS 1.3 NSG](https://github.com/opengeospatial/ets-wms13-nsg)                                         | TestNG | x |   | open                                                     | 
 | [WMTS 1.0](https://github.com/opengeospatial/ets-wmts10)                                               | CTL    | x | x | open                                                     | 
-| [WMTS 1.0 NSG](https://github.com/opengeospatial/ets-wmts10-nsg)                                       | TestNG | x |   | open                                                     | 
+| [WMTS 1.0 NSG](https://github.com/opengeospatial/ets-wmts10-nsg)                                       | TestNG | x |   | [Dirk Stenger](https://github.com/dstenger)              | 
 | [DGIWG WMS 1.3](https://github.com/opengeospatial/ets-wms13-dgiwg)                                     | TestNG | x |   | open                                                     | 
 | [DGIWG WFS 2.0](https://github.com/opengeospatial/ets-wfs20-dgiwg)                                     | TestNG | x |   | open                                                     | 
 | [OWC 1.0](https://github.com/opengeospatial/ets-owc10)                                                 | TestNG | x |   | open                                                     | 
