@@ -29,7 +29,7 @@ Leads do the following:
 - advance test
 - release tests
 - support TEAM Engine
-- [Interact with the CITE Manager](Communications-Manager-and-Test-Leads) to prioritize issues
+- [interact with the CITE Manager](Communications-Manager-and-Test-Leads) to prioritize issues
 
 If Leads are not in-kind, they need to provide a monthly report of their work, in particular if there is an MoU in place for an exchange of hours or if they are paid by OGC.
  
