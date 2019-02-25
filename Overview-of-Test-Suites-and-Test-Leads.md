@@ -29,8 +29,8 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [WMS 1.3](https://github.com/opengeospatial/ets-wms13)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              |
 | [WMS 1.3 Client](https://github.com/opengeospatial/ets-wms-client13)                                   | CTL    | x | x | open                                                     | 
 | [WMS 1.3 NSG](https://github.com/opengeospatial/ets-wms13-nsg)                                         | TestNG | x |   | open                                                     | 
-| [WMTS 1.0](https://github.com/opengeospatial/ets-wmts10)                                               | CTL    | x | x | open                                                     | 
-| [WMTS 1.0 NSG](https://github.com/opengeospatial/ets-wmts10-nsg)                                       | TestNG | x |   | [Dirk Stenger](https://github.com/dstenger)              | 
+| [WMTS 1.0](https://github.com/opengeospatial/ets-wmts10)                                               | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
+| [WMTS 1.0 NSG](https://github.com/opengeospatial/ets-wmts10-nsg)                                       | TestNG | x |   | open                                                     | 
 | [DGIWG WMS 1.3](https://github.com/opengeospatial/ets-wms13-dgiwg)                                     | TestNG | x |   | open                                                     | 
 | [DGIWG WFS 2.0](https://github.com/opengeospatial/ets-wfs20-dgiwg)                                     | TestNG | x |   | open                                                     | 
 | [OWC 1.0](https://github.com/opengeospatial/ets-owc10)                                                 | TestNG | x |   | open                                                     | 
