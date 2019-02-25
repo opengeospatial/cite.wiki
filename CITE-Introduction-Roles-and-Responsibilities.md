@@ -21,6 +21,8 @@ All Geospatial software in the world is OGC compliant. We have better systems in
 ## Leads
 Each test is managed by a lead organization. Leads are most of the times organization that provide in-kind contribution or have an agreement with OGC (e.g. support of hours in exchange for membership).
 
+If an issue is submitted to an issue tracker, the CITE Manager will assign the issue to the appropriate Test Lead.
+
 Leads do the following:
 
 - support the forum
