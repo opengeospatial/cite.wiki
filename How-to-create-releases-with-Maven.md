@@ -17,7 +17,7 @@ Following is a recommended Maven release plugin configuration for all projects:
       </plugin>
 ```
 
-## Create signed artefacts (optional, also see [How-to-deploy-to-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository))
+## Create signed artefacts
 
 Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
 ```xml
@@ -52,7 +52,7 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
   </profiles>
 ```
 
-## Deploy artefacts to staging repository (optional, also see [How-to-deploy-to-Central-Maven-Repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository))
+## Deploy artefacts to staging repository
 
 Add staging repository to ```pom.xml``` of project to be deployed:
 ```xml
@@ -139,10 +139,6 @@ Now, releases can be created with any Jenkins instance by using the Jenkinsfile.
 Execute followings commands to create a release:
 ```
 mvn -Dresume=false -DdryRun=true release:prepare
-mvn -Dresume=false release:prepare
-```
-If optional steps were executed (signing and deploying artefacts to staging repository), second command should be replaced by:
-```
 mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 ```
 
