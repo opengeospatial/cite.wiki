@@ -17,4 +17,4 @@ For example follow a similar procedure that was used in https://github.com/openg
 -  Create a docker folder and docker configuration file
 -  Update the maven file
 
-. Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUUI tests].
+. Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUI tests].
