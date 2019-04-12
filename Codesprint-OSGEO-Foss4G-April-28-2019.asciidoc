@@ -18,3 +18,5 @@ For example follow a similar procedure that was used in https://github.com/openg
 -  Update the maven file
 
 . Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUI tests].
+
+Example of test suites that still need integration testing are:
