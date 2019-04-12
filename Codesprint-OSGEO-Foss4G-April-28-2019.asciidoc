@@ -1,12 +1,12 @@
 This page provides ideas for the codesprint activity occurring at the https://wiki.osgeo.org/wiki/FOSS4GNA_Code_Sprint_2019[FOSS4GNA on April 28, 2019].
 
-+ https://github.com/opengeospatial/teamengine/issues[TEAM Engine bugs]
+== https://github.com/opengeospatial/teamengine/issues[TEAM Engine bugs]
 
 For example:
 
 * https://github.com/opengeospatial/teamengine/issues/392[Improving documentation with ideas integration]
 
-+ Add more integration test to test suites:
+== Add more integration test to test suites:
 
 For example follow a similar procedure that was used in https://github.com/opengeospatial/ets-wfs20/tree/master/src[WFS 2.0]. It requires these steps:
 
