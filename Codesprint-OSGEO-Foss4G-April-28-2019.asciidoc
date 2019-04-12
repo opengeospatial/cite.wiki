@@ -5,4 +5,4 @@ This page provides ideas for the codesprint activity occurring at the https://wi
 
 For example:
 
-* improving documentation with ideas integration: https://github.com/opengeospatial/teamengine/issues/392
+* https://github.com/opengeospatial/teamengine/issues/392[improving documentation with ideas integration]
