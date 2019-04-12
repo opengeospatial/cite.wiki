@@ -20,3 +20,7 @@ For example follow a similar procedure that was used in https://github.com/openg
 . Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUI tests].
 
 Example of test suites that still need integration testing are:
+
+== Help reviewing bugs of tests towards becoming a test lead
+
+This https://github.com/opengeospatial?utf8=✓&q=ets-[link] lists all the tests in GitHub. If you are familiar with one of these specifications you can help review and fix issues. In the future you can then request to be the lead of a test. Current leads are listed https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads[here].
