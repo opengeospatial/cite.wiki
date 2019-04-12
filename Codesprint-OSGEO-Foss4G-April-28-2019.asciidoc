@@ -7,7 +7,7 @@ For example:
 
 * https://github.com/opengeospatial/teamengine/issues/392[Improving documentation with ideas integration]
 
-== Add more integration test to test suites:
+== Add more integration test to test suites
 
 For example follow a similar procedure that was used in https://github.com/opengeospatial/ets-wfs20/tree/master/src[WFS 2.0]. It requires these steps:
 
