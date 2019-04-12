@@ -19,9 +19,18 @@ For example follow a similar procedure that was used in https://github.com/openg
 
 . Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUI tests].
 
+Example of test suites that still need docker support and integration testing are:
+
+- https://github.com/opengeospatial/ets-sta10
+
 Example of test suites that still need integration testing are:
 
-* TBC
+- https://github.com/opengeospatial/ets-wcs20/pull/76 (please use this branch as basis)
+- https://github.com/opengeospatial/ets-wcs11/pull/48 (please use this branch as basis)
+- https://github.com/opengeospatial/ets-wcs10/pull/42 (please use this branch as basis)
+- https://github.com/opengeospatial/ets-gml32/pull/37 (please use this branch as basis)
+- https://github.com/opengeospatial/ets-kml22/pull/20 (please use this branch as basis)
+- https://github.com/opengeospatial/ets-wfs10/issues/22
 
 == Help reviewing bugs of tests towards becoming a test lead
 
