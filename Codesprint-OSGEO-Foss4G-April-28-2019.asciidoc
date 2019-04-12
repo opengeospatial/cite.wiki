@@ -14,8 +14,7 @@ For example follow a similar procedure that was used in https://github.com/openg
 
 .  https://github.com/opengeospatial/cite/wiki/How-to-create-Docker-Images-of-test-suites[Create and configure and create a Docker image]
 
-  . Create a docker folder and docker configuration file
-  . Update the maven file
+-  Create a docker folder and docker configuration file
+-  Update the maven file
 
-. Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUUI tests]\
-30 
+. Create https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI[SOAPUUI tests].
