@@ -1,1 +1,32 @@
 This wiki provides guidance for OGC staff managing TEAM Engine and test, as well as developers involved in leading the development of a test.
+
+# General
+
+* [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program)
+
+# CITE developers
+
+* [CITE Introduction Roles and Responsibilities](https://github.com/opengeospatial/cite/wiki/CITE-Introduction-Roles-and-Responsibilities)
+* [Communications Manager and Test Leads](https://github.com/opengeospatial/cite/wiki/Communications-Manager-and-Test-Leads)
+* [OGC Test Suite Repositories](https://github.com/opengeospatial/cite/wiki/OGC-Test-Suite-Repositories)
+* [Overview of Test Suites and Test Leads](https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads)
+* [Reference Implementations](https://github.com/opengeospatial/cite/wiki/Reference-Implementations)
+
+## Life cycle of tests
+
+* [Release Schedule](https://github.com/opengeospatial/cite/wiki/Release-Schedule)
+* [Test Suites Roadmap](https://github.com/opengeospatial/cite/wiki/Test-Suites-Roadmap)
+* [Approving a test](https://github.com/opengeospatial/cite/wiki/Approving-a-test)
+* [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
+
+## Development of tests
+
+* [Conformance Testing with TestNG Part 1](https://github.com/opengeospatial/cite/wiki/Conformance-Testing-with-TestNG-Part-1)
+* [Conformance Testing with TestNG Part 2](https://github.com/opengeospatial/cite/wiki/Conformance-Testing-with-TestNG-Part-2)
+* [CTL Handling in TEAM Engine](https://github.com/opengeospatial/cite/wiki/CTL-Handling-in-TEAM-Engine)
+* [Documenting a Test Suite](https://github.com/opengeospatial/cite/wiki/Documenting-a-Test-Suite)
+* [Encoding Conformance Classes](https://github.com/opengeospatial/cite/wiki/Encoding-Conformance-Classes)
+* [ETS Names and Versioning](https://github.com/opengeospatial/cite/wiki/ETS-Names-and-Versioning)
+* [How to create releases with Maven](https://github.com/opengeospatial/cite/wiki/How-to-create-releases-with-Maven)
+* [How to create Docker Images of test suites](https://github.com/opengeospatial/cite/wiki/How-to-create-Docker-Images-of-test-suites)
+* [How to run tests for test suites with SoapUI](https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI)
