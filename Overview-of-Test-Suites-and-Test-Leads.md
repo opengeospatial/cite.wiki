@@ -56,4 +56,4 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [WCS 2.0.1 Earth Observation Application Profile (1.0)](https://github.com/opengeospatial/ets-eowcs10) | CTL    |   |   | open                                                     | 
 | [WMS SLD 1.1](https://github.com/opengeospatial/ets-wms-sld11)                                         | CTL    |   |   | open                                                     | 
 | [STA Client 1.0](https://github.com/opengeospatial/ets-sta-client10)                                   | CTL    |   |   | [Tania Khalafbeigi](https://github.com/taniakhalafbeigi) |
-| [CDB 1.0](https://github.com/opengeospatial/ets-cdb10)                                                 | TestNG |   |   | [Sara Saeedi](https://github.com/sarasaeedi)             | 
+| [CDB 1.0](https://github.com/opengeospatial/ets-cdb10)                                                 | TestNG |   |   | [James Badger](https://github.com/openfirmware)          | 
