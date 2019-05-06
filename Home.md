@@ -8,7 +8,6 @@ This wiki provides guidance for OGC staff managing TEAM Engine and test, as well
 
 * [CITE Introduction Roles and Responsibilities](https://github.com/opengeospatial/cite/wiki/CITE-Introduction-Roles-and-Responsibilities)
 * [Communications Manager and Test Leads](https://github.com/opengeospatial/cite/wiki/Communications-Manager-and-Test-Leads)
-* [OGC Test Suite Repositories](https://github.com/opengeospatial/cite/wiki/OGC-Test-Suite-Repositories)
 * [Overview of Test Suites and Test Leads](https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads)
 * [Reference Implementations](https://github.com/opengeospatial/cite/wiki/Reference-Implementations)
 
