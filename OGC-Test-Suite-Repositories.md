@@ -1,1 +1,0 @@
-To search all the current Executable Test Suites (ETS) repositories available for OGC Standards in Github click [here](https://github.com/opengeospatial?q=ets).
