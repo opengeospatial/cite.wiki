@@ -29,13 +29,13 @@ WFS 2.0.0 | lat/lon | [deegree 3.4][deg-wfs20]
 WFS 2.0.0 | interactive instruments GmbH | [XtraServer 4.11][xtras-wfs20]
 WFS 2.0.0 | Avitech GmbH | [Avitech SWIM (AxL) 4.0 - WFS][avit-wfs20]
 
-[deg-wms13]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wms130?service=WMS&request=GetCapabilities
-[deg-wms111]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wms111?service=WMS&request=GetCapabilities
-[deg-wfs100]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wfs100?service=WFS&request=GetCapabilities
-[deg-wfs110]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wfs110?service=WFS&request=GetCapabilities
-[deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wfs200?service=WFS&request=GetCapabilities
-[deg-gml321]: http://cite.deegree.org/deegree-webservices-3.4.0/services/gml321?service=WFS&request=GetFeature&Version=2.0.0&typenames=app:Autos
-[deg-wmts100]: http://cite.deegree.org/deegree-webservices-3.4.0/services/wmts100?service=WMTS&request=GetCapabilities
+[deg-wms13]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wms130?service=WMS&request=GetCapabilities
+[deg-wms111]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wms111?service=WMS&request=GetCapabilities
+[deg-wfs100]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wfs100?service=WFS&request=GetCapabilities
+[deg-wfs110]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wfs110?service=WFS&request=GetCapabilities
+[deg-wfs20]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wfs200?service=WFS&request=GetCapabilities
+[deg-gml321]: http://cite.deegree.org/deegree-webservices-3.4.5/services/gml321?service=WFS&request=GetFeature&Version=2.0.0&typenames=app:Autos
+[deg-wmts100]: http://cite.deegree.org/deegree-webservices-3.4.5/services/wmts100?service=WMTS&request=GetCapabilities
 
 [gic-csw20]: http://ri.essi-lab.eu/gi-cat-RI/services/cswiso?service=CSW&version=2.0.2&request=GetCapabilities 
 [luciad-gpk10]: https://demo.luciad.com/GeoPackageData/
