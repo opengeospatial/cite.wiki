@@ -76,7 +76,7 @@ Add following to pom.xml.
                 </build>
                 <run>
                   <ports>
-                    <port>8081:8080</port>
+                    <port>8080:8080</port>
                   </ports>
                   <wait>
                     <http>
