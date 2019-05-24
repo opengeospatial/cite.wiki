@@ -27,7 +27,6 @@ Add following to pom.xml.
   <properties>
     <soapui.test.fail.ignore>false</soapui.test.fail.ignore>
     <soapui.teamengine.endpoint>[ADD_CONTENT]</soapui.teamengine.endpoint>
-    <soapui.ets.version>[ADD_CONTENT]</soapui.ets.version>
     <soapui.iut>[ADD_CONTENT]</soapui.iut>
     <soapui.tests.passed>[ADD_CONTENT]</soapui.tests.passed>
     <soapui.tests.skipped>[ADD_CONTENT]</soapui.tests.skipped>
@@ -40,7 +39,7 @@ Add following to pom.xml.
         <plugin>
           <groupId>com.smartbear.soapui</groupId>
           <artifactId>soapui-maven-plugin</artifactId>
-          <version>5.4.0</version>
+          <version>5.5.0</version>
           <dependencies>
             <dependency>
               <groupId>com.jgoodies</groupId>
@@ -56,7 +55,6 @@ Add following to pom.xml.
             <testFailIgnore>${soapui.test.fail.ignore}</testFailIgnore>
             <projectProperties>
               <value>teamengine.endpoint=${soapui.teamengine.endpoint}</value>
-              <value>ets.version=${soapui.ets.version}</value>
               <value>iut=${soapui.iut}</value>
               <value>tests.passed=${soapui.tests.passed}</value>
               <value>tests.skipped=${soapui.tests.skipped}</value>
@@ -100,7 +98,7 @@ pipeline {
     stage('Test') {
       steps{
         sh 'mvn --version'
-        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.test.fail.ignore=true -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.ets.version=${etsVersion} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
+        sh 'mvn clean com.smartbear.soapui:soapui-maven-plugin:test -Dsoapui.test.fail.ignore=true -Dsoapui.teamengine.endpoint=${teamengineEndpoint} -Dsoapui.iut=${iut} -Dsoapui.tests.passed=${testsPassed} -Dsoapui.tests.skipped=${testsSkipped} -Dsoapui.tests.failed=${testsFailed}'
       }
     }
     stage('Results') {
@@ -154,7 +152,6 @@ Add following to pom.xml.
 ...
   <properties>
     <soapui.teamengine.endpoint>http://localhost:8081/teamengine</soapui.teamengine.endpoint>
-    <soapui.ets.version>${project.version}</soapui.ets.version>
     <soapui.iut>[ADD_CONTENT]</soapui.iut>
     <soapui.tests.passed>[ADD_CONTENT]</soapui.tests.passed>
     <soapui.tests.skipped>[ADD_CONTENT]</soapui.tests.skipped>
