@@ -56,7 +56,7 @@ Add following to pom.xml.
                 <build>
                   <dockerFileDir>${project.basedir}/src/docker</dockerFileDir>
                   <tags>
-                    <tag>${project.version}</tag>
+                    <tag>${project.version}-teamengine-${docker.teamengine.version}</tag>
                   </tags>
                   <assembly>
                     <inline>
