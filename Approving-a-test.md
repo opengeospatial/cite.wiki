@@ -33,7 +33,7 @@ Process (per conformance class):
       - [ ] Update version to 1.0
       - [ ] Update status
       - [ ] Check that OGC submission portal status of the test is not ("Test in Beta")
-   - [ ] 7. Promote
+   - [ ] 8. Promote
       - [ ] blog
       - [ ] social media
 - [ ] **Move to status "Closed"**
