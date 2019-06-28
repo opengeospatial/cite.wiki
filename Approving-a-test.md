@@ -6,7 +6,7 @@ Process (per conformance class):
 (Copy this list in a new issue (label:approval-of-test to monitor the status of a test)
 
 - [ ] 1. Release in beta 
-- [ ]** Move to Status "In Beta"**
+- [ ] **Move to Status "In Beta"**
 - [ ] 2. Check Quality 
    - [ ] check that conformance classes match (exact names form the specification)
    - [ ] confirm the correct version of the specification that the test represents. In particular check for corrigenda versions. Needs to be clarified in the welcome page of the test
