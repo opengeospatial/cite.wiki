@@ -31,7 +31,7 @@ Process (per conformance class):
 - Once the test is approved move to production 
    - [ ] 7. Move to production
       - [ ] Update version to 1.0
-      - [ ] Update status
+      - [ ] Update status to "Final"
       - [ ] Check that OGC submission portal status of the test is not ("Test in Beta")
    - [ ] 8. Promote
       - [ ] blog
