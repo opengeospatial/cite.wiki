@@ -10,6 +10,7 @@ This wiki provides guidance for OGC staff managing TEAM Engine and test, as well
 * [Communications Manager and Test Leads](https://github.com/opengeospatial/cite/wiki/Communications-Manager-and-Test-Leads)
 * [Overview of Test Suites and Test Leads](https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads)
 * [Reference Implementations](https://github.com/opengeospatial/cite/wiki/Reference-Implementations)
+* [Developer Guidelines](https://github.com/opengeospatial/cite/wiki/Developer-Guidelines)
 
 ## Life cycle of tests
 
