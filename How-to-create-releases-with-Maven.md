@@ -120,7 +120,6 @@ pipeline {
     }
     stage('Results') {
       steps{
-        junit '**/target/surefire-reports/TEST-*.xml'
         archive 'target/*'
       }
     }
