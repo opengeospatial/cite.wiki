@@ -39,7 +39,7 @@ is always recommended):
 
     groupId: org.opengis.cite
     artifactId: ets-archetype-testng
-    version: 2.4
+    version: 2.5
 
 In order to use the archetype and build the resulting test suite a [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/) 
 (JDK) and [Apache Maven](https://maven.apache.org/) must be installed:
@@ -51,14 +51,14 @@ To create a new test suite open a command shell (terminal window) and invoke the
 __archetype:generate__ goal. It is necessary to specify the `ets-code` property at this point, 
 the value of which must be a legal Java package name. For OGC test suites the convention is 
 to identify the principal specification by major and minor version: wfs20, cat30, and the 
-like. See Listing 1 for a sample invocation where the ets-code value is "alpha10"; note 
+like. See Listing 1 for a sample invocation where the ets-code value is "abc10"; note 
 that a '\' (backslash) character indicates that a line is continued.
 
 **Listing 1: Using the archetype interactively**
 
     mvn archetype:generate \
         -Dfilter=org.opengis.cite:ets-archetype-testng \
-        -Dets-code=alpha10
+        -Dets-code=abc10
 
 Several prompts will ask for various property values in order to generate the test suite 
 project. The suggested default values may be modified if desired. It is also possible to 
@@ -70,10 +70,10 @@ Listing 2.
     mvn archetype:generate -B \
         -DarchetypeGroupId=org.opengis.cite \
         -DarchetypeArtifactId=ets-archetype-testng \
-        -DarchetypeVersion=2.4 \
-        -Dets-code=alpha10 \
-        -DartifactId=ets-alpha10 \
-        -Dpackage=org.opengis.cite.alpha10
+        -DarchetypeVersion=2.5 \
+        -Dets-code=abc10 \
+        -DartifactId=ets-abc10 \
+        -Dpackage=org.opengis.cite.abc10
 
 The main class, `TestNGController`, resides in the root package; it implements the 
 `TestSuiteController` interface declared in the [teamengine-spi](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi) 
@@ -114,23 +114,24 @@ the Maven archetype (it's a resource file located at `src/main/resources/org/ope
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name="${ets-code}-${version}" verbose="0" configfailurepolicy="continue">
+<suite name="${ets-code}-${version}" verbose="0" 
+  configfailurepolicy="continue">
   <parameter name="iut"  value=""/>
 
   <listeners>
-    <listener class-name="org.opengis.cite.alpha10.TestRunListener" />
-    <listener class-name="org.opengis.cite.alpha10.SuiteFixtureListener" />
-    <listener class-name="org.opengis.cite.alpha10.TestFailureListener" />
+    <listener class-name="org.opengis.cite.abc10.TestRunListener" />
+    <listener class-name="org.opengis.cite.abc10.SuiteFixtureListener" />
+    <listener class-name="org.opengis.cite.abc10.TestFailureListener" />
   </listeners>
 
   <test name="Conformance Level 1">
     <packages>
-      <package name="org.opengis.cite.alpha10.level1" />
+      <package name="org.opengis.cite.abc10.level1" />
     </packages>
   </test>
   <test name="Conformance Level 2">
     <packages>
-      <package name="org.opengis.cite.alpha10.level2" />
+      <package name="org.opengis.cite.abc10.level2" />
     </packages>
   </test>
 </suite>
@@ -141,17 +142,15 @@ a collection of tests that corresponds to a conformance class or level. Each col
 contains one or more test classes that focus on a functional area. In a test report 
 the results are typically summarized by conformance class as shown in Figure 1.
 
-**Figure 1: Test results summary**
+**Figure 1: TestNG results summary**
 
-[[images/results-overview.png]]
+![TestNG results summary](images/results-overview.png)
 
 A test class contains test methods that implement the actual test cases. In Listing 4 
 the test classes are identified implicitly by package name. It is strongly recommended 
 that each conformance class have a corresponding package that contains its constituent 
 test classes. Keep in mind that the test sets (&lt;test&gt; elements) comprising 
 a suite are executed in document order as they occur in the XML suite definition.
-
-
 
 It is possible to incorporate tests implemented in other test suites. This is 
 accomplished by simply referring to the external packages or classes in the test 
@@ -227,9 +226,9 @@ a test suite is executed; the latter declares several callback methods pertainin
 the life cycles of test classes and test methods.
 
 A test suite generated using the Maven archetype contains several predefined listeners 
-referenced in the definition file (see Listing 4). These listeners (except for the PrimarySuiteListener 
-provided by the [teamengine-spi module](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi)) are all contained in the root package; they are 
-summarized in Table 1.
+referenced in the definition file (see Listing 4); these listeners are summarized in Table 
+1. They are all defined in the root package, except for `PrimarySuiteListener` which is 
+provided by the [teamengine-spi module](https://github.com/opengeospatial/teamengine/tree/master/teamengine-spi).
 
 <table>
   <caption>Table 1: Predefined listeners</caption>
@@ -287,18 +286,18 @@ against the RELAX NG grammar for [Atom feeds](https://tools.ietf.org/html/rfc428
 
 ```java
 /**
- * Verify that the entity is a valid Atom feed in accord with RFC 4287.
+ * Verify that the entity is a valid Atom feed (RFC 4287).
  */
 @Test(description = "ATC 1-3")
 public void validAtomFeed() throws SAXException, IOException {
-    URL schemaRef = getClass().getResource(
-            "/org/opengis/cite/alpha10/rnc/atom.rnc");
-    RelaxNGValidator rngValidator = new RelaxNGValidator(schemaRef);
-    rngValidator.validate(new DOMSource(testSubject));
-    ValidationErrorHandler err = rngValidator.getErrorHandler();
-    Assert.assertFalse(err.errorsDetected(),
-            ErrorMessage.format(ErrorMessageKeys.NOT_SCHEMA_VALID,
-            err.getErrorCount(), err.toString()));
+  URL schemaRef = getClass().getResource(
+        "/org/opengis/cite/abc10/rnc/atom.rnc");
+  RelaxNGValidator rngValidator = new RelaxNGValidator(schemaRef);
+  rngValidator.validate(new DOMSource(testSubject));
+  ValidationErrorHandler err = rngValidator.getErrorHandler();
+  Assert.assertFalse(err.errorsDetected(),
+        ErrorMessage.format(ErrorMessageKeys.NOT_SCHEMA_VALID,
+        err.getErrorCount(), err.toString()));
 }
 ```
 

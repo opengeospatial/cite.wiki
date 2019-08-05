@@ -21,11 +21,11 @@
 
 This guide assumes you have read _Conformance Testing with TestNG, Part 1: Essentials_ 
 and have generated a new test suite using the Maven archetype as described in that document. 
-This document presents some recipes for modifying a pristine test suite in order to 
-implement specific test requirements. The OGC [GeoPackage](http://www.geopackage.org/) 
-specification will be used to provide concrete examples.
+This document presents some recipes for modifying a pristine test suite in order to implement 
+specific test requirements. The OGC [GeoPackage](http://www.geopackage.org/) specification 
+will be used to provide concrete examples.
 
-## <a name="s2">2</a> Identify and add dependencies on third-party library
+## <a name="s2">2</a> Add a dependency on a third-party library
 
 It is common to make use of external libraries in order to implement new test methods.
 In this case we need a JDBC driver to access a SQLite database. This is accomplished by 
@@ -42,7 +42,7 @@ simply adding the following dependency to the project POM file:
 The driver will be available in the classpath as a compile dependency (the default scope).
 
 
-## <a name="s3">3</a> Configure the test run arguments to test an implementation or file
+## <a name="s3">3</a> Process test run arguments
 
 The conformance test suite will accept one or more arguments that identify the 
 test subject, or implementation under test (IUT). The value of the _iut_ argument 
@@ -58,20 +58,25 @@ local file. The File object is set as the value of the suite attribute named
 ```java
 void processSuiteParameters(ISuite suite) {
     Map<String, String> params = suite.getXmlSuite().getParameters();
-    TestSuiteLogger.log(Level.CONFIG, "Suite parameters\n" + params.toString());
+    TestSuiteLogger.log(Level.CONFIG, "Suite parameters\n" 
+        + params.toString());
     String iutParam = params.get(TestRunArg.IUT.toString());
     if ((null == iutParam) || iutParam.isEmpty()) {
-        throw new IllegalArgumentException("Required test run parameter not found: " + TestRunArg.IUT.toString());
+        throw new IllegalArgumentException(
+            "Required test run parameter not found: " 
+            + TestRunArg.IUT.toString());
     }
     URI iutRef = URI.create(iutParam.trim());
     File gpkgFile = null;
     try {
         gpkgFile = URIUtils.dereferenceURI(iutRef);
     } catch (IOException iox) {
-        throw new RuntimeException("Failed to dereference resource located at " + iutRef, iox);
+        throw new RuntimeException(
+            "Failed to dereference resource located at " + iutRef, iox);
     }
-    TestSuiteLogger.log(Level.FINE, String.format("Wrote test subject to file: %s (%d bytes)",
-            gpkgFile.getAbsolutePath(), gpkgFile.length()));
+    TestSuiteLogger.log(Level.FINE, 
+        String.format("Wrote test subject to file: %s (%d bytes)",
+        gpkgFile.getAbsolutePath(), gpkgFile.length()));
     suite.setAttribute(SuiteAttribute.TEST_SUBJ_FILE.getName(), gpkgFile);
 }
 ```
@@ -82,8 +87,8 @@ void processSuiteParameters(ISuite suite) {
 A test fixture (also known as a test context) establishes a consistent baseline for 
 running tests. It includes all the things that must be in place in order to run a test 
 and verify a particular outcome. In practice, a fixture includes a set of of reusable 
-components that persist for the duration of multiple tests--or even the lifetime of the 
-entire test run. Examples of fixture items include: 
+components that persist for the duration of multiple tests--or even the lifetime of 
+the entire test run. Examples of fixture items include: 
 
 * a description of the test subject (e.g. service metadata);
 * Pre-compiled schemas used to validate response messages; 
@@ -136,7 +141,7 @@ public void initCommonFixture(ITestContext testContext) {
 ```
 
 Note that the File object is obtained from a suite attribute in the `ITestContext` 
-object that is injected into the initCommonFixture method. Any @Before or @Test 
+object that is injected into the **initCommonFixture** method. Any @Before or @Test 
 method can declare a parameter of type `ITestContext`; when this is done, TestNG 
 will perform the dependency injection automatically. The DataSource belongs to 
 the test class (as a protected field, so it's accessible to all subclasses).
@@ -160,10 +165,11 @@ public class GPKG10 {
     /** Starting offset of "Application ID" field in file header (4 bytes). */
     public static final int APP_ID_OFFSET = 68;
     /** SQLite v3 header string (terminated with a NULL character). */
-    public static final byte[] SQLITE_MAGIC_HEADER = new String("SQLite format 3\0")
-            .getBytes(StandardCharsets.US_ASCII);
+    public static final byte[] SQLITE_MAGIC_HEADER = 
+        new String("SQLite format 3\0").getBytes(StandardCharsets.US_ASCII);
     /** Application id for OGC GeoPackage 1.0. */
-    public static final byte[] APP_GP10 = new String("GP10").getBytes(StandardCharsets.US_ASCII);
+    public static final byte[] APP_GP10 = 
+        new String("GP10").getBytes(StandardCharsets.US_ASCII);
     /** GeoPackage file name extension. */
     public static final String GPKG_FILENAME_SUFFIX = ".gpkg";
 }
@@ -186,9 +192,9 @@ identifies the relevant sources of test requirements.
 
 ```java
 /**
- * This package contains tests covering the <strong>Core</strong> conformance
- * class. The constraints apply to all GeoPackage files and fall into three
- * areas:
+ * This package contains tests covering the <strong>Core</strong> 
+ * conformance class. The constraints apply to all GeoPackage files 
+ * and fall into three areas:
  * 
  * <ul>
  * <li>SQLite Container</li>
@@ -235,19 +241,20 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 /**
- * Defines test methods that apply to an SQLite database file. The GeoPackage
- * standard defines a SQL database schema designed for use with the SQLite
- * software library.
+ * Defines test methods that apply to an SQLite database file. The 
+ * GeoPackage standard defines a SQL database schema designed for use 
+ * with the SQLite software library.
  * 
  * <p style="margin-bottom: 0.5em">
  * <strong>Sources</strong>
  * </p>
  * <ul>
- * <li><a href="http://www.geopackage.org/spec/#_sqlite_container" target=
- * "_blank">GeoPackage Encoding Standard - SQLite Container</a> (OGC 12-128r12)
+ * <li><a href="http://www.geopackage.org/spec/#_sqlite_container" 
+ * target="_blank">GeoPackage Encoding Standard - SQLite Container</a> 
+ * (OGC 12-128r12)
  * </li>
- * <li><a href="http://www.sqlite.org/fileformat2.html" target= "_blank">SQLite
- * Database File Format</a></li>
+ * <li><a href="http://www.sqlite.org/fileformat2.html" 
+ * target= "_blank">SQLite Database File Format</a></li>
  * </ul>
  */
 public class SQLiteContainerTests extends CommonFixture {
@@ -260,25 +267,28 @@ to describe the applicable constraints and expected outcome.
 
 ```java
 /**
- * A GeoPackage shall be a SQLite database file using version 3 of the
- * SQLite file format. The first 16 bytes of a GeoPackage must contain the
- * (UTF-8/ASCII) string "SQLite format 3", including the terminating NULL
- * character.
+ * A GeoPackage shall be a SQLite database file using version 3 
+ * of the SQLite file format. The first 16 bytes of a GeoPackage 
+ * must contain the (UTF-8/ASCII) string "SQLite format 3", including 
+ * the terminating NULL character.
  * 
  * @throws IOException
  *             If an I/O error occurs while trying to read the data file.
  * 
- * @see <a href="http://www.geopackage.org/spec/#_requirement-1" target=
- *      "_blank">File Format - Requirement 1</a>
+ * @see <a href="http://www.geopackage.org/spec/#_requirement-1" 
+ * target="_blank">File Format - Requirement 1</a>
  */
 @Test(description = "See OGC 12-128r12: Requirement 1")
 public void fileHeaderString() throws IOException {
-    final byte[] headerString = new byte[GPKG10.SQLITE_MAGIC_HEADER.length];
-    try (FileInputStream fileInputStream = new FileInputStream(this.gpkgFile)) {
-        fileInputStream.read(headerString);
+    final byte[] headerString = 
+        new byte[GPKG10.SQLITE_MAGIC_HEADER.length];
+    try (FileInputStream fileInputStream = 
+        new FileInputStream(this.gpkgFile)) {
+            fileInputStream.read(headerString);
     }
-    Assert.assertEquals(headerString, GPKG10.SQLITE_MAGIC_HEADER, ErrorMessage
-            .format(ErrorMessageKeys.INVALID_HEADER_STR, new String(headerString, StandardCharsets.US_ASCII)));
+    Assert.assertEquals(headerString, GPKG10.SQLITE_MAGIC_HEADER, 
+        ErrorMessage.format(ErrorMessageKeys.INVALID_HEADER_STR, 
+        new String(headerString, StandardCharsets.US_ASCII)));
 }
 ```
 
@@ -377,10 +387,13 @@ public class VerifySQLiteContainerTests {
     }
 
     @Test
-    public void validHeaderString() throws IOException, SQLException, URISyntaxException {
-        URL gpkgUrl = getClass().getResource("/gpkg/simple_sewer_features.gpkg");
+    public void validHeaderString() 
+        throws IOException, SQLException, URISyntaxException {
+        URL gpkgUrl = getClass().getResource(
+            "/gpkg/simple_sewer_features.gpkg");
         File dataFile = new File(gpkgUrl.toURI());
-        when(suite.getAttribute(SuiteAttribute.TEST_SUBJ_FILE.getName())).thenReturn(dataFile);
+        when(suite.getAttribute(
+            SuiteAttribute.TEST_SUBJ_FILE.getName())).thenReturn(dataFile);
         SQLiteContainerTests iut = new SQLiteContainerTests();
         iut.initCommonFixture(testContext);
         iut.fileHeaderString();
@@ -408,8 +421,8 @@ in order to make it publicly available.
 
 The site may be accessed at http://opengeospatial.github.io/ets-gpkg10/.
 
-
 ## <a name="s12">12</a> Run the tests
+
 
 ### 12-1. Integrated development environment (IDE)
 
@@ -445,7 +458,12 @@ suite in a command shell:
 
 ### 12-3. OGC test harness
 
-You may also use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official OGC test harness, to execute the test suite. The latest test suite releases are usually available at the [beta testing facility](http://cite.opengeospatial.org/te2/). As an alternative, you can [build and deploy](https://github.com/opengeospatial/teamengine) the test harness yourself and use a local installation. The test suite can be invoked through the graphical interface or by using the RESTful API as indicated below.
+You may also use [TEAM Engine](https://github.com/opengeospatial/teamengine), the official 
+OGC test harness, to execute the test suite. The latest test suite releases are usually 
+available at the [beta testing facility](http://cite.opengeospatial.org/te2/). As an 
+alternative, you can [build and deploy](https://github.com/opengeospatial/teamengine) the 
+test harness yourself and use a local installation. The test suite can be invoked through 
+the graphical interface or by using the RESTful API as indicated below.
 
     /teamengine/rest/suites/gpkg10/0.1-SNAPSHOT/run?iut=http://www.geopackage.org/data/simple_sewer_features.gpkg
 
