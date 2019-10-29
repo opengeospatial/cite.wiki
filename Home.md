@@ -1,5 +1,12 @@
 This wiki provides guidance for developers seeking OGC Compliance, OGC Validation tool managers and developers, and lead developers of the test suites.
 
+# User
+
+* How to get OGC Certified
+* Becoming reference Implementation
+* Getting Help
+
+
 # General
 
 * [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program)
