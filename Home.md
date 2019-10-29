@@ -1,4 +1,4 @@
-This wiki provides guidance for OGC staff managing TEAM Engine and test, as well as developers involved in leading the development of a test.
+This wiki provides guidance for developers seeking OGC Compliance, OGC Validation tool managers and developers, and lead developers of the test suites.
 
 # General
 
