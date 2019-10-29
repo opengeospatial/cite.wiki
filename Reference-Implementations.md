@@ -18,11 +18,11 @@ Multiple reference implementations can exist for an associated version of an Imp
 It is prefer that the organizations seeking reference implementation status to host the Reference Implementations on their own site. 
 
 ## How to become one?
-Easy. When [applying for certification(http://www.opengeospatial.org/resource/products/registration), you click the option to become one 
+Easy. When [applying for certification](http://www.opengeospatial.org/resource/products/registration), you click the option to become one 
 
 ## List
 
-This is an unofficial list of OGC reference implementations. The official list of reference implementations is available at the [OGC Portal]( http://www.opengeospatial.org/resource/products/compliant). This page provides a list of well known servers that anybody can use to learn more about how a proper implementation of an OGC standard should work.
+This is an unofficial list of OGC reference implementations. The official list of reference implementations is available at the [OGC Portal](http://www.opengeospatial.org/resource/products/compliant). This page provides a list of well known servers that anybody can use to learn more about how a proper implementation of an OGC standard should work.
 
 Standard | Organization | Product & End Point
 --- | --- | ---
