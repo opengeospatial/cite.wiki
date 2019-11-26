@@ -6,6 +6,13 @@ This wiki provides guidance for developers seeking OGC Compliance, OGC Validatio
 * Becoming reference Implementation
 * Getting Help
 
+# Compliance Testing
+
+Test your services for OGC compliance.
+
+* [Compliance Team Engine](http://cite.opengeospatial.org/teamengine/)
+* [Beta Team Engine](http://cite.opengeospatial.org/te2/)
+
 
 # General
 
