@@ -10,15 +10,15 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [GeoPackage 1.2](https://github.com/opengeospatial/ets-gpkg12)                                         | TestNG | x | x | [Jeff Yuztler](https://github.com/jyutzler)              | 
 | [GeoPackage NSG](https://github.com/opengeospatial/ets-gpkg12-nsg)                                     | TestNG | x |   | open                                                     | 
 | [GML 3.2](https://github.com/opengeospatial/ets-gml32)                                                 | TestNG | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
-| [SOS 1.0](https://github.com/opengeospatial/ets-sos10)                                                 | CTL    | x | x | [Ricky Lin](https://github.com/epicureanism)             | 
-| [SOS 2.0](https://github.com/opengeospatial/ets-sos20)                                                 | CTL    | x | x | [Ricky Lin](https://github.com/epicureanism)             | 
+| [SOS 1.0](https://github.com/opengeospatial/ets-sos10)                                                 | CTL    | x | x | [Aries Lai](https://github.com/arieslai)             | 
+| [SOS 2.0](https://github.com/opengeospatial/ets-sos20)                                                 | CTL    | x | x | [Aries Lai](https://github.com/arieslai)             | 
 | [SPS 1.0]( https://github.com/opengeospatial/ets-sps10)                                                | CTL    | x | x | open                                                     | 
 | [SPS 2.0](https://github.com/opengeospatial/ets-sps20)                                                 | CTL    | x | x | open                                                     | 
 | [STA 1.0](https://github.com/opengeospatial/ets-sta10)                                                 | TestNG | x | x | [Tania Khalafbeigi](https://github.com/taniakhalafbeigi) | 
 | [SFS 1.1](https://github.com/opengeospatial/ets-sfs11)                                                 | CTL    | x | x | open                                                     | 
 | [SFS 1.2](https://github.com/opengeospatial/ets-sfs12)                                                 | CTL    | x | x | open                                                     | 
-| [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
-| [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
+| [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x |   | [Aries Lai](https://github.com/arieslai)             | 
+| [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x |   | [Aries Lai](https://github.com/arieslai)             | 
 | [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x | open                                                     | 
 | [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x | open                                                     | 
 | [WCS 2.0](https://github.com/opengeospatial/ets-wcs20)                                                 | CTL    | x | x | open                                                     | 
@@ -40,7 +40,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [KML 2.x](https://github.com/opengeospatial/ets-kml2)                                                  | TestNG | x |   | open                                                     | 
 | [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | CTL    | x |   | open                                                     | 
 | [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
-| [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
+| [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x |   | [Aries Lai](https://github.com/arieslai)             | 
 | [GML Documents](https://github.com/opengeospatial/ets-gml32-data)                                      | TestNG |   |   | open                                                     | 
 | [ISO 19139](https://github.com/opengeospatial/ets-19139)                                               | TestNG |   |   | open                                                     | 
 | [GML in JPEG 2000](https://github.com/opengeospatial/ets-gmljpx20)                                     | TestNG |   |   | open                                                     | 
