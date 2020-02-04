@@ -38,7 +38,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [OWC 1.0](https://github.com/opengeospatial/ets-owc10)                                                 | TestNG | x |   | open                                                     | 
 | [KML 2.2](https://github.com/opengeospatial/ets-kml22)                                                 | CTL    | x | x | open                                                     | 
 | [KML 2.x](https://github.com/opengeospatial/ets-kml2)                                                  | TestNG | x |   | open                                                     | 
-| [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | CTL    | x |   | open                                                     | 
+| [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | CTL    | x |   | [Aries Lai](https://github.com/arieslai)                                                     | 
 | [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   | [Ricky Lin](https://github.com/epicureanism)             | 
 | [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x |   | [Aries Lai](https://github.com/arieslai)             | 
 | [GML Documents](https://github.com/opengeospatial/ets-gml32-data)                                      | TestNG |   |   | open                                                     | 
