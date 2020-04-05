@@ -19,7 +19,7 @@
 
 | [Aries Lai](https://github.com/arieslai) | SWE, SOS, SensorML, WPS, O&M   
  --- | ---
- |Aries is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
+| |Aries is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
 [Gobe Hobona](https://github.com/ghobona) | Director of Knowledge Management, OGC
 --- | ---
