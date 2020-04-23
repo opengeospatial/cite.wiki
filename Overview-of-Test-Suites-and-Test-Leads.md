@@ -57,3 +57,4 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [WMS SLD 1.1](https://github.com/opengeospatial/ets-wms-sld11)                                         | CTL    |   |   | open                                                     | 
 | [STA Client 1.0](https://github.com/opengeospatial/ets-sta-client10)                                   | CTL    |   |   | [Tania Khalafbeigi](https://github.com/taniakhalafbeigi) |
 | [CDB 1.0](https://github.com/opengeospatial/ets-cdb10)                                                 | TestNG |   |   | [James Badger](https://github.com/openfirmware)          | 
+| [OGC API - Tiles 1.0](https://github.com/opengeospatial/ets-ogcapi-tiles10)                                                 | TestNG |   |   | open         | 
