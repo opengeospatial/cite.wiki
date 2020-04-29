@@ -35,6 +35,6 @@ Process (per conformance class):
       - [ ] Update status to "Final"
       - [ ] Check that OGC submission portal status of the test is not ("Test in Beta")
    - [ ] 8. Promote
-      - [ ] blog
+      - [ ] Press Release
       - [ ] social media
 - [ ] **Move to status "Closed"**
