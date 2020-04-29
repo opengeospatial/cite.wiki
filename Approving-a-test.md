@@ -15,6 +15,7 @@ Process (per conformance class):
    - [ ] get confirmation from test lead that the test is ready
    - [ ] Send email to OGC staff to update the implementation portal to:
       - add the test and conformance classes
+      - to update the `compliance_test_id` with the version of the test suite
       - mark the test as "Test in Beta"
       - enable submissions for early implementers
 - [ ] **Move to Status "Looking for Implementers"**
