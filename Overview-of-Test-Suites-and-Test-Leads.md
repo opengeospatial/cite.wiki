@@ -1,6 +1,6 @@
 To search all the current Executable Test Suites (ETS) repositories available for OGC Standards in Github click [here](https://github.com/opengeospatial?q=ets).
 
-All Test Leads are introduced on wiki page [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program).
+All Test Leads are invited to add their profiles to the wiki page [TEAM and Major Contributors to the OGC Compliance Program](https://github.com/opengeospatial/cite/wiki/TEAM-and-Major-Contributors-to-the-OGC-Compliance-Program).
 
 Repository | Implementation | Beta? | Production? | Test Lead  
 ---------- | -------------- | ------| ----------- |-----------
