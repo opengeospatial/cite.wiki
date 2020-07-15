@@ -21,6 +21,6 @@
  --- | ---
 | |Aries is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
-[Gobe Hobona](https://github.com/ghobona) | Director of Knowledge Management, OGC
+[Gobe Hobona](https://github.com/ghobona) | Director of Product Management, Standards at OGC
 --- | ---
 [[images/team/gh.jpg]] | Gobe is the Director of Knowledge Management at OGC and is accountable for the Compliance Program. He has close to two decades of experience in both the commercial software industry and academic research sector. He holds a PhD in Geomatics from Newcastle University. He also holds a Bachelor of Science with Honours in Geographic Information Science from Newcastle University.  He is a professional member of both the Royal Institution of Chartered Surveyors (RICS) and the Association of Computing Machinery (ACM). He also holds a Project Management Qualification from the Association for Project Management (APM). <br> [[images/team/ogc.png]]
