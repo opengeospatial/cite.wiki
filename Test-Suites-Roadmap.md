@@ -1,1 +1,1 @@
-The roadmap can be viewed at https://docs.google.com/spreadsheets/d/1Kfi8kha80PAwzMaW0iK2qPtJNU5dGgLafROOQdTAdGw
+The roadmap can be viewed at https://www.ogc.org/compliance/roadmap
