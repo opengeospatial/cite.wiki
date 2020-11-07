@@ -58,3 +58,5 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [STA Client 1.0](https://github.com/opengeospatial/ets-sta-client10)                                   | CTL    |   |   | [Tania Khalafbeigi](https://github.com/taniakhalafbeigi) |
 | [CDB 1.0](https://github.com/opengeospatial/ets-cdb10)                                                 | TestNG |   |   | [James Badger](https://github.com/openfirmware)          | 
 | [OGC API - Tiles 1.0](https://github.com/opengeospatial/ets-ogcapi-tiles10)                                                 | TestNG |   |   | open         | 
+| [OGC API - Environmental Data Retrieval (EDR API) 1.0](https://github.com/opengeospatial/ets-ogcapi-edr10)                                                 | TestNG |   |   | open         | 
+| [GeoRSS 1.0](https://github.com/opengeospatial/ets-georss10)                                                 | TestNG |   |   | open         | 
