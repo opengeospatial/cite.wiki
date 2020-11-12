@@ -1,14 +1,16 @@
 ## Purpose
 
-Bring together project members to make decisions and to advance TEAM Engine towards OSGeo graduation.
+Bring together project members to make decisions and to advance TEAM Engine towards [OSGeo graduation](https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf).
 
 More information about TEAM Engine progress towards OSGeo graduation is below:
 
-https://github.com/opengeospatial/teamengine/wiki/OSGEO-Graduation
 
-https://github.com/opengeospatial/teamengine/issues/402
 
-https://github.com/opengeospatial/teamengine/issues/393
+Related issues for discussion:
+* [Review progress on completing the checklist](https://github.com/opengeospatial/teamengine/wiki/OSGEO-Graduation)
+* [OSGeo Graduation: Document and improve open decision making process]( https://github.com/opengeospatial/teamengine/issues/402)
+* [Fill out the template for OSGEO graduation](https://github.com/opengeospatial/teamengine/issues/393)
+
 
 ## Registration
 
