@@ -1,5 +1,3 @@
-# TEAM Engine at the OSGeo Virtual Community Sprint 2020
-
 ## Purpose
 
 Bring together project members to make decisions and to advance TEAM Engine towards OSGeo graduation.
