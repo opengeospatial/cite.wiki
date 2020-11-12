@@ -24,6 +24,8 @@ If you do not have an OSGeo wiki login, send [Gobe Hobona](https://www.ogc.org/o
 
 Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitter.im/OSGeo/Sprint) and during scheduled Gotomeeting teleconference sessions.
 
+You can sign into Gitter through GitHub, Gitlab or Twitter authentication.
+
 ## Teleconference Schedule
 
 **Tuesday 17 November 2020**
