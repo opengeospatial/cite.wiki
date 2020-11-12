@@ -1,6 +1,6 @@
 ## Purpose
 
-Bring together project members to make decisions and to:
+Bring together developers to:
 
 * advance TEAM Engine towards [OSGeo graduation](https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf).
 * make progress on the [Executable Test Suite](https://github.com/opengeospatial/ets-ogcapi-tiles10) of [OGC API - Tiles](https://github.com/opengeospatial/OGC-API-Tiles)
