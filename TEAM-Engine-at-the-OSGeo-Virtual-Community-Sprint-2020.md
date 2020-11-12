@@ -32,8 +32,8 @@ You can sign into Gitter through GitHub, Gitlab or Twitter authentication.
 
 Day 1 will focus on progress towards OSGeo graduation.
 
-* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00am UTC to 11:00am UTC [Connect to jitsi](https://meet.jit.si/TEAM-Engine)
+* 09:00pm UTC to 11:00pm UTC [Connect to jitsi](https://meet.jit.si/TEAM-Engine)
 
 **Wednesday 18 November 2020**
 
