@@ -22,7 +22,7 @@ If you do not have an OSGeo wiki login, send [Gobe Hobona](https://www.ogc.org/o
 
 ## Logistics
 
-Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitter.im/OSGeo/Sprint) and during scheduled Gotomeeting teleconference sessions.
+Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitter.im/OSGeo/Sprint) and during scheduled teleconference sessions.
 
 You can sign into Gitter through GitHub, Gitlab or Twitter authentication.
 
@@ -39,15 +39,15 @@ Day 1 will focus on progress towards OSGeo graduation.
 
 Day 2 will focus on the Executable Test Suite of OGC API - Tiles
 
-* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00am UTC to 11:00am UTC [Connect to jit.si](https://meet.jit.si/OGC-API-Tiles)
+* 09:00pm UTC to 11:00pm UTC [Connect to jit.si](https://meet.jit.si/OGC-API-Tiles)
 
 **Thursday 19 November 2020**
 
 Day 3 will focus on the Executable Test Suite of OGC API - Processes
 
-* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00am UTC to 11:00am UTC [Connect to jit.si](https://meet.jit.si/OGC-API-Processes)
+* 09:00pm UTC to 11:00pm UTC [Connect to jit.si](https://meet.jit.si/OGC-API-Processes)
 
 
 
