@@ -9,7 +9,6 @@ Bring together developers to:
 
 More information about TEAM Engine's progress towards OSGeo graduation is below:
 
-Related issues for discussion:
 * [Review progress on completing the checklist](https://github.com/opengeospatial/teamengine/wiki/OSGEO-Graduation)
 * [OSGeo Graduation: Document and improve open decision making process]( https://github.com/opengeospatial/teamengine/issues/402)
 * [Fill out the template for OSGEO graduation](https://github.com/opengeospatial/teamengine/issues/393)
