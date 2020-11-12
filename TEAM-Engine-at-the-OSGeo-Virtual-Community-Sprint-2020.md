@@ -35,14 +35,14 @@ Day 1 will focus on progress towards OSGeo graduation.
 
 **Wednesday 18 November 2020**
 
-Day 2 will focus on the [Executable Test Suite](https://github.com/opengeospatial/ets-ogcapi-tiles10) of [OGC API - Tiles](https://github.com/opengeospatial/OGC-API-Tiles)
+Day 2 will focus on the Executable Test Suite of OGC API - Tiles
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 * 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 
 **Thursday 19 November 2020**
 
-Day 3 will focus on the Executable Test Suite of [OGC API - Processes](https://htmlpreview.github.io/?https://github.com/opengeospatial/wps-rest-binding/blob/master/docs/18-062.html)
+Day 3 will focus on the Executable Test Suite of OGC API - Processes
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 * 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
