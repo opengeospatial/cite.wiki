@@ -4,9 +4,9 @@ Bring together project members to make decisions and to advance TEAM Engine towa
 
 More information about TEAM Engine progress towards OSGeo graduation is below:
 
-https://github.com/opengeospatial/teamengine/issues/402
-
 https://github.com/opengeospatial/teamengine/wiki/OSGEO-Graduation
+
+https://github.com/opengeospatial/teamengine/issues/402
 
 https://github.com/opengeospatial/teamengine/issues/393
 
