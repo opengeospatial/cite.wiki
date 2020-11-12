@@ -26,18 +26,18 @@ Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitte
 
 Tuesday 17 November 2020 
 
-* 09:00am UTC to 11:00am UTC
-* 09:00pm UTC to 11:00pm UTC
+* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 
 Wednesday 18 November 2020 
 
-* 09:00am UTC to 11:00am UTC
-* 09:00pm UTC to 11:00pm UTC
+* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 
 Thursday 19 November 2020 
 
-* 09:00am UTC to 11:00am UTC
-* 09:00pm UTC to 11:00pm UTC
+* 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 
 
 
