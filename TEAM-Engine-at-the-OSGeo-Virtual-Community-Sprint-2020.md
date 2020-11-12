@@ -18,8 +18,6 @@ More information about TEAM Engine's progress towards OSGeo graduation is below:
 
 To register, simply add your name to the list of participants at https://wiki.osgeo.org/wiki/OSGeo_Virtual_Community_Sprint_2020
 
-If you do not have an OSGeo wiki login, send [Gobe Hobona](https://www.ogc.org/organization/staff/ghobona) a message at this email address (ghobona (at) ogc.org) with your details and he will register you.
-
 ## Logistics
 
 Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitter.im/OSGeo/Sprint) and during scheduled teleconference sessions.
