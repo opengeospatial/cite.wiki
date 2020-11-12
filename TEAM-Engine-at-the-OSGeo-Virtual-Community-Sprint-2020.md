@@ -1,10 +1,13 @@
 ## Purpose
 
-Bring together project members to make decisions and to advance TEAM Engine towards [OSGeo graduation](https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf).
+Bring together project members to make decisions and to:
 
-More information about TEAM Engine progress towards OSGeo graduation is below:
+* advance TEAM Engine towards [OSGeo graduation](https://www.osgeo.org/wp-content/uploads/graduation_checklist.pdf).
+* make progress on the [Executable Test Suite](https://github.com/opengeospatial/ets-ogcapi-tiles10) of [OGC API - Tiles](https://github.com/opengeospatial/OGC-API-Tiles)
+* set up a repository for the Executable Test Suite of [OGC API - Processes](https://htmlpreview.github.io/?https://github.com/opengeospatial/wps-rest-binding/blob/master/docs/18-062.html)
 
 
+More information about TEAM Engine's progress towards OSGeo graduation is below:
 
 Related issues for discussion:
 * [Review progress on completing the checklist](https://github.com/opengeospatial/teamengine/wiki/OSGEO-Graduation)
@@ -25,6 +28,8 @@ Discussions will take place on the [OSGeo Sprint's Gitter channel](https://gitte
 ## Teleconference Schedule
 
 Tuesday 17 November 2020 
+
+Day 1 will focus on progress towards OSGeo graduation.
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 * 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
