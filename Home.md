@@ -1,5 +1,9 @@
 This wiki provides guidance for developers seeking OGC Compliance, OGC Validation tool managers and developers, and lead developers of the test suites.
 
+# What's New
+
+TEAM Engine at the 2020 OSGeo Virtual Community Sprint. More information [here](https://github.com/opengeospatial/cite/wiki/TEAM-Engine-at-the-OSGeo-Virtual-Community-Sprint-2020).
+
 # User
 
 * How to get OGC Certified
