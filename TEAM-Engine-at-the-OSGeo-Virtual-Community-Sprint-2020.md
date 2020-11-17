@@ -31,21 +31,27 @@ You can sign into Gitter through GitHub, Gitlab or Twitter authentication.
 Day 1 will focus on progress towards OSGeo graduation.
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 10:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+
+Then we will deliver our daily report in the main sprint conference room at 10:00pm UTC [Connect to Zoom](https://zoom.us/j/95817956179?pwd=VGROK0NVK2lTaDg4eHJkdW1IdWNlUT09)
 
 **Wednesday 18 November 2020**
 
 Day 2 will focus on the Executable Test Suite of OGC API - Tiles
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 10:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+
+Then we will deliver our daily report in the main sprint conference room at 10:00pm UTC [Connect to Zoom](https://zoom.us/j/95817956179?pwd=VGROK0NVK2lTaDg4eHJkdW1IdWNlUT09)
 
 **Thursday 19 November 2020**
 
 Day 3 will focus on the Executable Test Suite of OGC API - Processes
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
-* 09:00pm UTC to 11:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+* 09:00pm UTC to 10:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
+
+Then we will deliver our daily report in the main sprint conference room at 10:00pm UTC [Connect to Zoom](https://zoom.us/j/95817956179?pwd=VGROK0NVK2lTaDg4eHJkdW1IdWNlUT09)
 
 
 
