@@ -37,7 +37,7 @@ Then we will deliver our daily report in the main sprint conference room at 10:0
 
 **Wednesday 18 November 2020**
 
-Day 2 will focus on the Executable Test Suite of OGC API - Tiles
+Day 2 will focus on the [Executable Test Suite of OGC API - Tiles](https://github.com/opengeospatial/ets-ogcapi-tiles10) 
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 * 09:00pm UTC to 10:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
