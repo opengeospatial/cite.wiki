@@ -46,7 +46,7 @@ Then we will deliver our daily report in the main sprint conference room at 10:0
 
 **Thursday 19 November 2020**
 
-Day 3 will focus on the Executable Test Suite of OGC API - Processes
+Day 3 will focus on the [Executable Test Suite of OGC API - Processes](https://github.com/opengeospatial/ets-ogcapi-processes10)
 
 * 09:00am UTC to 11:00am UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
 * 09:00pm UTC to 10:00pm UTC [Connect to Gotomeeting](https://global.gotomeeting.com/join/348368965)
