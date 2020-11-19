@@ -60,3 +60,4 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [OGC API - Tiles 1.0](https://github.com/opengeospatial/ets-ogcapi-tiles10)                                                 | TestNG |   |   | open         | 
 | [OGC API - Environmental Data Retrieval (EDR API) 1.0](https://github.com/opengeospatial/ets-ogcapi-edr10)                                                 | TestNG |   |   | open         | 
 | [GeoRSS 1.0](https://github.com/opengeospatial/ets-georss10)                                                 | TestNG |   |   | open         | 
+| [OGC API - Processes 1.0](https://github.com/opengeospatial/ets-ogcapi-processes10)                                                 | TestNG |   |   | open         | 
