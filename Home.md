@@ -29,6 +29,7 @@ Test your services for OGC compliance.
 * [Overview of Test Suites and Test Leads](https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads)
 * [Reference Implementations](https://github.com/opengeospatial/cite/wiki/Reference-Implementations)
 * [Developer Guidelines](https://github.com/opengeospatial/cite/wiki/Developer-Guidelines)
+* [Call for OGC API Test Leads](https://github.com/opengeospatial/cite/wiki/Call-for-Test-Leads:-OGC-API-executable-test-suites)
 
 ## Life cycle of tests
 
