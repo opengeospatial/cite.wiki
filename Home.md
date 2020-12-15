@@ -36,7 +36,7 @@ Test your services for OGC compliance.
 * [Release Schedule](https://github.com/opengeospatial/cite/wiki/Release-Schedule)
 * [Test Suites Roadmap](https://github.com/opengeospatial/cite/wiki/Test-Suites-Roadmap)
 * [Approving a test](https://github.com/opengeospatial/cite/wiki/Approving-a-test)
-* [Releasing Tests to the OGC Testing Infrastructure](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-to-the-OGC-Testing-Infrastructure)
+* [Releasing Tests and TEAM Engine](https://github.com/opengeospatial/cite/wiki/Releasing-Tests-and-TEAM-Engine)
 
 ## Development of tests
 
