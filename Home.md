@@ -24,6 +24,7 @@ Test your services for OGC compliance.
 
 # CITE developers
 
+* [CITE Developer Mailing List](https://lists.opengeospatial.org/mailman/listinfo/cite-dev)
 * [CITE Introduction Roles and Responsibilities](https://github.com/opengeospatial/cite/wiki/CITE-Introduction-Roles-and-Responsibilities)
 * [Communications Manager and Test Leads](https://github.com/opengeospatial/cite/wiki/Communications-Manager-and-Test-Leads)
 * [Overview of Test Suites and Test Leads](https://github.com/opengeospatial/cite/wiki/Overview-of-Test-Suites-and-Test-Leads)
