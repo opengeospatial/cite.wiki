@@ -55,3 +55,8 @@ The test lead should prepare and inform about a new release of a test following 
 
 - Revisions of TEAM Engine will be treated in the same way as the tests are treated.
 - TEAM Engine releases which are moved to Production are marked as releases in GitHub (e.g. https://github.com/opengeospatial/teamengine/releases/tag/5.4).
+
+## Announce maintenance of Production
+
+Updates of Production environment shall be announced one week prior via mailing list (cite-forum).
+After the maintenance is done, a following email is sent confirming that maintenance is complete and TEAM Engine is back to normal.
