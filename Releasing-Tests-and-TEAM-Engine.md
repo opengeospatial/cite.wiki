@@ -58,5 +58,5 @@ The test lead should prepare and inform about a new release of a test following 
 
 ## Announce maintenance of Production
 
-Updates of Production environment shall be announced one week prior via mailing list (cite-forum).
-After the maintenance is done, a following email is sent confirming that maintenance is complete and TEAM Engine is back to normal.
+- [ ] Updates of Production environment shall be announced one week prior via mailing list (cite-forum).
+- [ ] After the maintenance is done, a following email is sent confirming that maintenance is complete and TEAM Engine is back to normal.
