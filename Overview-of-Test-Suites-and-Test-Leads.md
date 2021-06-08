@@ -17,15 +17,15 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [STA 1.0](https://github.com/opengeospatial/ets-sta10)                                                 | TestNG | x | x | [Tania Khalafbeigi](https://github.com/taniakhalafbeigi) | 
 | [SFS 1.1](https://github.com/opengeospatial/ets-sfs11)                                                 | CTL    | x | x | open                                                     | 
 | [SFS 1.2](https://github.com/opengeospatial/ets-sfs12)                                                 | CTL    | x | x | open                                                     | 
-| [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x |   | [Aries Lai](https://github.com/arieslai)             | 
-| [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x |   | [Aries Lai](https://github.com/arieslai)             | 
+| [SensorML 1.0](https://github.com/opengeospatial/ets-sensorml10)                                       | CTL    | x | x | [Aries Lai](https://github.com/arieslai)             | 
+| [SensorML 2.0](https://github.com/opengeospatial/ets-sensorml20)                                       | TestNG | x | x | [Aries Lai](https://github.com/arieslai)             | 
 | [WCS 1.0](https://github.com/opengeospatial/ets-wcs10)                                                 | CTL    | x | x | open                                                     | 
 | [WCS 1.1](https://github.com/opengeospatial/ets-wcs11)                                                 | CTL    | x | x | open                                                     | 
 | [WCS 2.0](https://github.com/opengeospatial/ets-wcs20)                                                 | CTL    | x | x | open                                                     | 
 | [WFS 1.0](https://github.com/opengeospatial/ets-wfs10)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 1.1](https://github.com/opengeospatial/ets-wfs11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 2.0](https://github.com/opengeospatial/ets-wfs20)                                                 | TestNG | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
-| [OGC API - Features (WFS 3.0)](https://github.com/opengeospatial/ets-wfs30)                                                 | TestNG | x |   | [Dirk Stenger](https://github.com/dstenger)              | 
+| [OGC API - Features](https://github.com/opengeospatial/ets-ogcapi-features10)                            | TestNG | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WFS 2.0 NSG](https://github.com/opengeospatial/ets-wfs20-nsg)                                         | TestNG | x |   | open                                                     | 
 | [WMS 1.1](https://github.com/opengeospatial/ets-wms11)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              | 
 | [WMS 1.3](https://github.com/opengeospatial/ets-wms13)                                                 | CTL    | x | x | [Dirk Stenger](https://github.com/dstenger)              |
