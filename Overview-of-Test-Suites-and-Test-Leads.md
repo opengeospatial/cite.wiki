@@ -42,7 +42,7 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   | [Aries Lai](https://github.com/arieslai)               | 
 | [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x | x | [Aries Lai](https://github.com/arieslai)             | 
 | [GML in JPEG 2000 2.0](https://github.com/opengeospatial/ets-gmljpx20)                                 | TestNG | x  | x | open                                                     |
-| [OGC GeoTIFF 1.1](https://github.com/opengeospatial/ets-geotiff11)                                                 | TestNG | x  | x | [Dustin Jutras]        |  
+| [OGC GeoTIFF 1.1](https://github.com/opengeospatial/ets-geotiff11)                                                 | TestNG | x  | x | [Dustin Jutras](https://github.com/djutras2)        |  
 | [GML Documents](https://github.com/opengeospatial/ets-gml32-data)                                      | TestNG |   |   | open                                                     | 
 | [ISO 19139](https://github.com/opengeospatial/ets-19139)                                               | TestNG |   |   | open                                                     | 
 | [WaterML 2.0](https://github.com/opengeospatial/ets-waterml20)                                         | TestNG |   |   | open                                                     | 
