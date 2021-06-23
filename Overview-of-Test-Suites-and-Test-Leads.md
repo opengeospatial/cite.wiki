@@ -38,7 +38,8 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [OWC 1.0](https://github.com/opengeospatial/ets-owc10)                                                 | TestNG | x |   | open                                                     | 
 | [KML 2.2](https://github.com/opengeospatial/ets-kml22)                                                 | CTL    | x | x | open                                                     | 
 | [KML 2.x](https://github.com/opengeospatial/ets-kml2)                                                  | TestNG | x |   | open                                                     | 
-| [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | CTL    | x |   | [Aries Lai](https://github.com/arieslai)                                                     | 
+| [WPS 1.0](https://github.com/opengeospatial/ets-wps10)                                                 | TestNG    | x |   | [Aries Lai](https://github.com/arieslai)                                                     | 
+| [WPS 2.0](https://github.com/opengeospatial/ets-wps20)                                                 | TestNG    | x |   | [Aries Lai](https://github.com/arieslai)                                                     | 
 | [SWECommon 2.0](https://github.com/opengeospatial/ets-swecommon20)                                     | TestNG | x |   | [Aries Lai](https://github.com/arieslai)               | 
 | [OM 2.0](https://github.com/opengeospatial/ets-om20)                                                   | TestNG | x | x | [Aries Lai](https://github.com/arieslai)             | 
 | [GML in JPEG 2000 2.0](https://github.com/opengeospatial/ets-gmljpx20)                                 | TestNG | x  | x | open                                                     |
@@ -61,4 +62,4 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [GeoRSS 1.0](https://github.com/opengeospatial/ets-georss10)                                        | TestNG |   |   | open         | 
 | [OGC API - Tiles 1.0](https://github.com/opengeospatial/ets-ogcapi-tiles10)                                                 | TestNG |   |   | open         | 
 | [OGC API - Environmental Data Retrieval (EDR API) 1.0](https://github.com/opengeospatial/ets-ogcapi-edr10)                                                 | TestNG |   |   | open         | 
-| [OGC API - Processes 1.0](https://github.com/opengeospatial/ets-ogcapi-processes10)                                                 | TestNG |   |   | open         | 
+| [OGC API - Processes 1.0](https://github.com/opengeospatial/ets-ogcapi-processes10)                                                 | TestNG |   |   | [Testbed-17 CITE team](https://www.ogc.org/projects/initiatives/t17)  | 
