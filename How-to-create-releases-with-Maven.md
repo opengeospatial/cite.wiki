@@ -141,6 +141,12 @@ mvn -Dresume=false -DdryRun=true release:prepare
 mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 ```
 
+## Run integration tests
+
+```
+mvn clean install site -Pintegration-tests
+```
+
 ## Publish sites with Maven scm publish plugin
 
 Execute following commands to publish sites:
