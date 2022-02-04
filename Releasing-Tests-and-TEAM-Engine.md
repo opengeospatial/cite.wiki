@@ -50,6 +50,7 @@ The test lead should prepare and inform about a new release of a test following 
 ### Production
 
 - [ ] Review which tests were in beta and can be moved to production. If no issues were reported in the forum then the test can go to production at the proposed schedule.
+   - See [How to update Production and Beta environments](https://github.com/opengeospatial/cite-private/wiki/How-to-update-Production-and-Beta-environments) for further instructions.
 
 ## Summary of TEAM Engine Release
 
