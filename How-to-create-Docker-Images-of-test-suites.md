@@ -180,6 +180,8 @@ mvn clean install -Pdocker
 
 Result: Docker Image with Name ```ogccite/[TEST_SUITE_ID]``` is created.
 
+Note that if you are building the project from within a Java 11+ environment you may need to add this option to the maven command `-Dsource=8`. See this [GitHub Issue](https://github.com/opengeospatial/ets-ogcapi-features10/issues/105#issuecomment-605858028) for an explanation.
+
 ## Build Docker Image and create and start Docker Container
 
 Command (executed in main directory of target test suite):
@@ -188,3 +190,5 @@ mvn clean install docker:run -Pdocker
 ```
 
 Result: Test suite can be accessed via http://localhost:8081/teamengine.
+
+Note that if you are building the project from within a Java 11+ environment you may need to add this option to the maven command `-Dsource=8`. See this [GitHub Issue](https://github.com/opengeospatial/ets-ogcapi-features10/issues/105#issuecomment-605858028) for an explanation.
