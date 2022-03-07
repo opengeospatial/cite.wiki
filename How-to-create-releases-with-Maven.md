@@ -147,6 +147,8 @@ mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 mvn clean install site -Pintegration-tests
 ```
 
+Note that if you are building the project from within a Java 11+ environment you may need to add this option to the maven command `-Dsource=8`.
+
 ## Publish sites with Maven scm publish plugin
 
 Execute following commands to publish sites:
@@ -154,3 +156,5 @@ Execute following commands to publish sites:
 mvn clean install site site:stage scm-publish:publish-scm
 ```
 If a release shall be deployed, check out the tag of the release first.
+
+Note that if you are building the project from within a Java 11+ environment you may need to add this option to the maven command `-Dsource=8`.
