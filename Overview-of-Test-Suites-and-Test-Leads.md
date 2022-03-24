@@ -67,3 +67,4 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [InfraGML 1.0](https://github.com/opengeospatial/ets-infragml10)                                                 | TestNG |   |   | open  | 
 | [CIS ReferenceableGridCoverage 1.0](https://github.com/opengeospatial/ets-cis-referenceablegridcoverage1)                                                 | TestNG |   |   | open  | 
 | [OWS Context (Atom enconding) 1.0](https://github.com/opengeospatial/ets-owscontext-atom10)                                                 | TestNG |   |   | open  | 
+| [OGC EO Dataset Metadata GeoJSON(-LD) 1.0](https://github.com/opengeospatial/ets-eo-geojson10)                                                 | TestNG |   |   | open  | 
