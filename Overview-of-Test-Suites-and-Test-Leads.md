@@ -64,3 +64,6 @@ Repository | Implementation | Beta? | Production? | Test Lead
 | [OGC API - Environmental Data Retrieval (EDR API) 1.0](https://github.com/opengeospatial/ets-ogcapi-edr10)                                                 | TestNG |   |   | open         | 
 | [OGC API - Processes 1.0](https://github.com/opengeospatial/ets-ogcapi-processes10)                                                 | TestNG |   |   | [Testbed-17 CITE team](https://www.ogc.org/projects/initiatives/t17)  | 
 | [PipelineML 1.0](https://github.com/opengeospatial/ets-pipelineml10)                                                 | TestNG |   |   | open  | 
+| [InfraGML 1.0](https://github.com/opengeospatial/ets-infragml10)                                                 | TestNG |   |   | open  | 
+| [CIS ReferenceableGridCoverage 1.0](https://github.com/opengeospatial/ets-cis-referenceablegridcoverage1)                                                 | TestNG |   |   | open  | 
+| [OWS Context (Atom enconding) 1.0](https://github.com/opengeospatial/ets-owscontext-atom10)                                                 | TestNG |   |   | open  | 
