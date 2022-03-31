@@ -37,11 +37,10 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
                   <goal>sign</goal>
                 </goals>
                 <configuration>
-                  <!-- Enable if GPG 2.1+ is used -->
-                  <!--<gpgArguments>
+                  <gpgArguments>
                     <arg>&#45;&#45;pinentry-mode</arg>
                     <arg>loopback</arg>
-                  </gpgArguments>-->
+                  </gpgArguments>
                 </configuration>
               </execution>
             </executions>
