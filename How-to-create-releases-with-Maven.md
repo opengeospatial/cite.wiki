@@ -143,7 +143,7 @@ mvn -Dresume=false release:prepare release:perform -Psign-artifacts-with-ogc
 ## Run integration tests
 
 ```
-mvn clean install site -Pintegration-tests
+mvn clean install site -Pintegration-tests,docker
 ```
 
 Note that if you are building the project from within a Java 11+ environment you may need to add this option to the maven command `-Dsource=8`. See this [GitHub Issue](https://github.com/opengeospatial/ets-ogcapi-features10/issues/105#issuecomment-605858028) for an explanation.
