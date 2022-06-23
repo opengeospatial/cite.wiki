@@ -41,7 +41,7 @@ The test lead should prepare and inform about a new release of a test following 
 #### Install and advertise releases (for all test suites together)
 
 - [ ] Publish releases on Central Maven Repository: [Close the staging repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#close-the-staging-repository) and [Release](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#release).
-- [ ] Install new releases on beta environment: http://cite.ogc.org/te2/.
+- [ ] Install new releases on target environment.
    - See [How to update Production and Beta environments](https://github.com/opengeospatial/cite-private/wiki/How-to-update-Production-and-Beta-environments) for further instructions.
 - [ ] Close issues and milestone in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce to CITE forum and CITE SC lists the new release.
