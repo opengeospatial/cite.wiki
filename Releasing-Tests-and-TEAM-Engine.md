@@ -50,7 +50,7 @@ The test lead should prepare and inform about a new release of a test following 
 
 - Review which tests were in beta and can be moved to production. If no issues were reported in the forum, the test can go to production at the proposed schedule.
 - Create revision 1.0 of all test suites which are moved to Production for the first time.
-- Proceed same steps as documented in chapter `Beta`.
+- Proceed same steps as documented in previous chapter `Beta`.
   - Install newly created revisions 1.0 on Production **and** Beta.
 
 ## Summary of TEAM Engine Release
