@@ -2,7 +2,7 @@ This wiki provides guidance for developers seeking OGC Compliance, OGC Validatio
 
 # What's New
 
-TEAM Engine at the 2020 OSGeo Virtual Community Sprint. More information [here](https://github.com/opengeospatial/cite/wiki/TEAM-Engine-at-the-OSGeo-Virtual-Community-Sprint-2020).
+Executable Test Suite of OGC GeoRSS 1.0 has been approved by the OGC Membership.
 
 # User
 
@@ -16,6 +16,10 @@ Test your services for OGC compliance.
 
 * [Compliance Team Engine](http://cite.opengeospatial.org/teamengine/)
 * [Beta Team Engine](http://cite.opengeospatial.org/te2/)
+
+# Compliance Certification
+
+* [User Guide for the Compliance Certification System](https://github.com/opengeospatial/cite/wiki/Usage-Of-The-Compliance-Certification-System)
 
 
 # General
