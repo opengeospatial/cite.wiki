@@ -124,8 +124,6 @@ pipeline {
 }
 ```
 
-Caution: All place holders (`[...]`) must be replaced.
-
 Now, releases can be created with any Jenkins instance by using the Jenkinsfile.
 
 # How to execute Maven plugins manually
