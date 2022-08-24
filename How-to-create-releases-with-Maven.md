@@ -120,7 +120,7 @@ pipeline {
     }
     stage('Results') {
       steps{
-        archive 'target/*'
+        archiveArtifacts artifacts: 'target/*', allowEmptyArchive: true
         deleteDir()
       }
     }
