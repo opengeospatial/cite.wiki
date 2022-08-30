@@ -48,7 +48,7 @@ Add following to pom.xml.
         <plugin>
           <groupId>io.fabric8</groupId>
           <artifactId>docker-maven-plugin</artifactId>
-          <version>0.28.0</version>
+          <version>0.40.2</version>
           <configuration>
             <images>
               <image>
