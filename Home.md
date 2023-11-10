@@ -2,7 +2,7 @@ This wiki provides guidance for developers seeking OGC Compliance, OGC Validatio
 
 # What's New
 
-Executable Test Suite of OGC GeoRSS 1.0 has been approved by the OGC Membership.
+Executable Test Suite of WPS 2.0 has been approved by the OGC Membership.
 
 # User
 
