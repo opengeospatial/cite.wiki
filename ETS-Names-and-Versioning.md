@@ -26,6 +26,18 @@ For example:
 
 	https://github.com/opengeospatial/ets-wcs10
 
+### Naming of test suites with parts
+
+Regular pattern shall be used. In addition, the part with number is added to the name (right behind a '-').
+
+Thus, the convention is:
+
+	ets-[Abbreviation][MajorNumber][MinorNumber]-[partPlusNumber]
+
+For example:
+
+	https://github.com/opengeospatial/ets-citygml30-part2
+
 ### Naming of test suites for profiles
 
 The same pattern as for non profile test suites shall be used but, in addition, the abbreviation of the profile has to be added to the name (right behind a '-'). Before that, the abbreviation of the standard the profile bases on must be used.
