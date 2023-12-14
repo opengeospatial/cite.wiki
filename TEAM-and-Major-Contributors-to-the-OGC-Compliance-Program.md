@@ -2,7 +2,7 @@
 
 | [Dirk Stenger](https://github.com/dstenger) (latlon) |  Lead Compliance Tools  
  --- | ---
-| | Dirk was born in Buxtehude (Germany) in 1985. He holds a diploma in Geography from the University of Bonn, Germany. Since 2012 Dirk is working at lat/lon as a developer and expert for spatial data infrastructures. His main area of work focuses on the implementation of several OGC Standards such as WMS, WFS, CSW, GML and WCS within the deegree initiative, which provides its implementations of OGC Standards based on an open source license (LGPL). His involvement in the OGC started in 2015. Dirk is responsible for maintenance of the WMS, WFS, GML and WMTS tests (ETS). <br> [[images/team/latlon_logo.png]]
+| | Since 2012 Dirk is working at lat/lon as a developer and expert for spatial data infrastructures. His main area of work focuses on the implementation of several OGC Standards such as WMS, WFS, CSW, GML and WCS within the deegree initiative, which provides its implementations of OGC Standards based on an open source license (LGPL). His involvement in the OGC started in 2015. Dirk is responsible for maintenance of the WMS, WFS, GML and WMTS tests (ETS). He holds a diploma in Geography from the University of Bonn, Germany.  <br> [[images/team/latlon_logo.png]]
 
 
 | [Jeff Yuztler](https://github.com/jyutzler) | GeoPackage lead  
