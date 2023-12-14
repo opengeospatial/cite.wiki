@@ -15,7 +15,7 @@
 
 | [Benjamin Pross](https://github.com/bpross-52n) | OGC API - Processes lead  
  --- | ---
-| ![Benjamin Pross](https://52north.org/wp-content/uploads/connections-images/benjamin-pros/DSC_0106_BP-52e2fcee4d83be741e9f8991170bfc32.jpg) |Benjamin Pross is a researcher and engineer at 52°North <br> ![52North logo](https://avatars.githubusercontent.com/u/3714494?s=60&v=4)
+| |Benjamin Pross is a researcher and engineer at 52°North <br> ![52North logo](https://avatars.githubusercontent.com/u/3714494?s=60&v=4)
 
 | [Jiann Koh](https://github.com/jiann) | CityGML lead  
  --- | ---
