@@ -11,6 +11,13 @@
  --- | ---
 [[images/team/taniak.jpg]] | Tania is Software Engineer at SensorUp Inc. and she is Research Assistant at the University of Calgary <br> [[images/team/ucal.png]]
 
+| [Benjamin Pross](https://github.com/bpross-52n) | OGC API - Processes - Part 1: Core   
+ --- | ---
+| |Benjamin Pross is a researcher and engineer at 52°North <br> 
+
+| [Jiann Koh](https://github.com/jiann) | CityGML 2.0   
+ --- | ---
+| |Jiann is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
 | [Aries Lai](https://github.com/arieslai) | SWE, SOS, SensorML, WPS, O&M   
  --- | ---
