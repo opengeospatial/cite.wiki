@@ -17,13 +17,13 @@
  --- | ---
 | |Benjamin Pross is a researcher and engineer at 52°North <br> ![52North logo](https://avatars.githubusercontent.com/u/3714494?s=60&v=4)
 
-| [Jiann Koh](https://github.com/jiann) | CityGML 2.0 lead  
+| [Jiann Koh](https://github.com/jiann) | CityGML lead  
  --- | ---
 | |Jiann is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
-| [Aries Lai](https://github.com/arieslai) | SWE, SOS, SensorML, WPS, O&M   
+| [Chen-Yu Hao](https://github.com/howchenyu) | SWE, SOS, SensorML, WPS, O&M, CityGML   
  --- | ---
-| |Aries is a researcher and engineer at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
+| |Chen-Yu Hao is a senior researcher at the GIS Research Center, Feng-Chia University, Taiwan   <br>[[images/team/fcu.jpg]]
 
 [Gobe Hobona](https://github.com/ghobona) | Director of Product Management, Standards at OGC
 --- | ---
