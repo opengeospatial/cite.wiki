@@ -12,7 +12,7 @@ The test lead should prepare and inform about a new release of a test following 
 #### Prepare release (for each test suite individually)
 
 - [ ] The master branch should contain the latest "stable" version. Make sure all verified pull requests are merged.
-- [ ] Make sure it builds properly running `mvn clean install site -Dsource=8 -Pintegration-tests,docker`.
+- [ ] Make sure it builds properly running `mvn clean install site -Pintegration-tests,docker`.
 - [ ] Test locally the master branch with the [reference implementation](https://github.com/opengeospatial/cite/wiki/Reference-Implementations), if there is one. If there is none, any other implementation can also be used for a local test.
 	- If it is OK, continue, if not create or update an issue, in the issue tracker of that test.
 - [ ] Review closed issues to be included in the release. 
@@ -34,7 +34,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] In the [OGC release tracker](https://github.com/opengeospatial/te-releases/issues) assign the issue to a milestone.
 - Do the release. Process involves creating a revision based on the pom.xml version, updating the GitHub page, tag, and updating the revision on the pom for the next release. 
    - [ ] Check if Maven configuration has been updated: [How to create Releases with Maven](https://github.com/opengeospatial/cite/wiki/How-to-create-Releases-with-Maven).
-   - [ ] Create release with [Jenkins](http://build.opengeospatial.org/jenkins/).
+   - [ ] Create release with [Jenkins](https://build.opengeospatial.org/jenkins/).
 - [ ] Close milestone in the ETS issue tracker.
 - [ ] Set label `ready-for-installation`.
 
@@ -43,6 +43,7 @@ The test lead should prepare and inform about a new release of a test following 
 - [ ] Publish releases on Central Maven Repository: [Close the staging repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#close-the-staging-repository) and [Release](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#release).
 - [ ] Install new releases on target environment.
    - See [How to update Production and Beta environments](https://github.com/opengeospatial/cite-private/wiki/How-to-update-Production-and-Beta-environments) for further instructions.
+- [ ] Execute testing of updated environment.
 - [ ] Close issues and milestone in [OGC release tracker](https://github.com/opengeospatial/te-releases/issues).
 - [ ] Announce the new release to CITE forum and CITE SC lists.
 
