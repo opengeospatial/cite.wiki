@@ -1,7 +1,7 @@
 ## Definition
 A Reference Implementation is a fully functional, licensed copy of a tested, branded software that
 has passed the test for an associated conformance class in a version of an Implementation Standard and that
-is free and publicly available for testing via a web service or download (from OGC Compliance Testing Program Policies & Procedures 08-134r9).
+is free and publicly available for testing via a web service or download (from Compliance Testing Program Policies & Procedures 08-134r11).
 
 ## For how long?
 About the duration and status of a Reference Implementation:
