@@ -40,7 +40,6 @@ The test lead should prepare and inform about a new release of a test following 
 
 #### Install and advertise releases (for all test suites together)
 
-- [ ] Publish releases on Central Maven Repository: [Close the staging repository](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#close-the-staging-repository) and [Release](https://github.com/opengeospatial/cite-private/wiki/How-to-deploy-to-Central-Maven-Repository#release).
 - [ ] Install new releases on target environment.
    - See [How to update Production and Beta environments](https://github.com/opengeospatial/cite-private/wiki/How-to-update-Production-and-Beta-environments) for further instructions.
 - [ ] Execute testing of updated environment.
