@@ -51,16 +51,21 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
   </profiles>
 ```
 
-## Deploy artefacts to staging repository
+## Configure Nexus staging maven plugin
 
-Add staging repository to ```pom.xml``` of project to be deployed:
+Following is a recommended Nexus staging maven plugin configuration for all projects:
 ```xml
-  <distributionManagement>
-    <repository>
-      <id>sonatype-nexus-staging</id>
-      <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
-    </repository>
-  </distributionManagement>
+      <plugin>
+        <groupId>org.sonatype.plugins</groupId>
+        <artifactId>nexus-staging-maven-plugin</artifactId>
+        <version>1.7.0</version>
+        <extensions>true</extensions>
+        <configuration>
+          <serverId>sonatype-nexus</serverId>
+          <nexusUrl>https://oss.sonatype.org/</nexusUrl>
+          <autoReleaseAfterClose>true</autoReleaseAfterClose>
+        </configuration>
+      </plugin>
 ```
 
 ## Configure Maven scm publish plugin
