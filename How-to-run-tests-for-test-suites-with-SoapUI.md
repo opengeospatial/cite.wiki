@@ -39,12 +39,12 @@ Add following to pom.xml.
         <plugin>
           <groupId>com.smartbear.soapui</groupId>
           <artifactId>soapui-maven-plugin</artifactId>
-          <version>5.5.0</version>
+          <version>5.7.2</version>
           <dependencies>
             <dependency>
               <groupId>com.jgoodies</groupId>
               <artifactId>forms</artifactId>
-              <version>1.0.7</version>
+              <version>1.2.1</version>
             </dependency>
           </dependencies>
           <configuration>
