@@ -8,7 +8,7 @@ Following is a recommended Maven release plugin configuration for all projects:
 ```xml
       <plugin>
         <artifactId>maven-release-plugin</artifactId>
-        <version>2.5.3</version>
+        <version>3.1.1</version>
         <configuration>
           <autoVersionSubmodules>true</autoVersionSubmodules>
           <tagNameFormat>@{project.version}</tagNameFormat>
@@ -28,7 +28,7 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
         <plugins>
           <plugin>
             <artifactId>maven-gpg-plugin</artifactId>
-            <version>1.6</version>
+            <version>3.2.7</version>
             <executions>
               <execution>
                 <id>sign-artifacts</id>
@@ -42,6 +42,19 @@ Add ```maven-gpg-plugin``` to ```pom.xml``` of project to be deployed:
                     <arg>loopback</arg>
                   </gpgArguments>
                 </configuration>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-source-plugin</artifactId>
+            <version>3.3.1</version>
+            <executions>
+              <execution>
+                <id>attach-sources</id>
+                <goals>
+                  <goal>jar-no-fork</goal>
+                </goals>
               </execution>
             </executions>
           </plugin>
@@ -75,7 +88,7 @@ Following is a recommended Maven configuration for all projects:
 ...
       <plugin>
         <artifactId>maven-scm-publish-plugin</artifactId>
-        <version>1.1</version>
+        <version>3.3.0</version>
         <configuration>
           <scmBranch>gh-pages</scmBranch>
         </configuration>
