@@ -22,4 +22,4 @@ Easy. When [applying for certification](http://www.opengeospatial.org/resource/p
 
 ## List
 
-The official list of reference implementations is available at the [OGC website](https://www.opengeospatial.org/resource/products?display_opt=2). 
+The official list of reference implementations is available at the [OGC website](https://portal.ogc.org/public_ogc/compliance/compliant.php?display_opt=2). 
