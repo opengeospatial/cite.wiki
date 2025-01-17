@@ -23,7 +23,7 @@ Next log into the container.
 
 `docker exec -it <container identifier> sh`
 
-Next navigate to the /data folder.
+Next navigate to the `/data` folder.
 
 `cd /data`
 
@@ -35,7 +35,7 @@ Download a file to test and place it in the /data folder.
 
 `wget https://raw.githubusercontent.com/opengeospatial/CityGML3.0-GML-Encoding/refs/heads/main/resources/examples/Building/Building_CityGML3.0_LOD2_with_several_attributes.gml`
 
-Create a file named test-run-props.xml and place it in the /data folder.
+Create a file named `test-run-props.xml` and place it in the `/data` folder.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -55,7 +55,7 @@ If the test run is successfully completed, the results will be written to:
 
 `Test results: file:/root/testng/SOME_UUID/testng-results.xml`
 
-Where SOME_UUID is a Universal Unique Identifier(UUID).
+Where `SOME_UUID` is a Universal Unique Identifier(UUID).
 
 Now copy the results from the testng folder to the working folder.
 
