@@ -6,6 +6,8 @@
 First, log into your account on the Compliance Certification System. If
 you do not have an account, you can create one.
 
+https://portal.ogc.org/public_ogc/implementing
+
 <img src="Usage-Of-The-Compliance-Certification-System-Images/media/image1.png" alt="Screenshot 2022 06 23 at 19.57.09" style="width:6.26389in;height:3.39028in" />
 
 <table>
