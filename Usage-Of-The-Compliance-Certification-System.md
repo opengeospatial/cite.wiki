@@ -82,7 +82,7 @@ implements.
 ## Step 7
 
 Check the boxes next to the names of the standards that your product
-implements.
+implements and then press "Save Specification Listings".
 
 <img src="Usage-Of-The-Compliance-Certification-System-Images/media/image7.png" alt="Screenshot 2022 06 23 at 20.02.23" style="width:6.26389in;height:3.71597in" />
 
