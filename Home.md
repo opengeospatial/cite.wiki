@@ -5,7 +5,6 @@ This wiki provides guidance for developers seeking OGC Compliance, OGC Validatio
 Executable Test Suite of WPS 2.0 has been approved by the OGC Membership.
 
 # User
-
 * How to get OGC Certified
 * Becoming reference Implementation
 * Getting Help
