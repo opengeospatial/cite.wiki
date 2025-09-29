@@ -54,3 +54,10 @@ Test your services for OGC compliance.
 * [How to create releases with Maven](https://github.com/opengeospatial/cite/wiki/How-to-create-releases-with-Maven)
 * [How to create Docker Images of test suites](https://github.com/opengeospatial/cite/wiki/How-to-create-Docker-Images-of-test-suites)
 * [How to run tests for test suites with SoapUI](https://github.com/opengeospatial/cite/wiki/How-to-run-tests-for-test-suites-with-SoapUI)
+
+## Developer Community resources
+
+The following pages present unofficial developer resources from the TEAM Engine community.
+
+* [1st Alternative approach for running an ETS through Docker](https://github.com/opengeospatial/ets-ogcapi-features10/issues/197)
+
