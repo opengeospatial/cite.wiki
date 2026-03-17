@@ -1,1 +1,1 @@
-The roadmap for development of OGC executable test suites is available at https://docs.google.com/spreadsheets/d/1Kfi8kha80PAwzMaW0iK2qPtJNU5dGgLafROOQdTAdGw/edit?usp=sharing[here].
+The roadmap for development of OGC executable test suites is available https://github.com/orgs/opengeospatial/projects/85[here].
