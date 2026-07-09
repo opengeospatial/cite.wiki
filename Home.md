@@ -47,6 +47,7 @@ Test your services for OGC compliance.
 
 * [Conformance Testing with TestNG Part 1](https://github.com/opengeospatial/cite/wiki/Conformance-Testing-with-TestNG-Part-1)
 * [Conformance Testing with TestNG Part 2](https://github.com/opengeospatial/cite/wiki/Conformance-Testing-with-TestNG-Part-2)
+* [AI-assisted Conformance Test development (draft)](https://github.com/opengeospatial/cite/wiki/AI%E2%80%90assisted-Conformance-Test-development)
 * [CTL Handling in TEAM Engine](https://github.com/opengeospatial/cite/wiki/CTL-Handling-in-TEAM-Engine)
 * [Documenting a Test Suite](https://github.com/opengeospatial/cite/wiki/Documenting-a-Test-Suite)
 * [Encoding Conformance Classes](https://github.com/opengeospatial/cite/wiki/Encoding-Conformance-Classes)
